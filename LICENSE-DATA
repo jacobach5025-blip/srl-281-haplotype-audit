@@ -1,0 +1,38 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This licence applies to the manuscript (MANUSCRIPT.md, MANUSCRIPT_KO.pdf), the
+derived results (results/), the figures (figures/) and the AF3 input JSON files
+(inputs/) to the extent they are authored works of the author.
+
+Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0, 2026-12-27.
+업데이트: 2026-12-27 09:35 KST
+
+You are free to:
+  • Share — copy and redistribute the material in any medium or format
+  • Adapt — remix, transform, and build upon the material for any purpose,
+    even commercially
+
+Under the following terms:
+  • Attribution — You must give appropriate credit, provide a link to the
+    licence, and indicate if changes were made. You may do so in any
+    reasonable manner, but not in any way that suggests the licensor
+    endorses you or your use.
+  • No additional restrictions — You may not apply legal terms or
+    technological measures that legally restrict others from doing anything
+    the licence permits.
+
+No warranties are given. The full legal text of CC BY 4.0 is available at:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+AlphaFold Server output (summary confidence metrics, PAE-derived statistics,
+pLDDT, distances from the three completed jobs: 932 and 857 + SERCA2a, and 857 4-C monomer) is NOT relicensed here: it
+remains subject to the AlphaFold Server Output Terms of Use (terms_of_use.md /
+https://alphafoldserver.com/output-terms). Prior-team public files, the
+AlphaFold Protein Structure Database models, and all source-database records
+remain subject to their own providers' terms (see NOTICE.md).
+
+Suggested attribution:
+  Gilboda (@gilboda1), Ph.D. "Haplotype–missense architecture of the SRL
+  (sarcalumenin) long-form exon and a chimera trap in the 932-aa sequence:
+  an independent, honest audit of Claude Conjecture #281." Version 1.0.0,
+  2026-12-27 (업데이트: 2026-12-27 09:35 KST). DOI: not yet issued (placeholder).

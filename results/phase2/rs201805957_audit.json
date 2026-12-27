@@ -1,0 +1,491 @@
+{
+ "gnomad_v4_rs201805957": {
+  "genome": {
+   "an": 152310,
+   "ac": 202,
+   "af": 0.001326,
+   "hom": 7,
+   "het": 188,
+   "n_samples": 76155,
+   "HWE_exp_hom": 0.1,
+   "HWE_chi2_1df": 352.88,
+   "HWE_p": 1e-78,
+   "by_pop": {
+    "amr": {
+     "an": 15304,
+     "ac": 2,
+     "af": 0.000131,
+     "hom": 0,
+     "het": 2
+    },
+    "fin": {
+     "an": 10628,
+     "ac": 0,
+     "af": 0.0,
+     "hom": 0,
+     "het": 0
+    },
+    "ami": {
+     "an": 910,
+     "ac": 0,
+     "af": 0.0,
+     "hom": 0,
+     "het": 0
+    },
+    "eas": {
+     "an": 5172,
+     "ac": 0,
+     "af": 0.0,
+     "hom": 0,
+     "het": 0
+    },
+    "mid": {
+     "an": 294,
+     "ac": 0,
+     "af": 0.0,
+     "hom": 0,
+     "het": 0
+    },
+    "sas": {
+     "an": 4824,
+     "ac": 190,
+     "af": 0.039386,
+     "hom": 7,
+     "het": 176
+    },
+    "asj": {
+     "an": 3472,
+     "ac": 0,
+     "af": 0.0,
+     "hom": 0,
+     "het": 0
+    },
+    "afr": {
+     "an": 41574,
+     "ac": 7,
+     "af": 0.000168,
+     "hom": 0,
+     "het": 7
+    },
+    "nfe": {
+     "an": 68016,
+     "ac": 1,
+     "af": 1.5e-05,
+     "hom": 0,
+     "het": 1
+    }
+   }
+  },
+  "exome": {
+   "an": 287026,
+   "ac": 1962,
+   "af": 0.006836,
+   "hom": 56,
+   "het": 1850,
+   "n_samples": 143513,
+   "HWE_exp_hom": 6.7,
+   "HWE_chi2_1df": 367.37,
+   "HWE_p": 7e-82,
+   "by_pop": {
+    "amr": {
+     "an": 25200,
+     "ac": 2,
+     "af": 7.9e-05,
+     "hom": 0,
+     "het": 2
+    },
+    "fin": {
+     "an": 12102,
+     "ac": 0,
+     "af": 0.0,
+     "hom": 0,
+     "het": 0
+    },
+    "mid": {
+     "an": 2664,
+     "ac": 2,
+     "af": 0.000751,
+     "hom": 0,
+     "het": 2
+    },
+    "nfe": {
+     "an": 150248,
+     "ac": 16,
+     "af": 0.000106,
+     "hom": 0,
+     "het": 16
+    },
+    "sas": {
+     "an": 56848,
+     "ac": 1902,
+     "af": 0.033458,
+     "hom": 55,
+     "het": 1792
+    },
+    "asj": {
+     "an": 9146,
+     "ac": 0,
+     "af": 0.0,
+     "hom": 0,
+     "het": 0
+    },
+    "eas": {
+     "an": 9108,
+     "ac": 0,
+     "af": 0.0,
+     "hom": 0,
+     "het": 0
+    },
+    "afr": {
+     "an": 8256,
+     "ac": 1,
+     "af": 0.000121,
+     "hom": 0,
+     "het": 1
+    }
+   }
+  },
+  "joint": {
+   "an": 439336,
+   "ac": 2164,
+   "af": 0.004926,
+   "hom": 63,
+   "het": 2038,
+   "n_samples": 219668,
+   "HWE_exp_hom": 5.3,
+   "HWE_chi2_1df": 630.24,
+   "HWE_p": 4.42e-139,
+   "by_pop": {
+    "amr": {
+     "an": 40504,
+     "ac": 4,
+     "af": 9.9e-05,
+     "hom": 0,
+     "het": 4
+    },
+    "fin": {
+     "an": 22730,
+     "ac": 0,
+     "af": 0.0,
+     "hom": 0,
+     "het": 0
+    },
+    "ami": {
+     "an": 910,
+     "ac": 0,
+     "af": 0.0,
+     "hom": 0,
+     "het": 0
+    },
+    "eas": {
+     "an": 14280,
+     "ac": 0,
+     "af": 0.0,
+     "hom": 0,
+     "het": 0
+    },
+    "mid": {
+     "an": 2958,
+     "ac": 2,
+     "af": 0.000676,
+     "hom": 0,
+     "het": 2
+    },
+    "sas": {
+     "an": 61672,
+     "ac": 2092,
+     "af": 0.033921,
+     "hom": 62,
+     "het": 1968
+    },
+    "asj": {
+     "an": 12618,
+     "ac": 0,
+     "af": 0.0,
+     "hom": 0,
+     "het": 0
+    },
+    "afr": {
+     "an": 49830,
+     "ac": 8,
+     "af": 0.000161,
+     "hom": 0,
+     "het": 8
+    },
+    "nfe": {
+     "an": 218264,
+     "ac": 17,
+     "af": 7.8e-05,
+     "hom": 0,
+     "het": 17
+    }
+   }
+  },
+  "transcript_consequences": [
+   {
+    "transcript_id": "ENST00000399609",
+    "consequence_terms": [
+     "intron_variant"
+    ],
+    "hgvsc": "c.62-3006C>T",
+    "hgvsp": null,
+    "major_consequence": "intron_variant",
+    "canonical": true
+   },
+   {
+    "transcript_id": "ENST00000537996",
+    "consequence_terms": [
+     "intron_variant"
+    ],
+    "hgvsc": "c.-65-3006C>T",
+    "hgvsp": null,
+    "major_consequence": "intron_variant",
+    "canonical": null
+   },
+   {
+    "transcript_id": "ENST00000572111",
+    "consequence_terms": [
+     "stop_gained",
+     "NMD_transcript_variant"
+    ],
+    "hgvsc": "c.526C>T",
+    "hgvsp": "p.Gln176Ter",
+    "major_consequence": "stop_gained",
+    "canonical": null
+   }
+  ],
+  "rsids": [
+   "rs201805957"
+  ]
+ },
+ "thousand_genomes_background": {
+  "rs201805957_alleles_by_superpop": {
+   "EUR": {
+    "G": 1006
+   },
+   "EAS": {
+    "G": 1007,
+    "A": 1
+   },
+   "AMR": {
+    "G": 694
+   },
+   "SAS": {
+    "A": 57,
+    "G": 921
+   },
+   "AFR": {
+    "G": 1322
+   }
+  },
+  "rs201805957_A_haplotype_index_background": {
+   "SAS": {
+    "5C": 57
+   },
+   "EAS": {
+    "5C": 1
+   }
+  },
+  "homozygotes_by_superpop": {
+   "SAS": 2
+  },
+  "heterozygotes_by_superpop": {
+   "SAS": 53,
+   "EAS": 1
+  },
+  "diplotype_combo": {
+   "EUR|DR|wtwt": 237,
+   "EUR|RR|wtwt": 136,
+   "EUR|DD|wtwt": 130,
+   "EAS|RR|wtwt": 238,
+   "EAS|DR|wtwt": 202,
+   "EAS|DD|wtwt": 63,
+   "AMR|DR|wtwt": 162,
+   "AMR|DD|wtwt": 51,
+   "AMR|RR|wtwt": 134,
+   "SAS|RR|KOwt": 33,
+   "SAS|DR|wtwt": 186,
+   "SAS|RR|wtwt": 165,
+   "AFR|DD|wtwt": 408,
+   "AFR|DR|wtwt": 217,
+   "AFR|RR|wtwt": 36,
+   "SAS|DD|wtwt": 83,
+   "SAS|DR|KOwt": 20,
+   "EAS|RR|KOwt": 1,
+   "SAS|RR|KOKO": 2
+  },
+  "n_samples": 2504
+ },
+ "nmd": {
+  "transcript": "ENST00000572111 (486 aa reference, 7 exons, minus strand)",
+  "exons_transcript_order": [
+   {
+    "id": "ENSE00002220785",
+    "genomic": [
+     4242007,
+     4242075
+    ],
+    "cdna": [
+     1,
+     69
+    ],
+    "len": 69
+   },
+   {
+    "id": "ENSE00002643237",
+    "genomic": [
+     4206727,
+     4208104
+    ],
+    "cdna": [
+     70,
+     1447
+    ],
+    "len": 1378
+   },
+   {
+    "id": "ENSE00003679094",
+    "genomic": [
+     4204533,
+     4204634
+    ],
+    "cdna": [
+     1448,
+     1549
+    ],
+    "len": 102
+   },
+   {
+    "id": "ENSE00003499555",
+    "genomic": [
+     4203166,
+     4203261
+    ],
+    "cdna": [
+     1550,
+     1645
+    ],
+    "len": 96
+   },
+   {
+    "id": "ENSE00003664189",
+    "genomic": [
+     4197799,
+     4197915
+    ],
+    "cdna": [
+     1646,
+     1762
+    ],
+    "len": 117
+   },
+   {
+    "id": "ENSE00003494197",
+    "genomic": [
+     4195553,
+     4195786
+    ],
+    "cdna": [
+     1763,
+     1996
+    ],
+    "len": 234
+   },
+   {
+    "id": "ENSE00003580311",
+    "genomic": [
+     4189374,
+     4192964
+    ],
+    "cdna": [
+     1997,
+     5587
+    ],
+    "len": 3591
+   }
+  ],
+  "variant_cDNA_CDS_c.526C>T": 526,
+  "variant_cDNA_abs": 534,
+  "variant_exon_index_transcript_order(1-based)": 2,
+  "exon_containing_variant": "ENSE00002643237",
+  "n_downstream_exons_after_variant_exon": 5,
+  "PTC_to_last_exon_junction_nt": 1462,
+  "NMD_rule_50_55nt": "PTC >50-55 nt upstream of the last exon-exon junction -> NMD",
+  "NMD_predicted": true,
+  "transcript_biotype_ensembl": "nonsense_mediated_decay",
+  "note": "ENST00000990818 (857-aa bypass transcript) uses the same downstream exons; the variant lies inside its 5'-extended exon 1 (starts chr16:4,206,953), so the stop codon at position 176 is retained in the 857-aa reading frame too."
+ },
+ "external_lookups": {
+  "gwas_catalog_v2_rs201805957": {
+   "totalElements": 0
+  },
+  "gwas_catalog_v2_rs9924822": {
+   "totalElements": 2
+  },
+  "gwas_catalog_v2_rs9922726": {
+   "totalElements": 1
+  },
+  "gwas_catalog_v2_rs58255304": {
+   "totalElements": 1
+  },
+  "open_targets_16_4207285_T_C": {
+   "count": 57,
+   "studies": [
+    "gtex-v10_txrev_artery_tibial_ensg00000185739_grp_2_contained_enst00000399609",
+    "gtex-v10_exon_adipose_subcutaneous_ensg00000185739_13_16_4206727_4208104",
+    "fusion_leafcutter_muscle_naive_16_4204634_4213706_clu_26899__",
+    "steinberg_2020_tx_low_grade_cartilage_naive_enst00000588111",
+    "gtex-v10_exon_muscle_ensg00000185739_13_16_4206727_4208104",
+    "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_s_4242007-4242080_4208104-4242007",
+    "gtex-v10_txrev_lung_ensg00000185739_grp_2_contained_enst00000399609",
+    "gtex-v10_exon_heart_left_ventricle_ensg00000185739_13_16_4206727_4208104",
+    "gtex-v10_txrev_thyroid_ensg00000185739_grp_2_contained_enst00000399609",
+    "gtex-v10_tx_colon_transverse_enst00000572111",
+    "gtex-v10_tx_heart_atrial_appendage_enst00000399609",
+    "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_s_4213706-4213835_4211631-4213705",
+    "gtex-v10_majiq_muscle_ensg00000185739_s_4203166-4203261_4197916-4203165",
+    "gtex-v10_majiq_muscle_ensg00000185739_t_4206727-4208104_4208105-4208415",
+    "gtex-v10_leafcutter_artery_tibial_16_4204634_4206727_clu_1915_-",
+    "GCST90692895",
+    "gtex-v10_majiq_muscle_ensg00000185739_s_4242007-4242080_4208104-4242007",
+    "UKB_PPP_EUR_ITGB6_P18564_OID20493_v1",
+    "gtex-v10_txrev_muscle_ensg00000185739_grp_2_contained_enst00000399609",
+    "GCST90860250",
+    "gtex-v10_exon_thyroid_ensg00000185739_13_16_4206727_4208104",
+    "gtex-v10_tx_artery_coronary_enst00000399609",
+    "fusion_tx_muscle_naive_enst00000399609",
+    "fusion_leafcutter_muscle_naive_16_4204634_4206953_clu_2522_-",
+    "fusion_exon_adipose_naive_ensg00000185739_13_16_4206727_4208104"
+   ]
+  },
+  "open_targets_16_4207280_A_C": {
+   "count": 8,
+   "studies": [
+    "gtex-v10_exon_adipose_subcutaneous_ensg00000185739_13_16_4206727_4208104",
+    "steinberg_2020_tx_low_grade_cartilage_naive_enst00000588111",
+    "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_t_4206727-4208104_4208105-4211514",
+    "gtex-v10_tx_adipose_visceral_enst00000572111",
+    "gtex-v10_exon_adipose_visceral_ensg00000185739_13_16_4206727_4208104",
+    "GCST90249653",
+    "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_t_4206727-4208104_4208105-4211514",
+    "gtex-v10_txrev_adipose_visceral_ensg00000185739_grp_2_contained_enst00000399609"
+   ]
+  },
+  "clinvar_rs201805957_hits": 0,
+  "clinvar_rs58255304_hits": 0
+ },
+ "gnomAD_constraint_SRL": {
+  "gene_id": "ENSG00000185739",
+  "symbol": "SRL",
+  "lof": null,
+  "mis": null,
+  "syn": null,
+  "obs_lof": null,
+  "exp_lof": null,
+  "oe_lof": null,
+  "oe_lof_lower": null,
+  "oe_lof_upper": null,
+  "pli": null,
+  "pLI": null
+ }
+}

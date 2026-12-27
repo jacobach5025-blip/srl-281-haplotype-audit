@@ -1,0 +1,116 @@
+# 업데이트: 2026-12-27 09:35 KST
+cff-version: 1.2.0
+message: "If you use this manuscript, dataset or code, please cite this record (Zenodo DOI NOT YET ISSUED — placeholder; local-only package, no remote push) and the prior independent work it builds on and corrects."
+type: software
+title: "Haplotype–missense architecture of the SRL (sarcalumenin) long-form exon and a chimera trap in the 932-aa sequence: an independent, honest audit of Claude Conjecture #281"
+abstract: >-
+  Independent computational audit of Claude Conjecture #281 (SRL, sarcalumenin, 16p13.3; rs58255304).
+  Phase 1 reproduces the molecular core (486/932/857 aa; gnomAD v4.1.1 reference homozygotes
+  17,298/75,984 = 22.77%, EAS 52.27%; 63 rs201805957 homozygotes) and shows that the 75-aa deletion
+  (residues 405-479 of the 932-aa protein) is a disordered acidic spacer (AlphaFold DB pLDDT 33.63,
+  100% < 50; D/E 25.3%; core 83.92; mouse/rabbit identity 42.7%/41.3%). Phase 2 maps the ancestry-resolved
+  phased haplotype structure of the long-form exon coding variants (1000 Genomes Phase 3, 2,504 samples,
+  5,008 haplotypes; 757 exon variants -> 53 coding -> 7 LD-core): 2,490/2,494 4-C deletion haplotypes
+  (99.84%) carry rs9924822-C (p.Asn294Ser) and rs9922726-C (p.Ser296Ala), only 5/2,514 5-C haplotypes
+  (0.20%) carry 294S, whereas 245/2,514 5-C haplotypes (9.75%; 4.8% overall; AMR 12.7%) carry 296A as a
+  recombinant class. The natural 932-aa sequence (UniProt Q86TD4-1; S294/A296) and the GRCh38-deletion-only
+  chimera (N294/S296) are biophysically equivalent (charge -108.0, pI 4.04) and differ only by a 5-C-only
+  N294-Q295-S296 sequon and a 77-aa tryptic peptide (7,849.990 vs 7,892.995 Da; delta +43.0058 Da);
+  no published MS peptide covers 294/296 (Li P1-P5; 41/41 Sarapultsev peptides match natural). Codons
+  294/296 sit at the 6.7th/3.1st phyloP100way percentile of insertion codons and match human in 3/29 and
+  6/29 mammalian long-form orthologues, rejecting the functional-missense hypothesis. Thale's public
+  SRL_932.fasta is the GRCh38-deletion-only chimera. rs201805957 (p.Gln176Ter; 63 homozygotes, 62 SAS)
+  lies 100% on 5-C (0 on 4-C), predicts NMD (PTC to last exon junction 1,462 nt) and cannot decouple
+  294S or the deletion from 296A. Three of six prepared AlphaFold Server inputs were executed (15 models): (i) SRL 932 (Q86TD4-1, natural
+  4-C sequence S294/A296) + SERCA2a (P16615-2), seed 11284, 5 models: ipTM 0.18-0.23, cross-chain PAE
+  median 31.5 A (min 18.6-29.2 A), IDR pLDDT 24.4-26.0, deleted 405-479 23.3-24.0, core 480-932 71.8-76.0,
+  294/296 0/5 contact <=4.5 A (294 19.23-37.50 A, 296 18.35-34.51 A; deleted segment 2.79 A in m2 only);
+  (ii) SRL 857 (ENSP00000660635, 5-C reference N294/S296) + SERCA2a, seed 11285, 5 models: ipTM 0.17-0.19,
+  cross-chain PAE median 31.3-31.5 A (min 24.2-26.7 A), IDR 21-404 pLDDT 23.5-25.7, core 405-857 74.7-76.3,
+  294/296 0/5 contact (294 10.36-60.54 A, 296 9.42-55.82 A; IDR min 0.72 A in m3 disordered-tail proximity
+  / collision-like artifact); (iii) SRL 857 4-C haplotype (S294/A296) monomer, seed 11287, 5 models: pTM
+  0.51-0.52, fraction_disordered 0.51-0.52, has_clash 0, core 405-857 mean CA pLDDT 86.5-86.8, IDR 21-404
+  22.0-22.4, 294(S) 17.9-20.7, 296(A) 20.4-22.2. Both complexes: uninformative / low-confidence negative for
+  a static 1:1 interface, not evidence of no binding; the monomer shows the 857 4-C core folds firmly, so the
+  lower core pLDDT in the co-folding complexes (~72-76) is read as static complex-search noise, not a fold
+  change from the 75-aa deletion. The other three inputs (473 + SERCA2a; 932 monomer; 857 5-C monomer)
+  remain unsubmitted. No wet-lab data; not peer reviewed.
+authors:
+  - name: "Gilboda (@gilboda1), Ph.D."
+    alias: gilboda1
+    orcid: "https://orcid.org/0009-0007-7658-6561"
+version: "1.0.0"
+date-released: 2026-12-27
+license: CC-BY-4.0
+keywords:
+  - sarcalumenin
+  - SRL
+  - rs58255304
+  - rs9924822
+  - rs9922726
+  - rs201805957
+  - 1000 Genomes
+  - phased haplotypes
+  - haplotype-missense confounding
+  - chimera sequence
+  - tryptic peptide
+  - phyloP100way
+  - AlphaFold Database
+  - AlphaFold Server
+  - SERCA2a
+  - Claude Conjecture 281
+  - 16p13.3
+identifiers:
+  - type: other
+    value: "DOI placeholder — Zenodo DOI not yet issued (local-only package; no GitHub repository, no remote push, no deposit)"
+    description: "Zenodo archive of this package (to be assigned at release)"
+  - type: other
+    value: "repository placeholder — https://github.com/gilboda1/srl-281-haplotype-audit (not yet created)"
+    description: "GitHub repository (placeholder; not created)"
+references:
+  - type: generic
+    title: "Claude Conjectures — Conjecture #281: A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin"
+    date-released: 2026-12-17
+    url: "https://conjectures.claude.com/genome-gazing/281"
+  - type: generic
+    title: "Claude Conjectures verifications (Catalog I, incl. #281): c281_auditor, c281_followup, c281_peer_reviewer, c281_remeasure_redteam, c281_librarian"
+    authors:
+      - name: "Andrew Robinson"
+    date-released: 2026-12-18
+    doi: "10.5281/zenodo.25368024"
+    url: "https://github.com/andrewrobinson8-blip/claude-conjectures-verifications"
+    notes: "Prior independent audit; already reported the 930/932 match to Q86TD4-1 with p.N294S/p.S296A and the UniProt flag correction."
+  - type: generic
+    title: "An agentic workflow for targeted DIA analysis of predicted SRL proteoforms"
+    authors:
+      - name: "Jiayi Li"
+    date-released: 2026-12-19
+    doi: "10.5281/zenodo.25405588"
+    url: "https://github.com/JayLeeCreates/Claude-Conjecture-281-SRL"
+  - type: generic
+    title: "SRL cardiac colocalization (splicing QTL x HCM and pulse rate)"
+    authors:
+      - name: "Ahmed Shaban Abdel Monsef"
+    date-released: 2026-12-20
+    doi: "10.5281/zenodo.25451443"
+    url: "https://github.com/Drphysiologistas/SRL-cardiac-colocalization"
+  - type: generic
+    title: "srl-rs58255304-allele-balance"
+    authors:
+      - name: "Jared Wilder"
+    date-released: 2026-12-21
+    url: "https://github.com/jaredwilder/srl-rs58255304-allele-balance"
+  - type: generic
+    title: "Peptide evidence for retention of sarcalumenin residues 405-479 in human muscle"
+    authors:
+      - name: "Alexey Sarapultsev"
+      - name: "Desheng Hu"
+    date-released: 2026-12-22
+    doi: "10.5281/zenodo.25532710"
+  - type: generic
+    title: "thale-srl-conjecture-281 v2.2.1-pre-host"
+    authors:
+      - name: "his-slowlife (Thale)"
+    date-released: 2026-12-26
+    url: "https://github.com/his-slowlife/thale-srl-conjecture-281"
+    notes: "Public pipeline derived SRL_932.fasta is the GRCh38-deletion-only chimera (N294/S296)."

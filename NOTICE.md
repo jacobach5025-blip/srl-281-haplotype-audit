@@ -1,0 +1,70 @@
+# NOTICE — attribution, AF3 terms, prior-work respect and licence scope
+
+**Version 1.0.0 · 업데이트: 2026-12-27 09:35 KST**
+
+> **Status note (2026-12-27 09:35 KST).** This is a **local-only** preprint package: no GitHub repository was created, no remote push was made, and no Zenodo deposit exists. All DOI and repository fields are placeholders. Three of the six prepared AlphaFold Server inputs were executed by the author — (i) `af3_srl932_serca2a_complex.json` (SRL 932 Q86TD4-1, S294/A296 + SERCA2a P16615-2; seed 11284; 5 models; received 2026-12-27 09:03 KST), (ii) `af3_srl857_serca2a_complex.json` (SRL 857 ENSP00000660635, N294/S296 + SERCA2a P16615-2; seed 11285; 5 models; received 2026-12-27 09:15 KST), and (iii) `af3_srl857_4Chap_monomer.json` (SRL 857 4-C haplotype, S294/A296, monomer; seed 11287; 5 models; received 2026-12-27 09:24 KST) — 15 models in total. The remaining three inputs (473 + SERCA2a; 932 monomer; 857 5-C monomer) are unsubmitted.
+
+## 1. Scope
+
+This package is the local record of a computational preprint prepared on 2026-12-27 (KST) that independently audits Claude Conjecture #281 (SRL / sarcalumenin, 16p13.3; `rs58255304`) after the first working report (Phase 1) and the deep-dissection phase (Phase 2). It contains no new wet-lab data and has not been peer reviewed.
+
+## 2. AI collaboration notice
+
+The analysis scripts, figures, manuscript text and this notice were prepared by Gilboda (@gilboda1), Ph.D., working with an AI research assistant (Claude-based agent, Anthropic) in the Gilboda one-person laboratory as a computational and editorial aid. All quantitative statements are traceable to the scripts in `scripts/` and the JSON/TSV files in `results/` and can be recomputed from public data. The author is responsible for all scientific claims, interpretations and errors. AI tools were not authors and are not listed as such.
+
+## 3. Prior independent work — respect and citation
+
+Conjecture #281 attracted at least six independent groups within nine days. Their work is prior to this package and is cited throughout; this package does not claim a "first audit". We explicitly acknowledge:
+
+- **Andrew Robinson** — Zenodo `10.5281/zenodo.25368024` (Catalog I; GitHub `andrewrobinson8-blip/claude-conjectures-verifications`, 2026-12-18): re-measured GRCh38/UniProt/gnomAD/GTEx/Open Targets audit; reported the 930/932 match to Q86TD4-1 with p.N294S/p.S296A; corrected the UniProt frameshift-flag interpretation; noted that rs201805957 cannot be bypassed; proposed the SomaScan p.S296A aptamer artefact.
+- **Jiayi Li** — Zenodo `10.5281/zenodo.25405588` (GitHub `JayLeeCreates/Claude-Conjecture-281-SRL`, 2026-12-19): targeted DIA of predicted SRL proteoforms; peptides P1–P5.
+- **Ahmed Shaban Abdel Monsef** — Zenodo `10.5281/zenodo.25451443` (GitHub `Drphysiologistas/SRL-cardiac-colocalization` v1.0.1, 2026-12-20): SRL splicing QTL × HCM / pulse-rate colocalisation.
+- **Jared Wilder** — GitHub `jaredwilder/srl-rs58255304-allele-balance` (2026-12-19–21): RNA allele-balance analysis.
+- **Alexey Sarapultsev & Desheng Hu** — Zenodo `10.5281/zenodo.25532710` (2026-12-22): peptide evidence for retention of residues 405–479; natural Q86TD4-1 sequence model.
+- **his-slowlife ("Thale")** — GitHub `his-slowlife/thale-srl-conjecture-281` v2.2.1-pre-host (2026-12-24–26): experimental protocol, gnomAD re-counts, AF3 protocol, conservation table. Note: their derived `reference/derived/SRL_932.fasta` is the GRCh38-deletion-only chimera (N294/S296), as shown in `MANUSCRIPT.md` §3.7; their charge/pI conclusions are unaffected, and one N-glycosylation sequon is chimera-specific.
+- **Anthropic** — *Claude Conjectures — Conjecture #281*, Version 1, 17 Dec 2026, <https://conjectures.claude.com/genome-gazing/281>.
+
+Prior-team files were read for comparison only; their content remains under their authors' terms, and nothing from them is relicensed here.
+
+## 4. AlphaFold terms and AF3 status
+
+- **AlphaFold Server output (three completed jobs: `SRL_932_Q86TD4_1__SERCA2a`, seed 11284, 5 models; `SRL_857_ENSP00000660635__SERCA2a`, seed 11285, 5 models; `SRL_857_4C_haplotype`, seed 11287, 5 models).** The summary confidence metrics (ipTM/pTM, chain pTM, chain-pair ipTM, chain-pair PAE minimum, fraction_disordered), PAE-derived statistics, pLDDT values and distances reported in `MANUSCRIPT.md` §3.9, `results/phase2/af3_srl932_serca2a_audit.json`, `results/phase2/af3_srl857_serca2a_audit.json`, `results/phase2/af3_serca2a_10model_comparison.json`, `results/phase2/af3_srl857_4c_monomer_audit.json` and `figures/fig4_af3_srl932_serca2a_audit.png` / `figures/fig5_af3_srl857_serca2a_audit.png` / `figures/fig6_af3_srl857_4c_monomer_audit.png` are derived from AlphaFold Server output and remain subject to the **AlphaFold Server Output Terms of Use** (`terms_of_use.md`; <https://alphafoldserver.com/output-terms>). Our use is non-commercial academic research with open publication; no commercial use, no automated ligand-docking, no model training. **No AF3 output coordinates (CIF), full_data JSON, PAE matrices or MSAs are redistributed**; the three output folders (262 MB + 247 MB + ~35 MB) are not included. AF3 reports neither ΔΔG nor binding affinity; both complex results are **uninformative / low-confidence negatives** for a static 1:1 interface and not evidence that SRL never binds SERCA2a; the monomer run tests fold only (core 405–857 pLDDT 86.5–86.8; IDR 22.0–22.4) and is not a binding test. Note the sequence difference: the 932 complex job used the natural 4-C sequence (S294/A296), the 857 complex job the 5-C reference sequence (N294/S296), and the 857 monomer job the hypothetical 4-C sequence (S294/A296).
+- **AlphaFold Server inputs.** The six job-request JSONs in `inputs/` are prepared inputs; three were executed (932 + SERCA2a, 857 + SERCA2a, 857 4-C monomer) and three are **unsubmitted** (473 + SERCA2a; 932 monomer; 857 5-C monomer) (see `inputs/README_inputs.md`). Submitting any of them requires the user to comply with the AlphaFold Server Output Terms of Use.
+- **AlphaFold DB (v6).** The pLDDT/PAE/secondary-structure analysis of AF-Q86TD4-1-F1 (932 aa) and AF-Q86TD4-F1 (473 aa) uses models from the AlphaFold Protein Structure Database (EMBL-EBI/DeepMind; CC BY 4.0), downloaded on 2026-12-27; the coordinate files are not redistributed.
+
+## 5. Licences
+
+- **Code** (`scripts/`): MIT Licence — `LICENSE`.
+- **Manuscript, derived results, figures and AF3 input JSONs** (`MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `results/`, `figures/`, `inputs/`): Creative Commons Attribution 4.0 International — `LICENSE-DATA`, except that AlphaFold Server output (and derivatives thereof) remains subject to the AlphaFold Server Output Terms of Use (§4).
+- **Source data** remain subject to their providers' terms. No individual-level human data are redistributed.
+
+## 6. Public data sources and attribution (accessed 2026-12-26/27 KST)
+
+| Source | Use | Link |
+|---|---|---|
+| Anthropic Claude Conjectures | Conjecture #281 (Version 1, 17 Dec 2026) | https://conjectures.claude.com/genome-gazing/281 |
+| Ensembl REST | gene/transcript lookup, overlap/region (757 variants), VEP, variation with genotypes (1000G Phase 3), LD, sequence | https://rest.ensembl.org |
+| gnomAD v4.1.1 GraphQL | `rs58255304`, `rs201805957`, gene constraint | https://gnomad.broadinstitute.org |
+| UniProt KB | Q86TD4 (isoforms 1–3), I3L4D6, P16615 (SERCA2a/b), mouse Q7TQ48, rabbit P13666, 29 mammal long forms | https://www.uniprot.org |
+| UCSC hg38 conservation tracks | phyloP100way, phastCons100way | https://genome.ucsc.edu |
+| AlphaFold Protein Structure Database v6 | AF-Q86TD4-1-F1 (932 aa), AF-Q86TD4-F1 (473 aa) | https://alphafold.ebi.ac.uk |
+| AlphaFold Server | three completed jobs: SRL 932 + SERCA2a (seed 11284, 09:03 KST), SRL 857 + SERCA2a (seed 11285, 09:15 KST), SRL 857 4-C monomer (seed 11287, 09:24 KST), 5 models each | https://alphafoldserver.com |
+| NCBI E-utilities / ClinVar | Gene 6345; variant and gene queries | https://www.ncbi.nlm.nih.gov/clinvar |
+| GWAS Catalog v2 | rs58255304, rs9924822, rs9922726, rs201805957 | https://www.ebi.ac.uk/gwas |
+| Open Targets | variant credible sets / colocalisation (26.06/26.09; v4) | https://platform.opentargets.org |
+| GTEx v10 / eQTL Catalogue | sQTL/eQTL (Phase 1 summary only) | https://gtexportal.org |
+| FinnGen R12/R13 · BioBank Japan PheWeb | cardiac association lookups (Phase 1) | https://r12.finngen.fi · https://pheweb.jp |
+| Prior-team public files | Robinson reports; Thale README/sequence audit/biophysics README/FASTA/ortholog table; Sarapultsev zip; Li PDF | See §3 and `MANUSCRIPT.md` Table 1, Table 16 |
+
+## 7. Analytical caveats (summary)
+
+- Conservation uses phyloP100way (100 vertebrates); the insertion is low-complexity and alignment-sensitive — "no conservation signal", not "no function".
+- N-glycosylation sequons and phosphorylation motifs are sequence-based predictions; no experimental evidence exists for the 294 NQS sequon.
+- 1000 Genomes Phase 3: 2,504 samples; small super-populations (SAS, AMR) and the 5-C·296A class (n = 245) give uncertain r².
+- rs201805957: no coded QRS/ECG association was computed; prior public GWAS nulls are quoted from Robinson.
+- Three AF3 jobs (out of six prepared; 15 models: 932 + SERCA2a and 857 + SERCA2a complexes; 857 4-C monomer): static, no ΔΔG, no affinity; the two complexes are low-confidence negatives; the monomer tests fold only. Three inputs unsubmitted (473 + SERCA2a; 932 monomer; 857 5-C monomer).
+- This is a computational preprint, not medical advice, and has not been peer reviewed. DOI: placeholder (not yet issued).
+
+## 8. Contact / citation
+
+Use `CITATION.cff` and the BibTeX entry in `README.md`. Author ORCID: `0009-0007-7658-6561` (<https://orcid.org/0009-0007-7658-6561>). Version 1.0.0, **업데이트: 2026-12-27 09:35 KST**. DOI: **not yet issued (placeholder)** — local-only package.

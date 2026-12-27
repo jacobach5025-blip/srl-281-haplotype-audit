@@ -1,0 +1,146 @@
+{
+ "ref_long_cdna_len": 5587,
+ "ref_long_cdna_matches_ensembl": true,
+ "ref_long_cds_len_nt": 1461,
+ "ref_long_protein_len": 486,
+ "ref_long_protein_matches_ensembl_486": true,
+ "variant_run_transcript_indices_0based": [
+  1414,
+  1418
+ ],
+ "variant_run_bases": "GGGGG",
+ "context_around_run": "AGGGACATCAGGGGGAGGGAGAGTC",
+ "del_cds_len_nt": 2799,
+ "del_protein_len": 932,
+ "del_protein_matches_UniProt_Q86TD4-1_932": false,
+ "del_first_diff": [
+  294,
+  "N",
+  "S"
+ ],
+ "bypass_cdna_len": 5574,
+ "bypass_cdna_matches_ensembl": true,
+ "bypass_cds_len_nt": 2574,
+ "bypass_protein_len": 857,
+ "bypass_protein_matches_ensembl_857": true,
+ "932_vs_857": {
+  "len932": 932,
+  "len857": 857,
+  "identical_prefix_residues": 404,
+  "identical_suffix_residues": 453,
+  "deleted_in_857_1based_incl": [
+   405,
+   479
+  ],
+  "deleted_len": 75,
+  "deleted_sequence": "GGDPQEAREPQEAREPQEGAELPEATGTTSHRDRGAQPGPEELNTESMGSETLDMKAEEPEEGHQGRESPIIVAQ"
+ },
+ "UniProt_Q86TD4-1_vs_GRCh38_del_allele_diffs": [
+  [
+   294,
+   "S",
+   "N"
+  ],
+  [
+   296,
+   "A",
+   "S"
+  ]
+ ],
+ "UniProt_Q86TD4-1_deleted_405_479_sequence": "GGDPQEAREPQEAREPQEGAELPEATGTTSHRDRGAQPGPEELNTESMGSETLDMKAEEPEEGHQGRESPIIVAQ",
+ "UniProt_932_minus_405_479_equals_857_except_diffs": false,
+ "UniProt_932_minus_405_479_vs_857_diffs": [
+  [
+   294,
+   "S",
+   "N"
+  ],
+  [
+   296,
+   "A",
+   "S"
+  ]
+ ],
+ "genomic_to_932_cds": {
+  "4206953": {
+   "cds_nt_0based": 1212,
+   "codon_1based": 405,
+   "phase": 0
+  },
+  "4208104": {
+   "cds_nt_0based": 61,
+   "codon_1based": 21,
+   "phase": 1
+  },
+  "4206727": {
+   "cds_nt_0based": 1437,
+   "codon_1based": 480,
+   "phase": 0
+  },
+  "4206755": {
+   "cds_nt_0based": 1409,
+   "codon_1based": 470,
+   "phase": 2
+  },
+  "4206758": {
+   "cds_nt_0based": 1406,
+   "codon_1based": 469,
+   "phase": 2
+  },
+  "4242007": {
+   "cds_nt_0based": 60,
+   "codon_1based": 21,
+   "phase": 0
+  },
+  "4204634": {
+   "cds_nt_0based": 1438,
+   "codon_1based": 480,
+   "phase": 1
+  }
+ },
+ "bypass_boundary_in_932": {
+  "cds_nt_0based": 1212,
+  "codon_1based": 405,
+  "phase": 0,
+  "aa_932_at_codon": "G",
+  "codons_removed": 75
+ },
+ "check_857_equals_932_minus_residues": true,
+ "check_deleted_is_75aa": 75,
+ "deleted_residue_range_by_boundary": [
+  405,
+  479
+ ],
+ "ref_vs_del_first_diff_nt_0based_in_cds": 1410,
+ "ref_vs_del_first_diff_codon": 471,
+ "ref_tail": {
+  "first_divergent_codon": 471,
+  "ref_aa_from_divergence": "EGESHHCCPGRDGGCK",
+  "del_aa_from_divergence_first30": "RESPIIVAQEETEDANEEAPLRDRSHIEKT"
+ },
+ "ref_486_prefix_identical_to_932": true,
+ "ref_protein_last_20": "GHQGEGESHHCCPGRDGGCK",
+ "ref_tail_diff_positions": null,
+ "canonical_473_matches_UniProt_Q86TD4-2": true,
+ "473_aligned_to_932": {
+  "starts_at_932_residue": null,
+  "matches_932_suffix": false
+ },
+ "isoform3_431_prefix_match_932": [
+  false,
+  true
+ ],
+ "exon6": {
+  "ref_len": 1378,
+  "del_len": 1377,
+  "bypass_len": 1152,
+  "mod3": {
+   "ref": 1,
+   "del": 0,
+   "bypass": 0
+  }
+ },
+ "exon6_nt_removed_by_bypass_vs_del": 226,
+ "exon6_aa_removed_by_bypass": 75
+}
+saved FASTA

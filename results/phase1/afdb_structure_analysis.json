@@ -1,0 +1,816 @@
+{
+ "model": {
+  "entry": "AF-Q86TD4-1-F1",
+  "version": "v6",
+  "n_res": 932,
+  "note": "AlphaFold DB v6 prediction for UniProt Q86TD4-1 isoform 2 (932 aa long form). Note: Q86TD4-1 differs from the GRCh38-encoded 932-aa sequence at residues 294 (S vs N) and 296 (A vs S)."
+ },
+ "whole_932": {
+  "range": [
+   1,
+   932
+  ],
+  "len": 932,
+  "mean_plddt": 59.28,
+  "median_plddt": 42.92,
+  "min": 25.2,
+  "max": 97.6,
+  "frac_ge90": 0.226,
+  "frac_70_90": 0.198,
+  "frac_50_70": 0.043,
+  "frac_lt50": 0.532,
+  "helix_frac": 0.286,
+  "sheet_frac": 0.05,
+  "turn_frac": 0.055,
+  "bend_frac": 0.038,
+  "coil_frac": 0.571
+ },
+ "signal_1_20": {
+  "range": [
+   1,
+   20
+  ],
+  "len": 20,
+  "mean_plddt": 51.38,
+  "median_plddt": 53.66,
+  "min": 36.5,
+  "max": 58.9,
+  "frac_ge90": 0.0,
+  "frac_70_90": 0.0,
+  "frac_50_70": 0.7,
+  "frac_lt50": 0.3,
+  "helix_frac": 0.5,
+  "sheet_frac": 0.0,
+  "turn_frac": 0.1,
+  "bend_frac": 0.05,
+  "coil_frac": 0.35
+ },
+ "insertion_21_479": {
+  "range": [
+   21,
+   479
+  ],
+  "len": 459,
+  "mean_plddt": 35.31,
+  "median_plddt": 34.88,
+  "min": 25.2,
+  "max": 50.6,
+  "frac_ge90": 0.0,
+  "frac_70_90": 0.0,
+  "frac_50_70": 0.002,
+  "frac_lt50": 0.998,
+  "helix_frac": 0.024,
+  "sheet_frac": 0.0,
+  "turn_frac": 0.0,
+  "bend_frac": 0.007,
+  "coil_frac": 0.969
+ },
+ "insertion_retained_21_404": {
+  "range": [
+   21,
+   404
+  ],
+  "len": 384,
+  "mean_plddt": 35.64,
+  "median_plddt": 35.23,
+  "min": 25.2,
+  "max": 50.6,
+  "frac_ge90": 0.0,
+  "frac_70_90": 0.0,
+  "frac_50_70": 0.003,
+  "frac_lt50": 0.997,
+  "helix_frac": 0.021,
+  "sheet_frac": 0.0,
+  "turn_frac": 0.0,
+  "bend_frac": 0.008,
+  "coil_frac": 0.971
+ },
+ "DELETED_405_479": {
+  "range": [
+   405,
+   479
+  ],
+  "len": 75,
+  "mean_plddt": 33.63,
+  "median_plddt": 33.66,
+  "min": 27.6,
+  "max": 44.0,
+  "frac_ge90": 0.0,
+  "frac_70_90": 0.0,
+  "frac_50_70": 0.0,
+  "frac_lt50": 1.0,
+  "helix_frac": 0.04,
+  "sheet_frac": 0.0,
+  "turn_frac": 0.0,
+  "bend_frac": 0.0,
+  "coil_frac": 0.96
+ },
+ "canonical_part_480_932": {
+  "range": [
+   480,
+   932
+  ],
+  "len": 453,
+  "mean_plddt": 83.92,
+  "median_plddt": 89.5,
+  "min": 29.7,
+  "max": 97.6,
+  "frac_ge90": 0.466,
+  "frac_70_90": 0.408,
+  "frac_50_70": 0.055,
+  "frac_lt50": 0.071,
+  "helix_frac": 0.543,
+  "sheet_frac": 0.104,
+  "turn_frac": 0.108,
+  "bend_frac": 0.068,
+  "coil_frac": 0.177
+ },
+ "composition": {
+  "insertion_21_479": {
+   "len": 459,
+   "D_E_frac": 0.268,
+   "K_R_frac": 0.044,
+   "net_charge_approx": -103,
+   "P_frac": 0.105,
+   "G_frac": 0.15,
+   "E_frac": 0.211,
+   "S_frac": 0.087,
+   "unique_aa": 19,
+   "seq": "ELQVSASGGTEDVGNLLENHFSAGDASLEEKERALYADTAPQDKKLLLHYPDGREAESPKKTPASAASAGPDPEASLSNASATESPPPGERDDRDAAGPGEEKNGPPVASALPPGGAKGPVEEEWPEPSSGEGQGEEETGFGLPTEGTASGEAGGQAGGHELPEEVQEVQGDSLVQGAVAGTAEPKAEGASPHSEGDGVGPLNAEAEGSPGPGEEPAVPEGAPDVAAVGGESEPDIDTQASEGTEDQGEPGPAAEASAEPGGAQSVKAGDTEESQAPEMTEEDADEASSEEESGDGSGSEEEGGVPSEEESEEDSGDGASSEEAEGASEEATEPQEAGEPQEAREPQEGGDLQEAEESQEGGDPQEAEEPQEGGAPQEGGEPQEGGDPQEAREPQEAREPQEGAELPEATGTTSHRDRGAQPGPEELNTESMGSETLDMKAEEPEEGHQGRESPIIVAQ"
+  },
+  "retained_21_404": {
+   "len": 384,
+   "D_E_frac": 0.271,
+   "K_R_frac": 0.036,
+   "net_charge_approx": -90,
+   "P_frac": 0.104,
+   "G_frac": 0.156,
+   "E_frac": 0.211,
+   "S_frac": 0.094,
+   "unique_aa": 19,
+   "seq": "ELQVSASGGTEDVGNLLENHFSAGDASLEEKERALYADTAPQDKKLLLHYPDGREAESPKKTPASAASAGPDPEASLSNASATESPPPGERDDRDAAGPGEEKNGPPVASALPPGGAKGPVEEEWPEPSSGEGQGEEETGFGLPTEGTASGEAGGQAGGHELPEEVQEVQGDSLVQGAVAGTAEPKAEGASPHSEGDGVGPLNAEAEGSPGPGEEPAVPEGAPDVAAVGGESEPDIDTQASEGTEDQGEPGPAAEASAEPGGAQSVKAGDTEESQAPEMTEEDADEASSEEESGDGSGSEEEGGVPSEEESEEDSGDGASSEEAEGASEEATEPQEAGEPQEAREPQEGGDLQEAEESQEGGDPQEAEEPQEGGAPQEGGEPQE"
+  },
+  "deleted_405_479": {
+   "len": 75,
+   "D_E_frac": 0.253,
+   "K_R_frac": 0.08,
+   "net_charge_approx": -13,
+   "P_frac": 0.107,
+   "G_frac": 0.12,
+   "E_frac": 0.213,
+   "S_frac": 0.053,
+   "unique_aa": 16,
+   "seq": "GGDPQEAREPQEAREPQEGAELPEATGTTSHRDRGAQPGPEELNTESMGSETLDMKAEEPEEGHQGRESPIIVAQ"
+  },
+  "canonical_480_932": {
+   "len": 453,
+   "D_E_frac": 0.141,
+   "K_R_frac": 0.126,
+   "net_charge_approx": -7,
+   "P_frac": 0.051,
+   "G_frac": 0.053,
+   "E_frac": 0.086,
+   "S_frac": 0.057,
+   "unique_aa": 20,
+   "seq": "EETEDANEEAPLRDRSHIEKTLMLNEDKPSDDYSAVLQRLRKIYHSSIKPLEQSYKYNELRQHEITDGEITSKPMVLFLGPWSVGKSTMINYLLGLENTRYQLYTGAEPTTSEFTVLMHGPKLKTIEGIVMAADSARSFSPLEKFGQNFLEKLIGIEVPHKLLERVTFVDTPGIIENRKQQERGYPFNDVCQWFIDRADLIFVVFDPTKLDVGLELEMLFRQLKGRESQIRIILNKADNLATQMLMRVYGALFWSLAPLINVTEPPRVYVSSFWPQEYKPDTHQELFLQEEISLLEDLNQVIENRLENKIAFIRQHAIRVRIHALLVDRYLQTYKDKMTFFSDGELVFKDIVEDPDKFYIFKTILAKTNVSKFDLPNREAYKDFFGINPISSFKLLSQQCSYMGGCFLEKIERAITQELPGLLGSLGLGKNPGALNCDKTGCSETPKNRYRKH"
+  }
+ },
+ "fraction_of_insertion_plddt_below_50": 0.998,
+ "deleted_segment_plddt_lt50_count": 75,
+ "deleted_segment_low_plddt_positions": [
+  405,
+  406,
+  407,
+  408,
+  409,
+  410,
+  411,
+  412,
+  413,
+  414,
+  415,
+  416,
+  417,
+  418,
+  419,
+  420,
+  421,
+  422,
+  423,
+  424
+ ],
+ "pae": {
+  "deleted_405_479_mean_pae": 19.57,
+  "insertion_21_404_mean_pae": 26.99,
+  "canonical_480_932_mean_pae": 9.25,
+  "deleted_vs_rest_mean_pae": 29.81,
+  "retained21_404_vs_canonical480_932": 30.3,
+  "whole_mean_pae": 24.09
+ },
+ "deleted_region_residues": [
+  {
+   "res": 400,
+   "aa": "G",
+   "plddt": 32.97,
+   "ss": "C"
+  },
+  {
+   "res": 401,
+   "aa": "E",
+   "plddt": 33.03,
+   "ss": "C"
+  },
+  {
+   "res": 402,
+   "aa": "P",
+   "plddt": 36.72,
+   "ss": "C"
+  },
+  {
+   "res": 403,
+   "aa": "Q",
+   "plddt": 31.69,
+   "ss": "C"
+  },
+  {
+   "res": 404,
+   "aa": "E",
+   "plddt": 36.38,
+   "ss": "C"
+  },
+  {
+   "res": 405,
+   "aa": "G",
+   "plddt": 32.38,
+   "ss": "C"
+  },
+  {
+   "res": 406,
+   "aa": "G",
+   "plddt": 32.84,
+   "ss": "C"
+  },
+  {
+   "res": 407,
+   "aa": "D",
+   "plddt": 33.16,
+   "ss": "C"
+  },
+  {
+   "res": 408,
+   "aa": "P",
+   "plddt": 44.03,
+   "ss": "C"
+  },
+  {
+   "res": 409,
+   "aa": "Q",
+   "plddt": 31.34,
+   "ss": "C"
+  },
+  {
+   "res": 410,
+   "aa": "E",
+   "plddt": 33.59,
+   "ss": "C"
+  },
+  {
+   "res": 411,
+   "aa": "A",
+   "plddt": 34.66,
+   "ss": "C"
+  },
+  {
+   "res": 412,
+   "aa": "R",
+   "plddt": 30.61,
+   "ss": "H"
+  },
+  {
+   "res": 413,
+   "aa": "E",
+   "plddt": 37.94,
+   "ss": "H"
+  },
+  {
+   "res": 414,
+   "aa": "P",
+   "plddt": 34.0,
+   "ss": "H"
+  },
+  {
+   "res": 415,
+   "aa": "Q",
+   "plddt": 30.2,
+   "ss": "C"
+  },
+  {
+   "res": 416,
+   "aa": "E",
+   "plddt": 34.69,
+   "ss": "C"
+  },
+  {
+   "res": 417,
+   "aa": "A",
+   "plddt": 32.38,
+   "ss": "C"
+  },
+  {
+   "res": 418,
+   "aa": "R",
+   "plddt": 30.55,
+   "ss": "C"
+  },
+  {
+   "res": 419,
+   "aa": "E",
+   "plddt": 33.78,
+   "ss": "C"
+  },
+  {
+   "res": 420,
+   "aa": "P",
+   "plddt": 29.5,
+   "ss": "C"
+  },
+  {
+   "res": 421,
+   "aa": "Q",
+   "plddt": 27.58,
+   "ss": "C"
+  },
+  {
+   "res": 422,
+   "aa": "E",
+   "plddt": 33.97,
+   "ss": "C"
+  },
+  {
+   "res": 423,
+   "aa": "G",
+   "plddt": 28.7,
+   "ss": "C"
+  },
+  {
+   "res": 424,
+   "aa": "A",
+   "plddt": 32.34,
+   "ss": "C"
+  },
+  {
+   "res": 425,
+   "aa": "E",
+   "plddt": 28.7,
+   "ss": "C"
+  },
+  {
+   "res": 426,
+   "aa": "L",
+   "plddt": 32.69,
+   "ss": "C"
+  },
+  {
+   "res": 427,
+   "aa": "P",
+   "plddt": 32.25,
+   "ss": "C"
+  },
+  {
+   "res": 428,
+   "aa": "E",
+   "plddt": 27.86,
+   "ss": "C"
+  },
+  {
+   "res": 429,
+   "aa": "A",
+   "plddt": 34.88,
+   "ss": "C"
+  },
+  {
+   "res": 430,
+   "aa": "T",
+   "plddt": 28.52,
+   "ss": "C"
+  },
+  {
+   "res": 431,
+   "aa": "G",
+   "plddt": 32.53,
+   "ss": "C"
+  },
+  {
+   "res": 432,
+   "aa": "T",
+   "plddt": 28.17,
+   "ss": "C"
+  },
+  {
+   "res": 433,
+   "aa": "T",
+   "plddt": 29.83,
+   "ss": "C"
+  },
+  {
+   "res": 434,
+   "aa": "S",
+   "plddt": 32.56,
+   "ss": "C"
+  },
+  {
+   "res": 435,
+   "aa": "H",
+   "plddt": 33.81,
+   "ss": "C"
+  },
+  {
+   "res": 436,
+   "aa": "R",
+   "plddt": 31.56,
+   "ss": "C"
+  },
+  {
+   "res": 437,
+   "aa": "D",
+   "plddt": 34.41,
+   "ss": "C"
+  },
+  {
+   "res": 438,
+   "aa": "R",
+   "plddt": 34.59,
+   "ss": "C"
+  },
+  {
+   "res": 439,
+   "aa": "G",
+   "plddt": 29.62,
+   "ss": "C"
+  },
+  {
+   "res": 440,
+   "aa": "A",
+   "plddt": 35.16,
+   "ss": "C"
+  },
+  {
+   "res": 441,
+   "aa": "Q",
+   "plddt": 34.31,
+   "ss": "C"
+  },
+  {
+   "res": 442,
+   "aa": "P",
+   "plddt": 39.78,
+   "ss": "C"
+  },
+  {
+   "res": 443,
+   "aa": "G",
+   "plddt": 33.56,
+   "ss": "C"
+  },
+  {
+   "res": 444,
+   "aa": "P",
+   "plddt": 43.09,
+   "ss": "C"
+  },
+  {
+   "res": 445,
+   "aa": "E",
+   "plddt": 36.38,
+   "ss": "C"
+  },
+  {
+   "res": 446,
+   "aa": "E",
+   "plddt": 34.66,
+   "ss": "C"
+  },
+  {
+   "res": 447,
+   "aa": "L",
+   "plddt": 38.72,
+   "ss": "C"
+  },
+  {
+   "res": 448,
+   "aa": "N",
+   "plddt": 34.22,
+   "ss": "C"
+  },
+  {
+   "res": 449,
+   "aa": "T",
+   "plddt": 34.12,
+   "ss": "C"
+  },
+  {
+   "res": 450,
+   "aa": "E",
+   "plddt": 35.06,
+   "ss": "C"
+  },
+  {
+   "res": 451,
+   "aa": "S",
+   "plddt": 37.59,
+   "ss": "C"
+  },
+  {
+   "res": 452,
+   "aa": "M",
+   "plddt": 35.94,
+   "ss": "C"
+  },
+  {
+   "res": 453,
+   "aa": "G",
+   "plddt": 35.62,
+   "ss": "C"
+  },
+  {
+   "res": 454,
+   "aa": "S",
+   "plddt": 37.97,
+   "ss": "C"
+  },
+  {
+   "res": 455,
+   "aa": "E",
+   "plddt": 37.16,
+   "ss": "C"
+  },
+  {
+   "res": 456,
+   "aa": "T",
+   "plddt": 35.94,
+   "ss": "C"
+  },
+  {
+   "res": 457,
+   "aa": "L",
+   "plddt": 37.16,
+   "ss": "C"
+  },
+  {
+   "res": 458,
+   "aa": "D",
+   "plddt": 37.22,
+   "ss": "C"
+  },
+  {
+   "res": 459,
+   "aa": "M",
+   "plddt": 37.09,
+   "ss": "C"
+  },
+  {
+   "res": 460,
+   "aa": "K",
+   "plddt": 37.16,
+   "ss": "C"
+  },
+  {
+   "res": 461,
+   "aa": "A",
+   "plddt": 30.16,
+   "ss": "C"
+  },
+  {
+   "res": 462,
+   "aa": "E",
+   "plddt": 35.53,
+   "ss": "C"
+  },
+  {
+   "res": 463,
+   "aa": "E",
+   "plddt": 30.36,
+   "ss": "C"
+  },
+  {
+   "res": 464,
+   "aa": "P",
+   "plddt": 39.88,
+   "ss": "C"
+  },
+  {
+   "res": 465,
+   "aa": "E",
+   "plddt": 35.66,
+   "ss": "C"
+  },
+  {
+   "res": 466,
+   "aa": "E",
+   "plddt": 31.19,
+   "ss": "C"
+  },
+  {
+   "res": 467,
+   "aa": "G",
+   "plddt": 31.2,
+   "ss": "C"
+  },
+  {
+   "res": 468,
+   "aa": "H",
+   "plddt": 35.97,
+   "ss": "C"
+  },
+  {
+   "res": 469,
+   "aa": "Q",
+   "plddt": 30.52,
+   "ss": "C"
+  },
+  {
+   "res": 470,
+   "aa": "G",
+   "plddt": 32.69,
+   "ss": "C"
+  },
+  {
+   "res": 471,
+   "aa": "R",
+   "plddt": 33.25,
+   "ss": "C"
+  },
+  {
+   "res": 472,
+   "aa": "E",
+   "plddt": 29.95,
+   "ss": "C"
+  },
+  {
+   "res": 473,
+   "aa": "S",
+   "plddt": 33.28,
+   "ss": "C"
+  },
+  {
+   "res": 474,
+   "aa": "P",
+   "plddt": 34.78,
+   "ss": "C"
+  },
+  {
+   "res": 475,
+   "aa": "I",
+   "plddt": 34.16,
+   "ss": "C"
+  },
+  {
+   "res": 476,
+   "aa": "I",
+   "plddt": 33.66,
+   "ss": "C"
+  },
+  {
+   "res": 477,
+   "aa": "V",
+   "plddt": 32.38,
+   "ss": "C"
+  },
+  {
+   "res": 478,
+   "aa": "A",
+   "plddt": 30.42,
+   "ss": "C"
+  },
+  {
+   "res": 479,
+   "aa": "Q",
+   "plddt": 28.84,
+   "ss": "C"
+  },
+  {
+   "res": 480,
+   "aa": "E",
+   "plddt": 32.41,
+   "ss": "C"
+  },
+  {
+   "res": 481,
+   "aa": "E",
+   "plddt": 29.69,
+   "ss": "C"
+  },
+  {
+   "res": 482,
+   "aa": "T",
+   "plddt": 30.02,
+   "ss": "C"
+  },
+  {
+   "res": 483,
+   "aa": "E",
+   "plddt": 31.97,
+   "ss": "C"
+  },
+  {
+   "res": 484,
+   "aa": "D",
+   "plddt": 31.48,
+   "ss": "C"
+  }
+ ],
+ "model_473": {
+  "whole": {
+   "range": [
+    1,
+    473
+   ],
+   "mean_plddt": 84.21,
+   "min": 28.2,
+   "frac_lt50": 0.108,
+   "helix_frac": 0.0
+  },
+  "residues_21_473": {
+   "range": [
+    21,
+    473
+   ],
+   "mean_plddt": 86.12,
+   "min": 29.6,
+   "frac_lt50": 0.071,
+   "helix_frac": 0.0
+  },
+  "n": 473,
+  "seq_matches_932_480_932": true,
+  "note": "473 model = UniProt Q86TD4-2 canonical short form; residues 21-473 are identical to 932-aa residues 480-932 (checked)",
+  "mean_plddt_473_res21_473": 86.12,
+  "mean_plddt_932_res480_932": 83.92
+ },
+ "ss_source": "AlphaFold DB mmCIF _struct_conf (HELX*/STRN->H/E, TURN->T, BEND->B, else C); PDB file itself has no HELIX/SHEET records",
+ "deleted_profile_10aa_windows": [
+  {
+   "range": [
+    405,
+    414
+   ],
+   "mean_plddt": 34.5,
+   "ss": "CCCCCCCHHH"
+  },
+  {
+   "range": [
+    415,
+    424
+   ],
+   "mean_plddt": 31.4,
+   "ss": "CCCCCCCCCC"
+  },
+  {
+   "range": [
+    425,
+    434
+   ],
+   "mean_plddt": 30.8,
+   "ss": "CCCCCCCCCC"
+  },
+  {
+   "range": [
+    435,
+    444
+   ],
+   "mean_plddt": 35.0,
+   "ss": "CCCCCCCCCC"
+  },
+  {
+   "range": [
+    445,
+    454
+   ],
+   "mean_plddt": 36.0,
+   "ss": "CCCCCCCCCC"
+  },
+  {
+   "range": [
+    455,
+    464
+   ],
+   "mean_plddt": 35.8,
+   "ss": "CCCCCCCCCC"
+  },
+  {
+   "range": [
+    465,
+    474
+   ],
+   "mean_plddt": 32.8,
+   "ss": "CCCCCCCCCC"
+  },
+  {
+   "range": [
+    475,
+    484
+   ],
+   "mean_plddt": 31.5,
+   "ss": "CCCCCCCCCC"
+  }
+ ]
+}

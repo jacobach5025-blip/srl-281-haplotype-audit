@@ -1,0 +1,3573 @@
+{
+ "dataset": "1000 Genomes Phase 3 (Ensembl REST /variation?genotypes=1), 2,504 panel samples",
+ "n_samples_used": 2504,
+ "n_haplotypes": 5008,
+ "index_variant": "rs58255304",
+ "index_allele_def": "del4 = 4-C allele (CCCC, rs58255304-T = in-frame 932-aa/857-aa haplotype); 5C = CCCCC reference; 3C rare excluded",
+ "index_allele_counts_haplotypes": {
+  "CCCC": 2494,
+  "CCCCC": 2514
+ },
+ "n_3C_haplotypes_excluded": 0,
+ "n_coding_variants_screened": 52,
+ "ld_vs_index": {
+  "rs76859811": {
+   "ALL": {
+    "allele": "C",
+    "r2": 0.024324,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.97644,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 4890,
+    "n_both": 2376
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "A",
+    "r2": 0.026149,
+    "dprime": 1.0,
+    "pA": 0.78139,
+    "pB": 0.08548,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 113,
+    "n_both": 113
+   },
+   "AMR": {
+    "allele": "A",
+    "r2": 0.01182,
+    "dprime": 1.0,
+    "pA": 0.3804,
+    "pB": 0.0072,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 5,
+    "n_both": 5
+   }
+  },
+  "rs558099301": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.000604,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.0006,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 3,
+    "n_both": 3
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "T",
+    "r2": 0.000636,
+    "dprime": 1.0,
+    "pA": 0.78139,
+    "pB": 0.00227,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 3,
+    "n_both": 3
+   },
+   "AMR": null
+  },
+  "rs571721176": {
+   "ALL": {
+    "allele": "C",
+    "r2": 0.000403,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.9996,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5006,
+    "n_both": 2492
+   },
+   "EAS": null,
+   "SAS": {
+    "allele": "T",
+    "r2": 0.003338,
+    "dprime": 1.0,
+    "pA": 0.38037,
+    "pB": 0.00204,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 2,
+    "n_both": 2
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs139237441": {
+   "ALL": {
+    "allele": "A",
+    "r2": 0.004448,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.00439,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 22,
+    "n_both": 22
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "A",
+    "r2": 0.004735,
+    "dprime": 1.0,
+    "pA": 0.78139,
+    "pB": 0.01664,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 22,
+    "n_both": 22
+   },
+   "AMR": null
+  },
+  "rs560825160": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.000991,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.001,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5,
+    "n_both": 0
+   },
+   "EAS": null,
+   "SAS": {
+    "allele": "T",
+    "r2": 0.003154,
+    "dprime": -1.0,
+    "pA": 0.38037,
+    "pB": 0.00511,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 5,
+    "n_both": 0
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs9932277": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.008144,
+    "dprime": 0.954726,
+    "pA": 0.498,
+    "pB": 0.00879,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 44,
+    "n_both": 43
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "C",
+    "r2": 0.007068,
+    "dprime": -0.888429,
+    "pA": 0.78139,
+    "pB": 0.96899,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1281,
+    "n_both": 993
+   },
+   "AMR": {
+    "allele": "T",
+    "r2": 0.007071,
+    "dprime": 1.0,
+    "pA": 0.3804,
+    "pB": 0.00432,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 3,
+    "n_both": 3
+   }
+  },
+  "rs149565912": {
+   "ALL": {
+    "allele": "A",
+    "r2": 0.00091,
+    "dprime": 0.750994,
+    "pA": 0.498,
+    "pB": 0.0016,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 8,
+    "n_both": 7
+   },
+   "EAS": {
+    "allele": "G",
+    "r2": 0.012414,
+    "dprime": -1.0,
+    "pA": 0.3254,
+    "pB": 0.99405,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 1002,
+    "n_both": 322
+   },
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "G",
+    "r2": 0.000702,
+    "dprime": 0.360116,
+    "pA": 0.78139,
+    "pB": 0.99849,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1320,
+    "n_both": 1032
+   },
+   "AMR": null
+  },
+  "rs563346712": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.000198,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.9998,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5007,
+    "n_both": 2494
+   },
+   "EAS": {
+    "allele": "A",
+    "r2": 0.000479,
+    "dprime": -1.0,
+    "pA": 0.3254,
+    "pB": 0.00099,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 1,
+    "n_both": 0
+   },
+   "SAS": null,
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs191254494": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.000198,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.0002,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 1,
+    "n_both": 0
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": null,
+   "AMR": {
+    "allele": "C",
+    "r2": 0.000886,
+    "dprime": 1.0,
+    "pA": 0.3804,
+    "pB": 0.99856,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 693,
+    "n_both": 264
+   }
+  },
+  "rs551606053": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.000201,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.9998,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5007,
+    "n_both": 2493
+   },
+   "EAS": null,
+   "SAS": {
+    "allele": "G",
+    "r2": 0.001667,
+    "dprime": -1.0,
+    "pA": 0.38037,
+    "pB": 0.99898,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 977,
+    "n_both": 371
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs9932288": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.008144,
+    "dprime": 0.954726,
+    "pA": 0.498,
+    "pB": 0.00879,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 44,
+    "n_both": 43
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "C",
+    "r2": 0.007068,
+    "dprime": -0.888429,
+    "pA": 0.78139,
+    "pB": 0.96899,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1281,
+    "n_both": 993
+   },
+   "AMR": {
+    "allele": "T",
+    "r2": 0.007071,
+    "dprime": 1.0,
+    "pA": 0.3804,
+    "pB": 0.00432,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 3,
+    "n_both": 3
+   }
+  },
+  "rs527672233": {
+   "ALL": {
+    "allele": "C",
+    "r2": 0.000403,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.9996,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5006,
+    "n_both": 2492
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "C",
+    "r2": 0.000424,
+    "dprime": -1.0,
+    "pA": 0.78139,
+    "pB": 0.99849,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1320,
+    "n_both": 1031
+   },
+   "AMR": null
+  },
+  "rs547841934": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.000201,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.9998,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5007,
+    "n_both": 2493
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": null,
+   "AMR": {
+    "allele": "G",
+    "r2": 0.00235,
+    "dprime": -1.0,
+    "pA": 0.3804,
+    "pB": 0.99856,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 693,
+    "n_both": 263
+   }
+  },
+  "rs13334970": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.453314,
+    "dprime": -0.997444,
+    "pA": 0.498,
+    "pB": 0.6887,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 3449,
+    "n_both": 937
+   },
+   "EAS": {
+    "allele": "A",
+    "r2": 0.323339,
+    "dprime": 1.0,
+    "pA": 0.3254,
+    "pB": 0.13492,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 136,
+    "n_both": 136
+   },
+   "SAS": {
+    "allele": "A",
+    "r2": 0.500906,
+    "dprime": 1.0,
+    "pA": 0.38037,
+    "pB": 0.23517,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 230,
+    "n_both": 230
+   },
+   "EUR": {
+    "allele": "G",
+    "r2": 0.410799,
+    "dprime": -1.0,
+    "pA": 0.49404,
+    "pB": 0.71372,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 718,
+    "n_both": 209
+   },
+   "AFR": {
+    "allele": "G",
+    "r2": 0.345902,
+    "dprime": -0.98762,
+    "pA": 0.78139,
+    "pB": 0.441,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 583,
+    "n_both": 296
+   },
+   "AMR": {
+    "allele": "G",
+    "r2": 0.512081,
+    "dprime": -1.0,
+    "pA": 0.3804,
+    "pB": 0.76081,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 528,
+    "n_both": 98
+   }
+  },
+  "rs550310846": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.000198,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.0002,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 1,
+    "n_both": 0
+   },
+   "EAS": {
+    "allele": "C",
+    "r2": 0.000479,
+    "dprime": 1.0,
+    "pA": 0.3254,
+    "pB": 0.99901,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 1007,
+    "n_both": 328
+   },
+   "SAS": null,
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs76319857": {
+   "ALL": {
+    "allele": "A",
+    "r2": 0.001411,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.0014,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 7,
+    "n_both": 7
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "A",
+    "r2": 0.001276,
+    "dprime": 1.0,
+    "pA": 0.78139,
+    "pB": 0.00454,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 6,
+    "n_both": 6
+   },
+   "AMR": {
+    "allele": "G",
+    "r2": 0.00235,
+    "dprime": -1.0,
+    "pA": 0.3804,
+    "pB": 0.99856,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 693,
+    "n_both": 263
+   }
+  },
+  "rs9932378": {
+   "ALL": {
+    "allele": "C",
+    "r2": 0.230042,
+    "dprime": -0.995748,
+    "pA": 0.498,
+    "pB": 0.8129,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 4071,
+    "n_both": 1559
+   },
+   "EAS": {
+    "allele": "C",
+    "r2": 0.483435,
+    "dprime": -0.992319,
+    "pA": 0.3254,
+    "pB": 0.80853,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 815,
+    "n_both": 136
+   },
+   "SAS": {
+    "allele": "C",
+    "r2": 0.276702,
+    "dprime": -1.0,
+    "pA": 0.38037,
+    "pB": 0.85481,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 836,
+    "n_both": 230
+   },
+   "EUR": {
+    "allele": "C",
+    "r2": 0.268565,
+    "dprime": -1.0,
+    "pA": 0.49404,
+    "pB": 0.79225,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 797,
+    "n_both": 288
+   },
+   "AFR": {
+    "allele": "C",
+    "r2": 0.077889,
+    "dprime": -0.984494,
+    "pA": 0.78139,
+    "pB": 0.77685,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1027,
+    "n_both": 739
+   },
+   "AMR": {
+    "allele": "C",
+    "r2": 0.267821,
+    "dprime": -1.0,
+    "pA": 0.3804,
+    "pB": 0.85879,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 596,
+    "n_both": 166
+   }
+  },
+  "rs558211940": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.000198,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.0002,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 1,
+    "n_both": 0
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": null,
+   "AMR": {
+    "allele": "C",
+    "r2": 0.000886,
+    "dprime": 1.0,
+    "pA": 0.3804,
+    "pB": 0.99856,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 693,
+    "n_both": 264
+   }
+  },
+  "rs60969882": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.003028,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.003,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 15,
+    "n_both": 15
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "G",
+    "r2": 0.002994,
+    "dprime": 1.0,
+    "pA": 0.78139,
+    "pB": 0.01059,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 14,
+    "n_both": 14
+   },
+   "AMR": {
+    "allele": "G",
+    "r2": 0.00235,
+    "dprime": 1.0,
+    "pA": 0.3804,
+    "pB": 0.00144,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 1,
+    "n_both": 1
+   }
+  },
+  "rs74003230": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.004854,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.00479,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 24,
+    "n_both": 24
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "A",
+    "r2": 0.004735,
+    "dprime": -1.0,
+    "pA": 0.78139,
+    "pB": 0.98336,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1300,
+    "n_both": 1011
+   },
+   "AMR": {
+    "allele": "T",
+    "r2": 0.004707,
+    "dprime": 1.0,
+    "pA": 0.3804,
+    "pB": 0.00288,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 2,
+    "n_both": 2
+   }
+  },
+  "rs183840541": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.000793,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.9992,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5004,
+    "n_both": 2494
+   },
+   "EAS": null,
+   "SAS": {
+    "allele": "T",
+    "r2": 0.000628,
+    "dprime": 1.0,
+    "pA": 0.38037,
+    "pB": 0.99898,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 977,
+    "n_both": 372
+   },
+   "EUR": {
+    "allele": "T",
+    "r2": 0.001945,
+    "dprime": 1.0,
+    "pA": 0.49404,
+    "pB": 0.99801,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 1004,
+    "n_both": 497
+   },
+   "AFR": {
+    "allele": "C",
+    "r2": 0.002706,
+    "dprime": -1.0,
+    "pA": 0.78139,
+    "pB": 0.00076,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1,
+    "n_both": 0
+   },
+   "AMR": null
+  },
+  "rs574634569": {
+   "ALL": {
+    "allele": "C",
+    "r2": 0.000806,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.9992,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5004,
+    "n_both": 2490
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "T",
+    "r2": 0.000849,
+    "dprime": 1.0,
+    "pA": 0.78139,
+    "pB": 0.00303,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 4,
+    "n_both": 4
+   },
+   "AMR": null
+  },
+  "rs543354159": {
+   "ALL": {
+    "allele": "A",
+    "r2": 0.000403,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.0004,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 2,
+    "n_both": 2
+   },
+   "EAS": null,
+   "SAS": {
+    "allele": "G",
+    "r2": 0.003338,
+    "dprime": -1.0,
+    "pA": 0.38037,
+    "pB": 0.99796,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 976,
+    "n_both": 370
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs9922726": {
+   "ALL": {
+    "allele": "C",
+    "r2": 0.81865,
+    "dprime": 0.996466,
+    "pA": 0.498,
+    "pB": 0.54613,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 2735,
+    "n_both": 2490
+   },
+   "EAS": {
+    "allele": "C",
+    "r2": 0.991016,
+    "dprime": 1.0,
+    "pA": 0.3254,
+    "pB": 0.32738,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 330,
+    "n_both": 328
+   },
+   "SAS": {
+    "allele": "C",
+    "r2": 0.735254,
+    "dprime": 1.0,
+    "pA": 0.38037,
+    "pB": 0.45501,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 445,
+    "n_both": 372
+   },
+   "EUR": {
+    "allele": "A",
+    "r2": 0.724124,
+    "dprime": -0.990651,
+    "pA": 0.49404,
+    "pB": 0.43042,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 433,
+    "n_both": 2
+   },
+   "AFR": {
+    "allele": "A",
+    "r2": 0.973561,
+    "dprime": -0.991082,
+    "pA": 0.78139,
+    "pB": 0.2171,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 287,
+    "n_both": 2
+   },
+   "AMR": {
+    "allele": "A",
+    "r2": 0.596512,
+    "dprime": -1.0,
+    "pA": 0.3804,
+    "pB": 0.4928,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 342,
+    "n_both": 0
+   }
+  },
+  "rs9924822": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.992824,
+    "dprime": -0.996804,
+    "pA": 0.498,
+    "pB": 0.5018,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 2513,
+    "n_both": 4
+   },
+   "EAS": {
+    "allele": "T",
+    "r2": 0.995494,
+    "dprime": -1.0,
+    "pA": 0.3254,
+    "pB": 0.67361,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 679,
+    "n_both": 0
+   },
+   "SAS": {
+    "allele": "C",
+    "r2": 1.0,
+    "dprime": 1.0,
+    "pA": 0.38037,
+    "pB": 0.38037,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 372,
+    "n_both": 372
+   },
+   "EUR": {
+    "allele": "T",
+    "r2": 0.988109,
+    "dprime": -0.996015,
+    "pA": 0.49404,
+    "pB": 0.50696,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 510,
+    "n_both": 2
+   },
+   "AFR": {
+    "allele": "C",
+    "r2": 0.977959,
+    "dprime": 0.991113,
+    "pA": 0.78139,
+    "pB": 0.78215,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1034,
+    "n_both": 1031
+   },
+   "AMR": {
+    "allele": "C",
+    "r2": 1.0,
+    "dprime": 1.0,
+    "pA": 0.3804,
+    "pB": 0.3804,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 264,
+    "n_both": 264
+   }
+  },
+  "rs75825892": {
+   "ALL": {
+    "allele": "C",
+    "r2": 0.020832,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.97943,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 4905,
+    "n_both": 2494
+   },
+   "EAS": null,
+   "SAS": {
+    "allele": "T",
+    "r2": 0.012815,
+    "dprime": -1.0,
+    "pA": 0.38037,
+    "pB": 0.02045,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 20,
+    "n_both": 0
+   },
+   "EUR": {
+    "allele": "C",
+    "r2": 0.026929,
+    "dprime": 1.0,
+    "pA": 0.49404,
+    "pB": 0.97316,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 979,
+    "n_both": 497
+   },
+   "AFR": {
+    "allele": "C",
+    "r2": 0.002706,
+    "dprime": 1.0,
+    "pA": 0.78139,
+    "pB": 0.99924,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1321,
+    "n_both": 1033
+   },
+   "AMR": {
+    "allele": "T",
+    "r2": 0.052844,
+    "dprime": -1.0,
+    "pA": 0.3804,
+    "pB": 0.07925,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 55,
+    "n_both": 0
+   }
+  },
+  "rs565357305": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.000201,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.9998,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5007,
+    "n_both": 2493
+   },
+   "EAS": null,
+   "SAS": {
+    "allele": "G",
+    "r2": 0.001667,
+    "dprime": -1.0,
+    "pA": 0.38037,
+    "pB": 0.99898,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 977,
+    "n_both": 371
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs76445266": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.007707,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.99241,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 4970,
+    "n_both": 2456
+   },
+   "EAS": {
+    "allele": "C",
+    "r2": 0.004122,
+    "dprime": 1.0,
+    "pA": 0.3254,
+    "pB": 0.00198,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 2,
+    "n_both": 2
+   },
+   "SAS": null,
+   "EUR": {
+    "allele": "T",
+    "r2": 0.004088,
+    "dprime": -1.0,
+    "pA": 0.49404,
+    "pB": 0.99602,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 1002,
+    "n_both": 493
+   },
+   "AFR": {
+    "allele": "T",
+    "r2": 0.004735,
+    "dprime": -1.0,
+    "pA": 0.78139,
+    "pB": 0.98336,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1300,
+    "n_both": 1011
+   },
+   "AMR": {
+    "allele": "T",
+    "r2": 0.023813,
+    "dprime": -1.0,
+    "pA": 0.3804,
+    "pB": 0.98559,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 684,
+    "n_both": 254
+   }
+  },
+  "rs868301": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.003028,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.003,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 15,
+    "n_both": 15
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "C",
+    "r2": 0.003211,
+    "dprime": -1.0,
+    "pA": 0.78139,
+    "pB": 0.98865,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1307,
+    "n_both": 1018
+   },
+   "AMR": null
+  },
+  "rs530374240": {
+   "ALL": {
+    "allele": "A",
+    "r2": 0.001613,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.0016,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 8,
+    "n_both": 8
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "G",
+    "r2": 0.001703,
+    "dprime": -1.0,
+    "pA": 0.78139,
+    "pB": 0.99395,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1314,
+    "n_both": 1025
+   },
+   "AMR": null
+  },
+  "rs371196453": {
+   "ALL": {
+    "allele": "C",
+    "r2": 0.000403,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.9996,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5006,
+    "n_both": 2492
+   },
+   "EAS": {
+    "allele": "C",
+    "r2": 0.004122,
+    "dprime": -1.0,
+    "pA": 0.3254,
+    "pB": 0.99802,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 1006,
+    "n_both": 326
+   },
+   "SAS": null,
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs570358889": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.000201,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.9998,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5007,
+    "n_both": 2493
+   },
+   "EAS": {
+    "allele": "A",
+    "r2": 0.002059,
+    "dprime": 1.0,
+    "pA": 0.3254,
+    "pB": 0.00099,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 1,
+    "n_both": 1
+   },
+   "SAS": null,
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs9932720": {
+   "ALL": {
+    "allele": "C",
+    "r2": 0.00794,
+    "dprime": -0.953673,
+    "pA": 0.498,
+    "pB": 0.99141,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 4965,
+    "n_both": 2452
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "C",
+    "r2": 0.006847,
+    "dprime": -0.88564,
+    "pA": 0.78139,
+    "pB": 0.96974,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1282,
+    "n_both": 994
+   },
+   "AMR": {
+    "allele": "T",
+    "r2": 0.007071,
+    "dprime": 1.0,
+    "pA": 0.3804,
+    "pB": 0.00432,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 3,
+    "n_both": 3
+   }
+  },
+  "rs61737880": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.023902,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.02316,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 116,
+    "n_both": 116
+   },
+   "EAS": null,
+   "SAS": {
+    "allele": "T",
+    "r2": 0.001667,
+    "dprime": 1.0,
+    "pA": 0.38037,
+    "pB": 0.00102,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 1,
+    "n_both": 1
+   },
+   "EUR": null,
+   "AFR": {
+    "allele": "C",
+    "r2": 0.026402,
+    "dprime": -1.0,
+    "pA": 0.78139,
+    "pB": 0.91377,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1208,
+    "n_both": 919
+   },
+   "AMR": {
+    "allele": "T",
+    "r2": 0.00235,
+    "dprime": 1.0,
+    "pA": 0.3804,
+    "pB": 0.00144,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 1,
+    "n_both": 1
+   }
+  },
+  "rs201805957": {
+   "ALL": {
+    "allele": "A",
+    "r2": 0.011624,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.01158,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 58,
+    "n_both": 0
+   },
+   "EAS": {
+    "allele": "A",
+    "r2": 0.000479,
+    "dprime": -1.0,
+    "pA": 0.3254,
+    "pB": 0.00099,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 1,
+    "n_both": 0
+   },
+   "SAS": {
+    "allele": "G",
+    "r2": 0.037991,
+    "dprime": 1.0,
+    "pA": 0.38037,
+    "pB": 0.94172,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 921,
+    "n_both": 372
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs868302": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.195235,
+    "dprime": 0.811114,
+    "pA": 0.498,
+    "pB": 0.22744,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 1139,
+    "n_both": 1031
+   },
+   "EAS": {
+    "allele": "A",
+    "r2": 0.47598,
+    "dprime": -0.984639,
+    "pA": 0.3254,
+    "pB": 0.80853,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 815,
+    "n_both": 137
+   },
+   "SAS": {
+    "allele": "G",
+    "r2": 0.205207,
+    "dprime": 0.79952,
+    "pA": 0.38037,
+    "pB": 0.16462,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 161,
+    "n_both": 141
+   },
+   "EUR": {
+    "allele": "A",
+    "r2": 0.182001,
+    "dprime": -0.769985,
+    "pA": 0.49404,
+    "pB": 0.76938,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 774,
+    "n_both": 292
+   },
+   "AFR": {
+    "allele": "G",
+    "r2": 0.10926,
+    "dprime": 0.95391,
+    "pA": 0.78139,
+    "pB": 0.3003,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 397,
+    "n_both": 393
+   },
+   "AMR": {
+    "allele": "A",
+    "r2": 0.087724,
+    "dprime": -0.430978,
+    "pA": 0.3804,
+    "pB": 0.77522,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 538,
+    "n_both": 163
+   }
+  },
+  "rs9934893": {
+   "ALL": {
+    "allele": "C",
+    "r2": 0.192227,
+    "dprime": -0.809441,
+    "pA": 0.498,
+    "pB": 0.77456,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 3879,
+    "n_both": 1473
+   },
+   "EAS": {
+    "allele": "T",
+    "r2": 0.477176,
+    "dprime": 0.992239,
+    "pA": 0.3254,
+    "pB": 0.18948,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 191,
+    "n_both": 190
+   },
+   "SAS": {
+    "allele": "T",
+    "r2": 0.205207,
+    "dprime": 0.79952,
+    "pA": 0.38037,
+    "pB": 0.16462,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 161,
+    "n_both": 141
+   },
+   "EUR": {
+    "allele": "C",
+    "r2": 0.182001,
+    "dprime": -0.769985,
+    "pA": 0.49404,
+    "pB": 0.76938,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 774,
+    "n_both": 292
+   },
+   "AFR": {
+    "allele": "T",
+    "r2": 0.105517,
+    "dprime": 0.952841,
+    "pA": 0.78139,
+    "pB": 0.29349,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 388,
+    "n_both": 384
+   },
+   "AMR": {
+    "allele": "C",
+    "r2": 0.08574,
+    "dprime": -0.424322,
+    "pA": 0.3804,
+    "pB": 0.77378,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 537,
+    "n_both": 163
+   }
+  },
+  "rs185857035": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.000198,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.9998,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5007,
+    "n_both": 2494
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": null,
+   "AMR": {
+    "allele": "A",
+    "r2": 0.000886,
+    "dprime": -1.0,
+    "pA": 0.3804,
+    "pB": 0.00144,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 1,
+    "n_both": 0
+   }
+  },
+  "rs577097373": {
+   "ALL": {
+    "allele": "A",
+    "r2": 0.000403,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.0004,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 2,
+    "n_both": 2
+   },
+   "EAS": {
+    "allele": "A",
+    "r2": 0.002059,
+    "dprime": 1.0,
+    "pA": 0.3254,
+    "pB": 0.00099,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 1,
+    "n_both": 1
+   },
+   "SAS": null,
+   "EUR": {
+    "allele": "G",
+    "r2": 0.001019,
+    "dprime": -1.0,
+    "pA": 0.49404,
+    "pB": 0.99901,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 1005,
+    "n_both": 496
+   },
+   "AFR": null,
+   "AMR": null
+  },
+  "rs189982570": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.001786,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.0018,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 9,
+    "n_both": 0
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": {
+    "allele": "C",
+    "r2": 0.002921,
+    "dprime": 1.0,
+    "pA": 0.49404,
+    "pB": 0.99702,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 1003,
+    "n_both": 497
+   },
+   "AFR": {
+    "allele": "C",
+    "r2": 0.00813,
+    "dprime": 1.0,
+    "pA": 0.78139,
+    "pB": 0.99773,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1319,
+    "n_both": 1033
+   },
+   "AMR": {
+    "allele": "T",
+    "r2": 0.002665,
+    "dprime": -1.0,
+    "pA": 0.3804,
+    "pB": 0.00432,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 3,
+    "n_both": 0
+   }
+  },
+  "rs377310222": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.002421,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.0024,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 12,
+    "n_both": 12
+   },
+   "EAS": null,
+   "SAS": {
+    "allele": "T",
+    "r2": 0.020236,
+    "dprime": 1.0,
+    "pA": 0.38037,
+    "pB": 0.01227,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 12,
+    "n_both": 12
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs9927271": {
+   "ALL": {
+    "allele": "C",
+    "r2": 0.063095,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.05891,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 295,
+    "n_both": 295
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": {
+    "allele": "T",
+    "r2": 0.00204,
+    "dprime": -1.0,
+    "pA": 0.49404,
+    "pB": 0.99801,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 1004,
+    "n_both": 495
+   },
+   "AFR": {
+    "allele": "T",
+    "r2": 0.073482,
+    "dprime": -1.0,
+    "pA": 0.78139,
+    "pB": 0.79198,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1047,
+    "n_both": 758
+   },
+   "AMR": {
+    "allele": "T",
+    "r2": 0.04337,
+    "dprime": -1.0,
+    "pA": 0.3804,
+    "pB": 0.97406,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 676,
+    "n_both": 246
+   }
+  },
+  "rs373896880": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.001587,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.9984,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5000,
+    "n_both": 2494
+   },
+   "EAS": null,
+   "SAS": {
+    "allele": "A",
+    "r2": 0.005063,
+    "dprime": -1.0,
+    "pA": 0.38037,
+    "pB": 0.00818,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 8,
+    "n_both": 0
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs561298700": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.000201,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.0002,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 1,
+    "n_both": 1
+   },
+   "EAS": {
+    "allele": "C",
+    "r2": 0.002059,
+    "dprime": -1.0,
+    "pA": 0.3254,
+    "pB": 0.99901,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 1007,
+    "n_both": 327
+   },
+   "SAS": null,
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs530023938": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.000198,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.9998,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5007,
+    "n_both": 2494
+   },
+   "EAS": null,
+   "SAS": {
+    "allele": "G",
+    "r2": 0.000628,
+    "dprime": 1.0,
+    "pA": 0.38037,
+    "pB": 0.99898,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 977,
+    "n_both": 372
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs144095055": {
+   "ALL": {
+    "allele": "A",
+    "r2": 0.000403,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.0004,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 2,
+    "n_both": 2
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "A",
+    "r2": 0.000424,
+    "dprime": 1.0,
+    "pA": 0.78139,
+    "pB": 0.00151,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 2,
+    "n_both": 2
+   },
+   "AMR": null
+  },
+  "rs563820100": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.000198,
+    "dprime": 1.0,
+    "pA": 0.498,
+    "pB": 0.9998,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5007,
+    "n_both": 2494
+   },
+   "EAS": null,
+   "SAS": {
+    "allele": "G",
+    "r2": 0.000628,
+    "dprime": 1.0,
+    "pA": 0.38037,
+    "pB": 0.99898,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 977,
+    "n_both": 372
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs532888699": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.000403,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.9996,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5006,
+    "n_both": 2492
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "G",
+    "r2": 0.000424,
+    "dprime": -1.0,
+    "pA": 0.78139,
+    "pB": 0.99849,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1320,
+    "n_both": 1031
+   },
+   "AMR": null
+  },
+  "rs565942850": {
+   "ALL": {
+    "allele": "A",
+    "r2": 0.001613,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.9984,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 5000,
+    "n_both": 2486
+   },
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": {
+    "allele": "C",
+    "r2": 0.001703,
+    "dprime": 1.0,
+    "pA": 0.78139,
+    "pB": 0.00605,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 8,
+    "n_both": 8
+   },
+   "AMR": null
+  },
+  "rs1104968": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.129193,
+    "dprime": 0.762275,
+    "pA": 0.498,
+    "pB": 0.18071,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 905,
+    "n_both": 797
+   },
+   "EAS": {
+    "allele": "G",
+    "r2": 0.477176,
+    "dprime": 0.992239,
+    "pA": 0.3254,
+    "pB": 0.18948,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 191,
+    "n_both": 190
+   },
+   "SAS": {
+    "allele": "G",
+    "r2": 0.198595,
+    "dprime": 0.775038,
+    "pA": 0.38037,
+    "pB": 0.16871,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 165,
+    "n_both": 142
+   },
+   "EUR": {
+    "allele": "C",
+    "r2": 0.179033,
+    "dprime": -0.767985,
+    "pA": 0.49404,
+    "pB": 0.77137,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 776,
+    "n_both": 294
+   },
+   "AFR": {
+    "allele": "C",
+    "r2": 0.037353,
+    "dprime": -0.923334,
+    "pA": 0.78139,
+    "pB": 0.8646,
+    "n_hap": 1322,
+    "n_del4": 1033,
+    "n_allele": 1143,
+    "n_both": 857
+   },
+   "AMR": {
+    "allele": "C",
+    "r2": 0.058649,
+    "dprime": -0.377475,
+    "pA": 0.3804,
+    "pB": 0.79827,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 554,
+    "n_both": 178
+   }
+  },
+  "rs556956700": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.000198,
+    "dprime": -1.0,
+    "pA": 0.498,
+    "pB": 0.0002,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 1,
+    "n_both": 0
+   },
+   "EAS": null,
+   "SAS": {
+    "allele": "G",
+    "r2": 0.000628,
+    "dprime": -1.0,
+    "pA": 0.38037,
+    "pB": 0.00102,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 1,
+    "n_both": 0
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs11646632": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.024794,
+    "dprime": -0.984063,
+    "pA": 0.498,
+    "pB": 0.02516,
+    "n_hap": 5008,
+    "n_del4": 2494,
+    "n_allele": 126,
+    "n_both": 1
+   },
+   "EAS": {
+    "allele": "C",
+    "r2": 0.000479,
+    "dprime": 1.0,
+    "pA": 0.3254,
+    "pB": 0.99901,
+    "n_hap": 1008,
+    "n_del4": 328,
+    "n_allele": 1007,
+    "n_both": 328
+   },
+   "SAS": {
+    "allele": "C",
+    "r2": 0.026861,
+    "dprime": 1.0,
+    "pA": 0.38037,
+    "pB": 0.95808,
+    "n_hap": 978,
+    "n_del4": 372,
+    "n_allele": 937,
+    "n_both": 372
+   },
+   "EUR": {
+    "allele": "T",
+    "r2": 0.051068,
+    "dprime": -1.0,
+    "pA": 0.49404,
+    "pB": 0.0497,
+    "n_hap": 1006,
+    "n_del4": 497,
+    "n_allele": 50,
+    "n_both": 0
+   },
+   "AFR": null,
+   "AMR": {
+    "allele": "T",
+    "r2": 0.026926,
+    "dprime": -0.922683,
+    "pA": 0.3804,
+    "pB": 0.04899,
+    "n_hap": 694,
+    "n_del4": 264,
+    "n_allele": 34,
+    "n_both": 1
+   }
+  }
+ },
+ "ld_core_variants_r2_ge_0.2_any_ancestry": [
+  "rs9924822",
+  "rs9922726",
+  "rs13334970",
+  "rs9932378",
+  "rs9934893",
+  "rs1104968",
+  "rs868302"
+ ],
+ "core_allele_partition_4C_vs_5C": {
+  "rs9924822": {
+   "4C": {
+    "alleles": {
+     "C": 2490,
+     "T": 4
+    },
+    "n_haplotypes": 2494,
+    "top_allele": "C",
+    "top_frac": 0.9984
+   },
+   "5C": {
+    "alleles": {
+     "T": 2509,
+     "C": 5
+    },
+    "n_haplotypes": 2514,
+    "top_allele": "T",
+    "top_frac": 0.998
+   }
+  },
+  "rs9922726": {
+   "4C": {
+    "alleles": {
+     "C": 2490,
+     "A": 4
+    },
+    "n_haplotypes": 2494,
+    "top_allele": "C",
+    "top_frac": 0.9984
+   },
+   "5C": {
+    "alleles": {
+     "C": 245,
+     "A": 2269
+    },
+    "n_haplotypes": 2514,
+    "top_allele": "A",
+    "top_frac": 0.9025
+   }
+  },
+  "rs13334970": {
+   "4C": {
+    "alleles": {
+     "A": 1557,
+     "G": 937
+    },
+    "n_haplotypes": 2494,
+    "top_allele": "A",
+    "top_frac": 0.6243
+   },
+   "5C": {
+    "alleles": {
+     "G": 2512,
+     "A": 2
+    },
+    "n_haplotypes": 2514,
+    "top_allele": "G",
+    "top_frac": 0.9992
+   }
+  },
+  "rs9932378": {
+   "4C": {
+    "alleles": {
+     "C": 1559,
+     "G": 935
+    },
+    "n_haplotypes": 2494,
+    "top_allele": "C",
+    "top_frac": 0.6251
+   },
+   "5C": {
+    "alleles": {
+     "C": 2512,
+     "G": 2
+    },
+    "n_haplotypes": 2514,
+    "top_allele": "C",
+    "top_frac": 0.9992
+   }
+  },
+  "rs9934893": {
+   "4C": {
+    "alleles": {
+     "C": 1473,
+     "T": 1021
+    },
+    "n_haplotypes": 2494,
+    "top_allele": "C",
+    "top_frac": 0.5906
+   },
+   "5C": {
+    "alleles": {
+     "C": 2406,
+     "T": 108
+    },
+    "n_haplotypes": 2514,
+    "top_allele": "C",
+    "top_frac": 0.957
+   }
+  },
+  "rs1104968": {
+   "4C": {
+    "alleles": {
+     "C": 1697,
+     "G": 797
+    },
+    "n_haplotypes": 2494,
+    "top_allele": "C",
+    "top_frac": 0.6804
+   },
+   "5C": {
+    "alleles": {
+     "C": 2406,
+     "G": 108
+    },
+    "n_haplotypes": 2514,
+    "top_allele": "C",
+    "top_frac": 0.957
+   }
+  },
+  "rs868302": {
+   "4C": {
+    "alleles": {
+     "A": 1463,
+     "G": 1031
+    },
+    "n_haplotypes": 2494,
+    "top_allele": "A",
+    "top_frac": 0.5866
+   },
+   "5C": {
+    "alleles": {
+     "A": 2406,
+     "G": 108
+    },
+    "n_haplotypes": 2514,
+    "top_allele": "A",
+    "top_frac": 0.957
+   }
+  }
+ },
+ "core_allele_4C_exclusivity": {
+  "rs9924822": {
+   "4C_enriched_allele": "C",
+   "n_on_4C": 2490,
+   "n_on_5C": 5,
+   "frac_on_4C": 0.998
+  },
+  "rs9922726": {
+   "4C_enriched_allele": "C",
+   "n_on_4C": 2490,
+   "n_on_5C": 245,
+   "frac_on_4C": 0.91042
+  },
+  "rs13334970": {
+   "4C_enriched_allele": "A",
+   "n_on_4C": 1557,
+   "n_on_5C": 2,
+   "frac_on_4C": 0.99872
+  },
+  "rs9932378": {
+   "4C_enriched_allele": "C",
+   "n_on_4C": 1559,
+   "n_on_5C": 2512,
+   "frac_on_4C": 0.38295
+  },
+  "rs9934893": {
+   "4C_enriched_allele": "C",
+   "n_on_4C": 1473,
+   "n_on_5C": 2406,
+   "frac_on_4C": 0.37974
+  },
+  "rs1104968": {
+   "4C_enriched_allele": "C",
+   "n_on_4C": 1697,
+   "n_on_5C": 2406,
+   "frac_on_4C": 0.4136
+  },
+  "rs868302": {
+   "4C_enriched_allele": "A",
+   "n_on_4C": 1463,
+   "n_on_5C": 2406,
+   "frac_on_4C": 0.37813
+  }
+ },
+ "haplotype_architecture": {
+  "core_variant_order": [
+   "rs58255304",
+   "rs9924822",
+   "rs9922726",
+   "rs13334970",
+   "rs9932378",
+   "rs9934893",
+   "rs1104968",
+   "rs868302"
+  ],
+  "by_superpop": {
+   "AFR": [
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 604,
+     "freq": 0.45688
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "A",
+      "G",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 283,
+     "freq": 0.21407
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "T",
+      "G",
+      "G"
+     ],
+     "n": 145,
+     "freq": 0.10968
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "T",
+      "C",
+      "G"
+     ],
+     "n": 123,
+     "freq": 0.09304
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "T",
+      "C",
+      "G"
+     ],
+     "n": 115,
+     "freq": 0.08699
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "G",
+      "A"
+     ],
+     "n": 23,
+     "freq": 0.0174
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "C",
+      "G",
+      "A"
+     ],
+     "n": 6,
+     "freq": 0.00454
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 5,
+     "freq": 0.00378
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "C",
+      "G"
+     ],
+     "n": 5,
+     "freq": 0.00378
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "C",
+      "C",
+      "G"
+     ],
+     "n": 3,
+     "freq": 0.00227
+    },
+    {
+     "haplotype": [
+      "5C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 2,
+     "freq": 0.00151
+    },
+    {
+     "haplotype": [
+      "4C",
+      "T",
+      "A",
+      "G",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 2,
+     "freq": 0.00151
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "A",
+      "G",
+      "C",
+      "T",
+      "G",
+      "G"
+     ],
+     "n": 2,
+     "freq": 0.00151
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "G",
+      "G"
+     ],
+     "n": 1,
+     "freq": 0.00076
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "T",
+      "G",
+      "G"
+     ],
+     "n": 1,
+     "freq": 0.00076
+    },
+    {
+     "haplotype": [
+      "5C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "T",
+      "C",
+      "G"
+     ],
+     "n": 1,
+     "freq": 0.00076
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "C",
+      "G",
+      "C",
+      "T",
+      "G",
+      "G"
+     ],
+     "n": 1,
+     "freq": 0.00076
+    }
+   ],
+   "AMR": [
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "A",
+      "G",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 341,
+     "freq": 0.49135
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 159,
+     "freq": 0.22911
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "T",
+      "G",
+      "G"
+     ],
+     "n": 82,
+     "freq": 0.11816
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "C",
+      "G",
+      "C",
+      "T",
+      "G",
+      "G"
+     ],
+     "n": 54,
+     "freq": 0.07781
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "C",
+      "G",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 33,
+     "freq": 0.04755
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "T",
+      "C",
+      "G"
+     ],
+     "n": 13,
+     "freq": 0.01873
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "T",
+      "C",
+      "G"
+     ],
+     "n": 6,
+     "freq": 0.00865
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "G",
+      "A"
+     ],
+     "n": 3,
+     "freq": 0.00432
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "C",
+      "G",
+      "C",
+      "T",
+      "C",
+      "G"
+     ],
+     "n": 1,
+     "freq": 0.00144
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "A",
+      "G",
+      "C",
+      "T",
+      "C",
+      "A"
+     ],
+     "n": 1,
+     "freq": 0.00144
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "C",
+      "G",
+      "A"
+     ],
+     "n": 1,
+     "freq": 0.00144
+    }
+   ],
+   "EAS": [
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "A",
+      "G",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 677,
+     "freq": 0.67163
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "T",
+      "G",
+      "G"
+     ],
+     "n": 187,
+     "freq": 0.18552
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 134,
+     "freq": 0.13294
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 2,
+     "freq": 0.00198
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "T",
+      "C",
+      "G"
+     ],
+     "n": 2,
+     "freq": 0.00198
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "C",
+      "G",
+      "A"
+     ],
+     "n": 1,
+     "freq": 0.00099
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "C",
+      "G",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 1,
+     "freq": 0.00099
+    },
+    {
+     "haplotype": [
+      "5C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "T",
+      "G",
+      "G"
+     ],
+     "n": 1,
+     "freq": 0.00099
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "T",
+      "G",
+      "G"
+     ],
+     "n": 1,
+     "freq": 0.00099
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "G",
+      "G"
+     ],
+     "n": 1,
+     "freq": 0.00099
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "A",
+      "G",
+      "C",
+      "C",
+      "C",
+      "G"
+     ],
+     "n": 1,
+     "freq": 0.00099
+    }
+   ],
+   "EUR": [
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "A",
+      "G",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 430,
+     "freq": 0.42744
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 288,
+     "freq": 0.28628
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "T",
+      "G",
+      "G"
+     ],
+     "n": 200,
+     "freq": 0.19881
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "C",
+      "G",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 51,
+     "freq": 0.0507
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "C",
+      "G",
+      "C",
+      "T",
+      "G",
+      "G"
+     ],
+     "n": 27,
+     "freq": 0.02684
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "T",
+      "C",
+      "G"
+     ],
+     "n": 4,
+     "freq": 0.00398
+    },
+    {
+     "haplotype": [
+      "4C",
+      "T",
+      "A",
+      "G",
+      "G",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 2,
+     "freq": 0.00199
+    },
+    {
+     "haplotype": [
+      "5C",
+      "C",
+      "A",
+      "G",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 1,
+     "freq": 0.00099
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "G",
+      "G"
+     ],
+     "n": 1,
+     "freq": 0.00099
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "G",
+      "A"
+     ],
+     "n": 1,
+     "freq": 0.00099
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "T",
+      "G",
+      "A"
+     ],
+     "n": 1,
+     "freq": 0.00099
+    }
+   ],
+   "SAS": [
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "A",
+      "G",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 530,
+     "freq": 0.54192
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 228,
+     "freq": 0.23313
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "T",
+      "G",
+      "G"
+     ],
+     "n": 140,
+     "freq": 0.14315
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "C",
+      "G",
+      "C",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 53,
+     "freq": 0.05419
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "C",
+      "G",
+      "C",
+      "T",
+      "G",
+      "G"
+     ],
+     "n": 20,
+     "freq": 0.02045
+    },
+    {
+     "haplotype": [
+      "5C",
+      "T",
+      "A",
+      "G",
+      "C",
+      "C",
+      "G",
+      "A"
+     ],
+     "n": 3,
+     "freq": 0.00307
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "A",
+      "C",
+      "C",
+      "G",
+      "A"
+     ],
+     "n": 2,
+     "freq": 0.00204
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "T",
+      "C",
+      "G"
+     ],
+     "n": 1,
+     "freq": 0.00102
+    },
+    {
+     "haplotype": [
+      "4C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "C",
+      "A"
+     ],
+     "n": 1,
+     "freq": 0.00102
+    }
+   ]
+  },
+  "ALL": [
+   {
+    "haplotype": [
+     "5C",
+     "T",
+     "A",
+     "G",
+     "C",
+     "C",
+     "C",
+     "A"
+    ],
+    "n": 2261,
+    "freq": 0.45148
+   },
+   {
+    "haplotype": [
+     "4C",
+     "C",
+     "C",
+     "A",
+     "C",
+     "C",
+     "C",
+     "A"
+    ],
+    "n": 1413,
+    "freq": 0.28215
+   },
+   {
+    "haplotype": [
+     "4C",
+     "C",
+     "C",
+     "G",
+     "G",
+     "T",
+     "G",
+     "G"
+    ],
+    "n": 754,
+    "freq": 0.15056
+   },
+   {
+    "haplotype": [
+     "5C",
+     "T",
+     "C",
+     "G",
+     "C",
+     "C",
+     "C",
+     "A"
+    ],
+    "n": 138,
+    "freq": 0.02756
+   },
+   {
+    "haplotype": [
+     "4C",
+     "C",
+     "C",
+     "G",
+     "G",
+     "T",
+     "C",
+     "G"
+    ],
+    "n": 135,
+    "freq": 0.02696
+   },
+   {
+    "haplotype": [
+     "4C",
+     "C",
+     "C",
+     "A",
+     "C",
+     "T",
+     "C",
+     "G"
+    ],
+    "n": 129,
+    "freq": 0.02576
+   },
+   {
+    "haplotype": [
+     "5C",
+     "T",
+     "C",
+     "G",
+     "C",
+     "T",
+     "G",
+     "G"
+    ],
+    "n": 102,
+    "freq": 0.02037
+   },
+   {
+    "haplotype": [
+     "4C",
+     "C",
+     "C",
+     "G",
+     "G",
+     "C",
+     "G",
+     "A"
+    ],
+    "n": 27,
+    "freq": 0.00539
+   },
+   {
+    "haplotype": [
+     "4C",
+     "C",
+     "C",
+     "A",
+     "C",
+     "C",
+     "G",
+     "A"
+    ],
+    "n": 10,
+    "freq": 0.002
+   },
+   {
+    "haplotype": [
+     "4C",
+     "C",
+     "C",
+     "G",
+     "G",
+     "C",
+     "C",
+     "A"
+    ],
+    "n": 8,
+    "freq": 0.0016
+   },
+   {
+    "haplotype": [
+     "4C",
+     "C",
+     "C",
+     "G",
+     "G",
+     "C",
+     "C",
+     "G"
+    ],
+    "n": 5,
+    "freq": 0.001
+   },
+   {
+    "haplotype": [
+     "4C",
+     "C",
+     "C",
+     "G",
+     "G",
+     "C",
+     "G",
+     "G"
+    ],
+    "n": 3,
+    "freq": 0.0006
+   },
+   {
+    "haplotype": [
+     "4C",
+     "C",
+     "C",
+     "A",
+     "C",
+     "C",
+     "C",
+     "G"
+    ],
+    "n": 3,
+    "freq": 0.0006
+   },
+   {
+    "haplotype": [
+     "5C",
+     "T",
+     "A",
+     "G",
+     "C",
+     "C",
+     "G",
+     "A"
+    ],
+    "n": 3,
+    "freq": 0.0006
+   },
+   {
+    "haplotype": [
+     "5C",
+     "C",
+     "C",
+     "A",
+     "C",
+     "C",
+     "C",
+     "A"
+    ],
+    "n": 2,
+    "freq": 0.0004
+   },
+   {
+    "haplotype": [
+     "4C",
+     "T",
+     "A",
+     "G",
+     "C",
+     "C",
+     "C",
+     "A"
+    ],
+    "n": 2,
+    "freq": 0.0004
+   },
+   {
+    "haplotype": [
+     "4C",
+     "T",
+     "A",
+     "G",
+     "G",
+     "C",
+     "C",
+     "A"
+    ],
+    "n": 2,
+    "freq": 0.0004
+   },
+   {
+    "haplotype": [
+     "4C",
+     "C",
+     "C",
+     "A",
+     "C",
+     "T",
+     "G",
+     "G"
+    ],
+    "n": 2,
+    "freq": 0.0004
+   },
+   {
+    "haplotype": [
+     "5C",
+     "T",
+     "A",
+     "G",
+     "C",
+     "T",
+     "G",
+     "G"
+    ],
+    "n": 2,
+    "freq": 0.0004
+   },
+   {
+    "haplotype": [
+     "5C",
+     "C",
+     "A",
+     "G",
+     "C",
+     "C",
+     "C",
+     "A"
+    ],
+    "n": 1,
+    "freq": 0.0002
+   },
+   {
+    "haplotype": [
+     "5C",
+     "T",
+     "C",
+     "G",
+     "C",
+     "T",
+     "C",
+     "G"
+    ],
+    "n": 1,
+    "freq": 0.0002
+   },
+   {
+    "haplotype": [
+     "5C",
+     "C",
+     "C",
+     "G",
+     "G",
+     "T",
+     "G",
+     "G"
+    ],
+    "n": 1,
+    "freq": 0.0002
+   },
+   {
+    "haplotype": [
+     "5C",
+     "T",
+     "A",
+     "G",
+     "C",
+     "T",
+     "C",
+     "A"
+    ],
+    "n": 1,
+    "freq": 0.0002
+   },
+   {
+    "haplotype": [
+     "4C",
+     "C",
+     "C",
+     "G",
+     "G",
+     "T",
+     "G",
+     "A"
+    ],
+    "n": 1,
+    "freq": 0.0002
+   },
+   {
+    "haplotype": [
+     "5C",
+     "T",
+     "A",
+     "G",
+     "C",
+     "C",
+     "C",
+     "G"
+    ],
+    "n": 1,
+    "freq": 0.0002
+   }
+  ]
+ },
+ "extra_ld_rs201805957": {
+  "rs201805957_vs_rs9924822": {
+   "ALL": {
+    "allele": "T",
+    "r2": 0.011633,
+    "dprime": 1.0,
+    "pA": 0.01158,
+    "pB": 0.5018,
+    "n_hap": 5008,
+    "n_A": 58,
+    "n_allele": 2513,
+    "n_both": 58
+   },
+   "EAS": {
+    "allele": "T",
+    "r2": 0.000481,
+    "dprime": 1.0,
+    "pA": 0.00099,
+    "pB": 0.67361,
+    "n_hap": 1008,
+    "n_A": 1,
+    "n_allele": 679,
+    "n_both": 1
+   },
+   "SAS": {
+    "allele": "T",
+    "r2": 0.037991,
+    "dprime": 1.0,
+    "pA": 0.05828,
+    "pB": 0.61963,
+    "n_hap": 978,
+    "n_A": 57,
+    "n_allele": 606,
+    "n_both": 57
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs201805957_vs_rs9922726": {
+   "ALL": {
+    "allele": "A",
+    "r2": 0.014099,
+    "dprime": 1.0,
+    "pA": 0.01158,
+    "pB": 0.45387,
+    "n_hap": 5008,
+    "n_A": 58,
+    "n_allele": 2273,
+    "n_both": 58
+   },
+   "EAS": {
+    "allele": "C",
+    "r2": 0.000483,
+    "dprime": -1.0,
+    "pA": 0.00099,
+    "pB": 0.32738,
+    "n_hap": 1008,
+    "n_A": 1,
+    "n_allele": 330,
+    "n_both": 0
+   },
+   "SAS": {
+    "allele": "C",
+    "r2": 0.051671,
+    "dprime": -1.0,
+    "pA": 0.05828,
+    "pB": 0.45501,
+    "n_hap": 978,
+    "n_A": 57,
+    "n_allele": 445,
+    "n_both": 0
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs201805957_vs_rs13334970": {
+   "ALL": {
+    "allele": "G",
+    "r2": 0.005296,
+    "dprime": 1.0,
+    "pA": 0.01158,
+    "pB": 0.6887,
+    "n_hap": 5008,
+    "n_A": 58,
+    "n_allele": 3449,
+    "n_both": 58
+   },
+   "EAS": {
+    "allele": "A",
+    "r2": 0.000155,
+    "dprime": -1.0,
+    "pA": 0.00099,
+    "pB": 0.13492,
+    "n_hap": 1008,
+    "n_A": 1,
+    "n_allele": 136,
+    "n_both": 0
+   },
+   "SAS": {
+    "allele": "G",
+    "r2": 0.01903,
+    "dprime": 1.0,
+    "pA": 0.05828,
+    "pB": 0.76483,
+    "n_hap": 978,
+    "n_A": 57,
+    "n_allele": 748,
+    "n_both": 57
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "rs201805957_vs_rs9932378": {
+   "ALL": {
+    "allele": "C",
+    "r2": 0.002697,
+    "dprime": 1.0,
+    "pA": 0.01158,
+    "pB": 0.8129,
+    "n_hap": 5008,
+    "n_A": 58,
+    "n_allele": 4071,
+    "n_both": 58
+   },
+   "EAS": {
+    "allele": "G",
+    "r2": 0.000235,
+    "dprime": -1.0,
+    "pA": 0.00099,
+    "pB": 0.19147,
+    "n_hap": 1008,
+    "n_A": 1,
+    "n_allele": 193,
+    "n_both": 0
+   },
+   "SAS": {
+    "allele": "G",
+    "r2": 0.010512,
+    "dprime": -1.0,
+    "pA": 0.05828,
+    "pB": 0.14519,
+    "n_hap": 978,
+    "n_A": 57,
+    "n_allele": 142,
+    "n_both": 0
+   },
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  }
+ },
+ "screening_criteria": "gnomADg/gnomADe max AF >= 0.001 OR 1000G max superpop AF >= 0.001; coding/splice on ENST00000572111"
+}

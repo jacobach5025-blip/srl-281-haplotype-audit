@@ -1,0 +1,1085 @@
+{
+ "job": "fold_srl_857_ensp00000660635_serca2a",
+ "isoform": "857",
+ "sequence_variant": "SRL 857 aa, ENSP00000660635 (5-C reference bypass product; N294/S296) + SERCA2a (P16615-2)",
+ "seed": 11285,
+ "n_models": 5,
+ "per_model": {
+  "0": {
+   "summary": {
+    "iptm": 0.18,
+    "ptm": 0.48,
+    "ranking_score": 0.36,
+    "fraction_disordered": 0.24,
+    "has_clash": 0.0,
+    "chain_ptm": [
+     0.44,
+     0.69
+    ],
+    "chain_iptm": [
+     0.18,
+     0.18
+    ],
+    "chain_pair_iptm": [
+     [
+      0.44,
+      0.18
+     ],
+     [
+      0.18,
+      0.69
+     ]
+    ],
+    "chain_pair_pae_min": [
+     [
+      0.76,
+      24.22
+     ],
+     [
+      24.7,
+      0.76
+     ]
+    ]
+   },
+   "pae_srl_to_serca2a": {
+    "min": 24.2,
+    "median": 31.3,
+    "max": 31.7,
+    "argmin_srl_res": 11,
+    "argmin_serca2a_res": 266
+   },
+   "pae_serca2a_to_srl": {
+    "min": 24.7,
+    "median": 30.9,
+    "max": 31.7
+   },
+   "pae_within_srl": {
+    "median": 31.4,
+    "mean": 26.161859316895498
+   },
+   "pae_within_serca2a": {
+    "median": 14.8,
+    "mean": 14.183044414367602
+   },
+   "n_tokens": 1854,
+   "plddt_CA": {
+    "SRL_1_20_signal": {
+     "n": 20,
+     "mean": 33.9775,
+     "median": 34.745000000000005,
+     "min": 26.42,
+     "max": 40.44
+    },
+    "SRL_21_404_IDR": {
+     "n": 384,
+     "mean": 23.52721354166667,
+     "median": 23.37,
+     "min": 20.25,
+     "max": 31.38
+    },
+    "SRL_405_857_core": {
+     "n": 453,
+     "mean": 76.13006622516556,
+     "median": 81.11,
+     "min": 21.7,
+     "max": 90.97
+    },
+    "SRL_294": {
+     "n": 1,
+     "mean": 22.99,
+     "median": 22.99,
+     "min": 22.99,
+     "max": 22.99
+    },
+    "SRL_296": {
+     "n": 1,
+     "mean": 23.22,
+     "median": 23.22,
+     "min": 23.22,
+     "max": 23.22
+    },
+    "SRL_all": {
+     "n": 857,
+     "mean": 51.57633605600933,
+     "median": 38.47,
+     "min": 20.25,
+     "max": 90.97
+    },
+    "SERCA2a_all": {
+     "n": 997,
+     "mean": 84.81071213640922,
+     "median": 86.54,
+     "min": 27.25,
+     "max": 94.55
+    }
+   },
+   "serca2a_min_heavy_atom_dist": {
+    "res294": {
+     "min_dist_A": 60.536,
+     "srl_res": 294,
+     "srl_atom": "C"
+    },
+    "res296": {
+     "min_dist_A": 55.818,
+     "srl_res": 296,
+     "srl_atom": "O"
+    },
+    "IDR_21_404": {
+     "min_dist_A": 8.973,
+     "srl_res": 22,
+     "srl_atom": "CD1"
+    },
+    "core_405_857": {
+     "min_dist_A": 2.506,
+     "srl_res": 791,
+     "srl_atom": "CG2"
+    },
+    "SRL_all": {
+     "min_dist_A": 2.506,
+     "srl_res": 791,
+     "srl_atom": "CG2"
+    }
+   },
+   "srl_res_within_4.5A_of_serca2a": 22,
+   "srl_res_within_4.5A_list": [
+    4,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    463,
+    526,
+    528,
+    531,
+    533,
+    534,
+    551,
+    552,
+    586,
+    593,
+    790,
+    791,
+    792
+   ]
+  },
+  "1": {
+   "summary": {
+    "iptm": 0.19,
+    "ptm": 0.47,
+    "ranking_score": 0.26,
+    "fraction_disordered": 0.02,
+    "has_clash": 0.0,
+    "chain_ptm": [
+     0.43,
+     0.66
+    ],
+    "chain_iptm": [
+     0.19,
+     0.19
+    ],
+    "chain_pair_iptm": [
+     [
+      0.43,
+      0.19
+     ],
+     [
+      0.19,
+      0.66
+     ]
+    ],
+    "chain_pair_pae_min": [
+     [
+      0.76,
+      26.24
+     ],
+     [
+      24.98,
+      0.76
+     ]
+    ]
+   },
+   "pae_srl_to_serca2a": {
+    "min": 26.2,
+    "median": 31.3,
+    "max": 31.7,
+    "argmin_srl_res": 739,
+    "argmin_serca2a_res": 262
+   },
+   "pae_serca2a_to_srl": {
+    "min": 25.0,
+    "median": 30.8,
+    "max": 31.6
+   },
+   "pae_within_srl": {
+    "median": 31.2,
+    "mean": 26.037598692461206
+   },
+   "pae_within_serca2a": {
+    "median": 16.2,
+    "mean": 15.363843035129484
+   },
+   "n_tokens": 1854,
+   "plddt_CA": {
+    "SRL_1_20_signal": {
+     "n": 20,
+     "mean": 31.070500000000003,
+     "median": 30.365000000000002,
+     "min": 27.01,
+     "max": 36.1
+    },
+    "SRL_21_404_IDR": {
+     "n": 384,
+     "mean": 25.421744791666665,
+     "median": 25.09,
+     "min": 20.15,
+     "max": 40.57
+    },
+    "SRL_405_857_core": {
+     "n": 453,
+     "mean": 75.00810154525387,
+     "median": 80.64,
+     "min": 21.33,
+     "max": 90.56
+    },
+    "SRL_294": {
+     "n": 1,
+     "mean": 24.17,
+     "median": 24.17,
+     "min": 24.17,
+     "max": 24.17
+    },
+    "SRL_296": {
+     "n": 1,
+     "mean": 24.44,
+     "median": 24.44,
+     "min": 24.44,
+     "max": 24.44
+    },
+    "SRL_all": {
+     "n": 857,
+     "mean": 51.76432905484247,
+     "median": 39.9,
+     "min": 20.15,
+     "max": 90.56
+    },
+    "SERCA2a_all": {
+     "n": 997,
+     "mean": 83.40628886659981,
+     "median": 86.03,
+     "min": 33.39,
+     "max": 94.09
+    }
+   },
+   "serca2a_min_heavy_atom_dist": {
+    "res294": {
+     "min_dist_A": 34.4,
+     "srl_res": 294,
+     "srl_atom": "O"
+    },
+    "res296": {
+     "min_dist_A": 27.966,
+     "srl_res": 296,
+     "srl_atom": "O"
+    },
+    "IDR_21_404": {
+     "min_dist_A": 2.456,
+     "srl_res": 27,
+     "srl_atom": "OG"
+    },
+    "core_405_857": {
+     "min_dist_A": 2.662,
+     "srl_res": 795,
+     "srl_atom": "O"
+    },
+    "SRL_all": {
+     "min_dist_A": 2.456,
+     "srl_res": 27,
+     "srl_atom": "OG"
+    }
+   },
+   "srl_res_within_4.5A_of_serca2a": 27,
+   "srl_res_within_4.5A_list": [
+    19,
+    22,
+    23,
+    24,
+    26,
+    27,
+    30,
+    33,
+    35,
+    36,
+    37,
+    38,
+    40,
+    41,
+    111,
+    537,
+    539,
+    738,
+    739,
+    742,
+    743,
+    744,
+    745,
+    749,
+    795,
+    796,
+    798
+   ]
+  },
+  "2": {
+   "summary": {
+    "iptm": 0.19,
+    "ptm": 0.47,
+    "ranking_score": 0.26,
+    "fraction_disordered": 0.02,
+    "has_clash": 0.0,
+    "chain_ptm": [
+     0.43,
+     0.65
+    ],
+    "chain_iptm": [
+     0.19,
+     0.19
+    ],
+    "chain_pair_iptm": [
+     [
+      0.43,
+      0.19
+     ],
+     [
+      0.19,
+      0.65
+     ]
+    ],
+    "chain_pair_pae_min": [
+     [
+      0.76,
+      26.74
+     ],
+     [
+      25.33,
+      0.76
+     ]
+    ]
+   },
+   "pae_srl_to_serca2a": {
+    "min": 26.7,
+    "median": 31.4,
+    "max": 31.7,
+    "argmin_srl_res": 741,
+    "argmin_serca2a_res": 262
+   },
+   "pae_serca2a_to_srl": {
+    "min": 25.3,
+    "median": 30.8,
+    "max": 31.6
+   },
+   "pae_within_srl": {
+    "median": 31.1,
+    "mean": 26.05090595317288
+   },
+   "pae_within_serca2a": {
+    "median": 16.6,
+    "mean": 15.66689355214237
+   },
+   "n_tokens": 1854,
+   "plddt_CA": {
+    "SRL_1_20_signal": {
+     "n": 20,
+     "mean": 30.160000000000004,
+     "median": 30.12,
+     "min": 25.52,
+     "max": 35.42
+    },
+    "SRL_21_404_IDR": {
+     "n": 384,
+     "mean": 25.70984375,
+     "median": 25.384999999999998,
+     "min": 20.75,
+     "max": 42.96
+    },
+    "SRL_405_857_core": {
+     "n": 453,
+     "mean": 74.71596026490067,
+     "median": 80.38,
+     "min": 21.91,
+     "max": 90.07
+    },
+    "SRL_294": {
+     "n": 1,
+     "mean": 25.37,
+     "median": 25.37,
+     "min": 25.37,
+     "max": 25.37
+    },
+    "SRL_296": {
+     "n": 1,
+     "mean": 25.51,
+     "median": 25.51,
+     "min": 25.51,
+     "max": 25.51
+    },
+    "SRL_all": {
+     "n": 857,
+     "mean": 51.717747957993,
+     "median": 40.27,
+     "min": 20.75,
+     "max": 90.07
+    },
+    "SERCA2a_all": {
+     "n": 997,
+     "mean": 82.80865596790372,
+     "median": 85.65,
+     "min": 30.28,
+     "max": 93.82
+    }
+   },
+   "serca2a_min_heavy_atom_dist": {
+    "res294": {
+     "min_dist_A": 10.357,
+     "srl_res": 294,
+     "srl_atom": "O"
+    },
+    "res296": {
+     "min_dist_A": 9.415,
+     "srl_res": 296,
+     "srl_atom": "CB"
+    },
+    "IDR_21_404": {
+     "min_dist_A": 7.515,
+     "srl_res": 295,
+     "srl_atom": "O"
+    },
+    "core_405_857": {
+     "min_dist_A": 2.329,
+     "srl_res": 749,
+     "srl_atom": "OE1"
+    },
+    "SRL_all": {
+     "min_dist_A": 2.329,
+     "srl_res": 749,
+     "srl_atom": "OE1"
+    }
+   },
+   "srl_res_within_4.5A_of_serca2a": 14,
+   "srl_res_within_4.5A_list": [
+    533,
+    534,
+    537,
+    547,
+    552,
+    586,
+    738,
+    739,
+    742,
+    744,
+    745,
+    749,
+    795,
+    796
+   ]
+  },
+  "3": {
+   "summary": {
+    "iptm": 0.17,
+    "ptm": 0.47,
+    "ranking_score": 0.25,
+    "fraction_disordered": 0.04,
+    "has_clash": 0.0,
+    "chain_ptm": [
+     0.44,
+     0.66
+    ],
+    "chain_iptm": [
+     0.17,
+     0.17
+    ],
+    "chain_pair_iptm": [
+     [
+      0.44,
+      0.17
+     ],
+     [
+      0.17,
+      0.66
+     ]
+    ],
+    "chain_pair_pae_min": [
+     [
+      0.76,
+      25.17
+     ],
+     [
+      24.24,
+      0.76
+     ]
+    ]
+   },
+   "pae_srl_to_serca2a": {
+    "min": 25.2,
+    "median": 31.5,
+    "max": 31.7,
+    "argmin_srl_res": 8,
+    "argmin_serca2a_res": 303
+   },
+   "pae_serca2a_to_srl": {
+    "min": 24.2,
+    "median": 31.1,
+    "max": 31.7
+   },
+   "pae_within_srl": {
+    "median": 31.1,
+    "mean": 25.89376792549537
+   },
+   "pae_within_serca2a": {
+    "median": 16.4,
+    "mean": 15.547721779797223
+   },
+   "n_tokens": 1854,
+   "plddt_CA": {
+    "SRL_1_20_signal": {
+     "n": 20,
+     "mean": 30.109,
+     "median": 30.96,
+     "min": 24.94,
+     "max": 34.91
+    },
+    "SRL_21_404_IDR": {
+     "n": 384,
+     "mean": 24.890859375,
+     "median": 24.79,
+     "min": 19.68,
+     "max": 36.69
+    },
+    "SRL_405_857_core": {
+     "n": 453,
+     "mean": 76.33123620309051,
+     "median": 81.17,
+     "min": 20.71,
+     "max": 90.78
+    },
+    "SRL_294": {
+     "n": 1,
+     "mean": 24.99,
+     "median": 24.99,
+     "min": 24.99,
+     "max": 24.99
+    },
+    "SRL_296": {
+     "n": 1,
+     "mean": 24.72,
+     "median": 24.72,
+     "min": 24.72,
+     "max": 24.72
+    },
+    "SRL_all": {
+     "n": 857,
+     "mean": 52.20340723453909,
+     "median": 42.11,
+     "min": 19.68,
+     "max": 90.78
+    },
+    "SERCA2a_all": {
+     "n": 997,
+     "mean": 83.30056168505517,
+     "median": 85.81,
+     "min": 37.68,
+     "max": 94.26
+    }
+   },
+   "serca2a_min_heavy_atom_dist": {
+    "res294": {
+     "min_dist_A": 25.944,
+     "srl_res": 294,
+     "srl_atom": "O"
+    },
+    "res296": {
+     "min_dist_A": 26.869,
+     "srl_res": 296,
+     "srl_atom": "N"
+    },
+    "IDR_21_404": {
+     "min_dist_A": 0.721,
+     "srl_res": 35,
+     "srl_atom": "O"
+    },
+    "core_405_857": {
+     "min_dist_A": 2.617,
+     "srl_res": 537,
+     "srl_atom": "CB"
+    },
+    "SRL_all": {
+     "min_dist_A": 0.721,
+     "srl_res": 35,
+     "srl_atom": "O"
+    }
+   },
+   "srl_res_within_4.5A_of_serca2a": 55,
+   "srl_res_within_4.5A_list": [
+    4,
+    7,
+    11,
+    14,
+    15,
+    18,
+    19,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    51,
+    52,
+    55,
+    56,
+    59,
+    63,
+    67,
+    390,
+    445,
+    531,
+    533,
+    534,
+    537,
+    538,
+    539,
+    540,
+    547,
+    555,
+    557,
+    558
+   ]
+  },
+  "4": {
+   "summary": {
+    "iptm": 0.17,
+    "ptm": 0.48,
+    "ranking_score": 0.24,
+    "fraction_disordered": 0.02,
+    "has_clash": 0.0,
+    "chain_ptm": [
+     0.44,
+     0.69
+    ],
+    "chain_iptm": [
+     0.17,
+     0.17
+    ],
+    "chain_pair_iptm": [
+     [
+      0.44,
+      0.17
+     ],
+     [
+      0.17,
+      0.69
+     ]
+    ],
+    "chain_pair_pae_min": [
+     [
+      0.76,
+      24.8
+     ],
+     [
+      26.03,
+      0.76
+     ]
+    ]
+   },
+   "pae_srl_to_serca2a": {
+    "min": 24.8,
+    "median": 31.4,
+    "max": 31.7,
+    "argmin_srl_res": 2,
+    "argmin_serca2a_res": 945
+   },
+   "pae_serca2a_to_srl": {
+    "min": 26.0,
+    "median": 31.0,
+    "max": 31.7
+   },
+   "pae_within_srl": {
+    "median": 31.0,
+    "mean": 25.867411449416025
+   },
+   "pae_within_serca2a": {
+    "median": 14.7,
+    "mean": 14.019147804860363
+   },
+   "n_tokens": 1854,
+   "plddt_CA": {
+    "SRL_1_20_signal": {
+     "n": 20,
+     "mean": 32.304,
+     "median": 32.730000000000004,
+     "min": 26.14,
+     "max": 37.34
+    },
+    "SRL_21_404_IDR": {
+     "n": 384,
+     "mean": 24.998124999999998,
+     "median": 24.785,
+     "min": 20.79,
+     "max": 36.38
+    },
+    "SRL_405_857_core": {
+     "n": 453,
+     "mean": 75.94205298013244,
+     "median": 80.51,
+     "min": 22.64,
+     "max": 90.85
+    },
+    "SRL_294": {
+     "n": 1,
+     "mean": 24.55,
+     "median": 24.55,
+     "min": 24.55,
+     "max": 24.55
+    },
+    "SRL_296": {
+     "n": 1,
+     "mean": 24.52,
+     "median": 24.52,
+     "min": 24.52,
+     "max": 24.52
+    },
+    "SRL_all": {
+     "n": 857,
+     "mean": 52.09697782963828,
+     "median": 37.35,
+     "min": 20.79,
+     "max": 90.85
+    },
+    "SERCA2a_all": {
+     "n": 997,
+     "mean": 84.89229689067201,
+     "median": 86.66,
+     "min": 28.16,
+     "max": 94.55
+    }
+   },
+   "serca2a_min_heavy_atom_dist": {
+    "res294": {
+     "min_dist_A": 30.839,
+     "srl_res": 294,
+     "srl_atom": "ND2"
+    },
+    "res296": {
+     "min_dist_A": 36.905,
+     "srl_res": 296,
+     "srl_atom": "C"
+    },
+    "IDR_21_404": {
+     "min_dist_A": 1.798,
+     "srl_res": 51,
+     "srl_atom": "NZ"
+    },
+    "core_405_857": {
+     "min_dist_A": 2.415,
+     "srl_res": 855,
+     "srl_atom": "NH1"
+    },
+    "SRL_all": {
+     "min_dist_A": 1.798,
+     "srl_res": 51,
+     "srl_atom": "NZ"
+    }
+   },
+   "srl_res_within_4.5A_of_serca2a": 49,
+   "srl_res_within_4.5A_list": [
+    1,
+    5,
+    8,
+    11,
+    12,
+    15,
+    16,
+    19,
+    22,
+    25,
+    29,
+    30,
+    32,
+    33,
+    36,
+    37,
+    40,
+    41,
+    43,
+    44,
+    46,
+    47,
+    48,
+    49,
+    51,
+    53,
+    54,
+    55,
+    59,
+    62,
+    63,
+    66,
+    68,
+    70,
+    71,
+    72,
+    73,
+    74,
+    76,
+    77,
+    80,
+    185,
+    192,
+    196,
+    199,
+    206,
+    771,
+    855,
+    857
+   ]
+  }
+ },
+ "chains": {
+  "A": {
+   "n_ca": 857,
+   "res_min": 1,
+   "res_max": 857,
+   "contiguous": true
+  },
+  "B": {
+   "n_ca": 997,
+   "res_min": 1,
+   "res_max": 997,
+   "contiguous": true
+  }
+ },
+ "aggregate": {
+  "iptm": {
+   "min": 0.17,
+   "max": 0.19,
+   "mean": 0.18,
+   "values": [
+    0.18,
+    0.19,
+    0.19,
+    0.17,
+    0.17
+   ]
+  },
+  "ptm": {
+   "min": 0.47,
+   "max": 0.48,
+   "mean": 0.47400000000000003,
+   "values": [
+    0.48,
+    0.47,
+    0.47,
+    0.47,
+    0.48
+   ]
+  },
+  "chain_ptm_SRL": {
+   "min": 0.43,
+   "max": 0.44
+  },
+  "chain_ptm_SERCA2a": {
+   "min": 0.65,
+   "max": 0.69
+  },
+  "pae_srl_to_serca2a_min": {
+   "min": 24.2,
+   "max": 26.7,
+   "mean": 25.419999999999998,
+   "values": [
+    24.2,
+    26.2,
+    26.7,
+    25.2,
+    24.8
+   ]
+  },
+  "pae_srl_to_serca2a_median": {
+   "min": 31.3,
+   "max": 31.5,
+   "mean": 31.380000000000003,
+   "values": [
+    31.3,
+    31.3,
+    31.4,
+    31.5,
+    31.4
+   ]
+  },
+  "plddt_SRL_1_20_signal": {
+   "min": 30.109,
+   "max": 33.9775,
+   "mean": 31.5242,
+   "values": [
+    33.9775,
+    31.070500000000003,
+    30.160000000000004,
+    30.109,
+    32.304
+   ]
+  },
+  "plddt_SRL_21_404_IDR": {
+   "min": 23.52721354166667,
+   "max": 25.70984375,
+   "mean": 24.909557291666665,
+   "values": [
+    23.52721354166667,
+    25.421744791666665,
+    25.70984375,
+    24.890859375,
+    24.998124999999998
+   ]
+  },
+  "plddt_SRL_405_857_core": {
+   "min": 74.71596026490067,
+   "max": 76.33123620309051,
+   "mean": 75.62548344370862,
+   "values": [
+    76.13006622516556,
+    75.00810154525387,
+    74.71596026490067,
+    76.33123620309051,
+    75.94205298013244
+   ]
+  },
+  "plddt_SRL_294": {
+   "min": 22.99,
+   "max": 25.37,
+   "mean": 24.413999999999998,
+   "values": [
+    22.99,
+    24.17,
+    25.37,
+    24.99,
+    24.55
+   ]
+  },
+  "plddt_SRL_296": {
+   "min": 23.22,
+   "max": 25.51,
+   "mean": 24.482,
+   "values": [
+    23.22,
+    24.44,
+    25.51,
+    24.72,
+    24.52
+   ]
+  },
+  "plddt_SRL_all": {
+   "min": 51.57633605600933,
+   "max": 52.20340723453909,
+   "mean": 51.87175962660443,
+   "values": [
+    51.57633605600933,
+    51.76432905484247,
+    51.717747957993,
+    52.20340723453909,
+    52.09697782963828
+   ]
+  },
+  "plddt_SERCA2a_all": {
+   "min": 82.80865596790372,
+   "max": 84.89229689067201,
+   "mean": 83.84370310932799,
+   "values": [
+    84.81071213640922,
+    83.40628886659981,
+    82.80865596790372,
+    83.30056168505517,
+    84.89229689067201
+   ]
+  },
+  "dist_res294": {
+   "min": 10.357,
+   "max": 60.536,
+   "values": [
+    60.536,
+    34.4,
+    10.357,
+    25.944,
+    30.839
+   ]
+  },
+  "dist_res296": {
+   "min": 9.415,
+   "max": 55.818,
+   "values": [
+    55.818,
+    27.966,
+    9.415,
+    26.869,
+    36.905
+   ]
+  },
+  "dist_IDR_21_404": {
+   "min": 0.721,
+   "max": 8.973,
+   "values": [
+    8.973,
+    2.456,
+    7.515,
+    0.721,
+    1.798
+   ]
+  },
+  "dist_core_405_857": {
+   "min": 2.329,
+   "max": 2.662,
+   "values": [
+    2.506,
+    2.662,
+    2.329,
+    2.617,
+    2.415
+   ]
+  },
+  "dist_SRL_all": {
+   "min": 0.721,
+   "max": 2.506,
+   "values": [
+    2.506,
+    2.456,
+    2.329,
+    0.721,
+    1.798
+   ]
+  },
+  "n_models_res296_contact_le_4.5A": 0,
+  "n_models_res294_contact_le_4.5A": 0,
+  "interpretation": "low-confidence / uninformative negative: AF3 did not predict a high-confidence static 1:1 SRL-SERCA2a interface (ipTM 0.17-0.23; cross-chain PAE median ~31 A). NOT evidence that SRL never binds SERCA2a (Ca2+-dependent/transient binding; 459-aa (932) / 384-aa (857) acidic IDR)."
+ }
+}

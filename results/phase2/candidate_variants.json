@@ -1,0 +1,2086 @@
+{
+ "n_all_exon_variants": 757,
+ "n_common_coding": 53,
+ "index": {
+  "rsid": "rs58255304",
+  "pos": 4206755,
+  "end": 4206759,
+  "alleles": "CCCCC/CCC/CCCC",
+  "terms": [
+   "frameshift_variant"
+  ],
+  "terms_bypass": [
+   "intron_variant"
+  ],
+  "aa": [
+   "QGE/QGX"
+  ],
+  "prot": [
+   469
+  ],
+  "hgvsp": [],
+  "gnomad_af_max": 0.5448,
+  "kg_af_max": 0.7814,
+  "kg_af_allele": "CCCC",
+  "ld_endpoint": {
+   "ALL": null,
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  },
+  "ld_endpoint_dprime": {
+   "ALL": null,
+   "EAS": null,
+   "SAS": null,
+   "EUR": null,
+   "AFR": null,
+   "AMR": null
+  }
+ },
+ "candidate_coding_variants": [
+  {
+   "rsid": "rs76859811",
+   "pos": 4206753,
+   "end": 4206753,
+   "alleles": "C/A",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "intron_variant"
+   ],
+   "aa": [
+    "E/D"
+   ],
+   "prot": [
+    471
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.03054,
+   "kg_af_max": 0.0855,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs58255304",
+   "pos": 4206755,
+   "end": 4206759,
+   "alleles": "CCCCC/CCC/CCCC",
+   "terms": [
+    "frameshift_variant"
+   ],
+   "terms_bypass": [
+    "intron_variant"
+   ],
+   "aa": [
+    "QGE/QGX"
+   ],
+   "prot": [
+    469
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.5448,
+   "kg_af_max": 0.7814,
+   "kg_af_allele": "CCCC",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs558099301",
+   "pos": 4206794,
+   "end": 4206794,
+   "alleles": "C/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "intron_variant"
+   ],
+   "aa": [
+    "D/N"
+   ],
+   "prot": [
+    458
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.0001707,
+   "kg_af_max": 0.0023,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs571721176",
+   "pos": 4206808,
+   "end": 4206808,
+   "alleles": "C/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "intron_variant"
+   ],
+   "aa": [
+    "G/D"
+   ],
+   "prot": [
+    453
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.0001117,
+   "kg_af_max": 0.002,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs139237441",
+   "pos": 4206882,
+   "end": 4206882,
+   "alleles": "T/A",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "intron_variant"
+   ],
+   "aa": [
+    "E/D"
+   ],
+   "prot": [
+    428
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.002797,
+   "kg_af_max": 0.0166,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs560825160",
+   "pos": 4206896,
+   "end": 4206896,
+   "alleles": "C/A/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "intron_variant"
+   ],
+   "aa": [
+    "A/S",
+    "A/T"
+   ],
+   "prot": [
+    424
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 3.285e-05,
+   "kg_af_max": 0.0051,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs9932277",
+   "pos": 4206968,
+   "end": 4206968,
+   "alleles": "C/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "G/R"
+   ],
+   "prot": [
+    400
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.007912,
+   "kg_af_max": 0.031,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs149565912",
+   "pos": 4206969,
+   "end": 4206969,
+   "alleles": "G/A",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "G"
+   ],
+   "prot": [
+    399
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.0003588,
+   "kg_af_max": 0.006,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs563346712",
+   "pos": 4206982,
+   "end": 4206982,
+   "alleles": "G/A/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "A/E",
+    "A/V"
+   ],
+   "prot": [
+    395
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 3.313e-05,
+   "kg_af_max": 0.001,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs191254494",
+   "pos": 4207004,
+   "end": 4207004,
+   "alleles": "C/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "E/K"
+   ],
+   "prot": [
+    388
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 2.645e-05,
+   "kg_af_max": 0.0014,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs551606053",
+   "pos": 4207005,
+   "end": 4207005,
+   "alleles": "G/A/C",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "A"
+   ],
+   "prot": [
+    387
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.0004697,
+   "kg_af_max": 0.001,
+   "kg_af_allele": "C",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs9932288",
+   "pos": 4207029,
+   "end": 4207029,
+   "alleles": "C/A/G/T",
+   "terms": [
+    "missense_variant",
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant",
+    "synonymous_variant"
+   ],
+   "aa": [
+    "Q",
+    "Q/H"
+   ],
+   "prot": [
+    379
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.007871,
+   "kg_af_max": 0.031,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs527672233",
+   "pos": 4207040,
+   "end": 4207040,
+   "alleles": "C/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "E/K"
+   ],
+   "prot": [
+    376
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 7.917e-05,
+   "kg_af_max": 0.0015,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs547841934",
+   "pos": 4207041,
+   "end": 4207041,
+   "alleles": "G/A/C",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "A"
+   ],
+   "prot": [
+    375
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.0003885,
+   "kg_af_max": 0.0014,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs13334970",
+   "pos": 4207059,
+   "end": 4207059,
+   "alleles": "G/A/C",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "G"
+   ],
+   "prot": [
+    369
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.3426,
+   "kg_af_max": 0.559,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": 0.455633,
+    "EAS": 0.323335,
+    "SAS": 0.5009,
+    "EUR": 0.410791,
+    "AFR": 0.354623,
+    "AMR": 0.512066
+   },
+   "ld_endpoint_dprime": {
+    "ALL": 0.999992,
+    "EAS": 0.999995,
+    "SAS": 0.999995,
+    "EUR": 0.99999,
+    "AFR": 0.999993,
+    "AMR": 0.999985
+   }
+  },
+  {
+   "rsid": "rs550310846",
+   "pos": 4207075,
+   "end": 4207075,
+   "alleles": "C/G/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "R/K",
+    "R/T"
+   ],
+   "prot": [
+    364
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 6.572e-06,
+   "kg_af_max": 0.001,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs76319857",
+   "pos": 4207128,
+   "end": 4207128,
+   "alleles": "G/A/T",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "G"
+   ],
+   "prot": [
+    346
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.001675,
+   "kg_af_max": 0.0045,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs9932378",
+   "pos": 4207130,
+   "end": 4207130,
+   "alleles": "C/A/G",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "G/C",
+    "G/R"
+   ],
+   "prot": [
+    346
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.2019,
+   "kg_af_max": 0.2231,
+   "kg_af_allele": "G",
+   "ld_endpoint": {
+    "ALL": 0.230653,
+    "EAS": 0.48239,
+    "SAS": 0.276694,
+    "EUR": 0.26855,
+    "AFR": 0.080355,
+    "AMR": 0.26781
+   },
+   "ld_endpoint_dprime": {
+    "ALL": 0.997071,
+    "EAS": 0.991247,
+    "SAS": 0.999987,
+    "EUR": 0.999972,
+    "AFR": 0.999956,
+    "AMR": 0.99998
+   }
+  },
+  {
+   "rsid": "rs558211940",
+   "pos": 4207208,
+   "end": 4207208,
+   "alleles": "C/A/G/T",
+   "terms": [
+    "missense_variant",
+    "stop_gained"
+   ],
+   "terms_bypass": [
+    "missense_variant",
+    "stop_gained"
+   ],
+   "aa": [
+    "E/*",
+    "E/K",
+    "E/Q"
+   ],
+   "prot": [
+    320
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.0004135,
+   "kg_af_max": 0.0014,
+   "kg_af_allele": "G",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs60969882",
+   "pos": 4207221,
+   "end": 4207221,
+   "alleles": "A/G",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "D"
+   ],
+   "prot": [
+    315
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.003465,
+   "kg_af_max": 0.0106,
+   "kg_af_allele": "G",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs74003230",
+   "pos": 4207241,
+   "end": 4207241,
+   "alleles": "A/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "S/T"
+   ],
+   "prot": [
+    309
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.003187,
+   "kg_af_max": 0.0166,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs183840541",
+   "pos": 4207248,
+   "end": 4207248,
+   "alleles": "T/C",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "E"
+   ],
+   "prot": [
+    306
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.0005677,
+   "kg_af_max": 0.002,
+   "kg_af_allele": "C",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs574634569",
+   "pos": 4207256,
+   "end": 4207256,
+   "alleles": "C/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "A/T"
+   ],
+   "prot": [
+    304
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.0001575,
+   "kg_af_max": 0.003,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs543354159",
+   "pos": 4207257,
+   "end": 4207257,
+   "alleles": "G/A",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "D"
+   ],
+   "prot": [
+    303
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 7.22e-05,
+   "kg_af_max": 0.002,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs9922726",
+   "pos": 4207280,
+   "end": 4207280,
+   "alleles": "A/C",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "S/A"
+   ],
+   "prot": [
+    296
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.6099,
+   "kg_af_max": 0.7829,
+   "kg_af_allele": "C",
+   "ld_endpoint": {
+    "ALL": 0.821434,
+    "EAS": 0.991016,
+    "SAS": 0.735251,
+    "EUR": 0.723005,
+    "AFR": 0.991161,
+    "AMR": 0.596501
+   },
+   "ld_endpoint_dprime": {
+    "ALL": 0.998159,
+    "EAS": 1.0,
+    "SAS": 0.999998,
+    "EUR": 0.989885,
+    "AFR": 1.0,
+    "AMR": 0.999991
+   }
+  },
+  {
+   "rsid": "rs9924822",
+   "pos": 4207285,
+   "end": 4207285,
+   "alleles": "T/A/C",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "N/I",
+    "N/S"
+   ],
+   "prot": [
+    294
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.5434,
+   "kg_af_max": 0.7821,
+   "kg_af_allele": "C",
+   "ld_endpoint": {
+    "ALL": 0.996009,
+    "EAS": 0.995494,
+    "SAS": 1.0,
+    "EUR": 0.988094,
+    "AFR": 0.995576,
+    "AMR": 1.0
+   },
+   "ld_endpoint_dprime": {
+    "ALL": 0.998401,
+    "EAS": 1.0,
+    "SAS": 1.0,
+    "EUR": 0.996008,
+    "AFR": 1.0,
+    "AMR": 1.0
+   }
+  },
+  {
+   "rsid": "rs75825892",
+   "pos": 4207312,
+   "end": 4207312,
+   "alleles": "C/A/G/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "S/I",
+    "S/N",
+    "S/T"
+   ],
+   "prot": [
+    285
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.0334,
+   "kg_af_max": 0.0793,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": 0.052841
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": 0.999973
+   }
+  },
+  {
+   "rsid": "rs565357305",
+   "pos": 4207356,
+   "end": 4207356,
+   "alleles": "G/A",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "P"
+   ],
+   "prot": [
+    270
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 2.627e-05,
+   "kg_af_max": 0.001,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs76445266",
+   "pos": 4207392,
+   "end": 4207392,
+   "alleles": "T/A/C",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "T"
+   ],
+   "prot": [
+    258
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.00386,
+   "kg_af_max": 0.0159,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs868301",
+   "pos": 4207433,
+   "end": 4207433,
+   "alleles": "C/A/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "V/F",
+    "V/I"
+   ],
+   "prot": [
+    245
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.00262,
+   "kg_af_max": 0.0113,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs530374240",
+   "pos": 4207434,
+   "end": 4207434,
+   "alleles": "G/A",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "D"
+   ],
+   "prot": [
+    244
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.001497,
+   "kg_af_max": 0.0061,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs371196453",
+   "pos": 4207466,
+   "end": 4207466,
+   "alleles": "C/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "E/K"
+   ],
+   "prot": [
+    234
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 2.299e-05,
+   "kg_af_max": 0.002,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs570358889",
+   "pos": 4207509,
+   "end": 4207509,
+   "alleles": "G/A/T",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "V"
+   ],
+   "prot": [
+    219
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 1.313e-05,
+   "kg_af_max": 0.001,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs9932720",
+   "pos": 4207538,
+   "end": 4207538,
+   "alleles": "C/G/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "A/P",
+    "A/T"
+   ],
+   "prot": [
+    210
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.007746,
+   "kg_af_max": 0.0303,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs61737880",
+   "pos": 4207548,
+   "end": 4207548,
+   "alleles": "C/T",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "K"
+   ],
+   "prot": [
+    206
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.01749,
+   "kg_af_max": 0.0862,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs201805957",
+   "pos": 4207640,
+   "end": 4207640,
+   "alleles": "G/A",
+   "terms": [
+    "stop_gained"
+   ],
+   "terms_bypass": [
+    "stop_gained"
+   ],
+   "aa": [
+    "Q/*"
+   ],
+   "prot": [
+    176
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.006836,
+   "kg_af_max": 0.0583,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs868302",
+   "pos": 4207685,
+   "end": 4207685,
+   "alleles": "A/G",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "F/L"
+   ],
+   "prot": [
+    161
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.2474,
+   "kg_af_max": 0.3003,
+   "kg_af_allele": "G",
+   "ld_endpoint": {
+    "ALL": 0.190452,
+    "EAS": 0.473876,
+    "SAS": 0.197126,
+    "EUR": 0.173273,
+    "AFR": 0.11099,
+    "AMR": 0.075547
+   },
+   "ld_endpoint_dprime": {
+    "ALL": 0.801116,
+    "EAS": 0.98246,
+    "SAS": 0.783619,
+    "EUR": 0.751297,
+    "AFR": 0.961431,
+    "AMR": 0.399951
+   }
+  },
+  {
+   "rsid": "rs9934893",
+   "pos": 4207728,
+   "end": 4207728,
+   "alleles": "C/A/T",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "P"
+   ],
+   "prot": [
+    146
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.2427,
+   "kg_af_max": 0.2935,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": 0.186962,
+    "EAS": 0.476114,
+    "SAS": 0.197126,
+    "EUR": 0.172789,
+    "AFR": 0.107008,
+    "AMR": 0.072318
+   },
+   "ld_endpoint_dprime": {
+    "ALL": 0.79828,
+    "EAS": 0.991134,
+    "SAS": 0.783619,
+    "EUR": 0.750247,
+    "AFR": 0.959547,
+    "AMR": 0.389697
+   }
+  },
+  {
+   "rsid": "rs185857035",
+   "pos": 4207776,
+   "end": 4207776,
+   "alleles": "G/A/C",
+   "terms": [
+    "missense_variant",
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant",
+    "synonymous_variant"
+   ],
+   "aa": [
+    "S",
+    "S/R"
+   ],
+   "prot": [
+    130
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.0002495,
+   "kg_af_max": 0.0014,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs577097373",
+   "pos": 4207790,
+   "end": 4207790,
+   "alleles": "G/A/C",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "P/A",
+    "P/S"
+   ],
+   "prot": [
+    126
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 7.879e-05,
+   "kg_af_max": 0.001,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs189982570",
+   "pos": 4207815,
+   "end": 4207815,
+   "alleles": "C/T",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "A"
+   ],
+   "prot": [
+    117
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.002219,
+   "kg_af_max": 0.0043,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs377310222",
+   "pos": 4207816,
+   "end": 4207816,
+   "alleles": "G/A/C/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "A/E",
+    "A/G",
+    "A/V"
+   ],
+   "prot": [
+    117
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.001595,
+   "kg_af_max": 0.0123,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs9927271",
+   "pos": 4207822,
+   "end": 4207822,
+   "alleles": "T/C",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "D/G"
+   ],
+   "prot": [
+    115
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.0536,
+   "kg_af_max": 0.208,
+   "kg_af_allele": "C",
+   "ld_endpoint": {
+    "ALL": 0.063094,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": 0.073463,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": 0.999995,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": 0.999865,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs373896880",
+   "pos": 4207830,
+   "end": 4207830,
+   "alleles": "G/A/T",
+   "terms": [
+    "missense_variant",
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant",
+    "synonymous_variant"
+   ],
+   "aa": [
+    "D",
+    "D/E"
+   ],
+   "prot": [
+    112
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.002005,
+   "kg_af_max": 0.0082,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs561298700",
+   "pos": 4207892,
+   "end": 4207892,
+   "alleles": "C/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "D/N"
+   ],
+   "prot": [
+    92
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 8.535e-05,
+   "kg_af_max": 0.001,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs530023938",
+   "pos": 4207908,
+   "end": 4207908,
+   "alleles": "G/A",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "A"
+   ],
+   "prot": [
+    86
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 3.614e-05,
+   "kg_af_max": 0.001,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs144095055",
+   "pos": 4207921,
+   "end": 4207921,
+   "alleles": "G/A",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "T/I"
+   ],
+   "prot": [
+    82
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.0003347,
+   "kg_af_max": 0.0015,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs563820100",
+   "pos": 4207954,
+   "end": 4207954,
+   "alleles": "G/A",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "P/L"
+   ],
+   "prot": [
+    71
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.000207,
+   "kg_af_max": 0.001,
+   "kg_af_allele": "A",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs532888699",
+   "pos": 4207964,
+   "end": 4207964,
+   "alleles": "G/A/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "L/F",
+    "L/I"
+   ],
+   "prot": [
+    68
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.0002954,
+   "kg_af_max": 0.0015,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs565942850",
+   "pos": 4208002,
+   "end": 4208002,
+   "alleles": "A/C",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "L/R"
+   ],
+   "prot": [
+    55
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.001195,
+   "kg_af_max": 0.0061,
+   "kg_af_allele": "C",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs1104968",
+   "pos": 4208004,
+   "end": 4208004,
+   "alleles": "C/G/T",
+   "terms": [
+    "synonymous_variant"
+   ],
+   "terms_bypass": [
+    "synonymous_variant"
+   ],
+   "aa": [
+    "A"
+   ],
+   "prot": [
+    54
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.212,
+   "kg_af_max": 0.2286,
+   "kg_af_allele": "G",
+   "ld_endpoint": {
+    "ALL": 0.115723,
+    "EAS": 0.476114,
+    "SAS": 0.187873,
+    "EUR": 0.170091,
+    "AFR": null,
+    "AMR": 0.051062
+   },
+   "ld_endpoint_dprime": {
+    "ALL": 0.721444,
+    "EAS": 0.991134,
+    "SAS": 0.753825,
+    "EUR": 0.748561,
+    "AFR": null,
+    "AMR": 0.352214
+   }
+  },
+  {
+   "rsid": "rs556956700",
+   "pos": 4208056,
+   "end": 4208056,
+   "alleles": "A/C/G",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "L/S",
+    "L/W"
+   ],
+   "prot": [
+    37
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 6.582e-06,
+   "kg_af_max": 0.001,
+   "kg_af_allele": "G",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": null,
+    "AFR": null,
+    "AMR": null
+   }
+  },
+  {
+   "rsid": "rs11646632",
+   "pos": 4208090,
+   "end": 4208090,
+   "alleles": "C/T",
+   "terms": [
+    "missense_variant"
+   ],
+   "terms_bypass": [
+    "missense_variant"
+   ],
+   "aa": [
+    "A/T"
+   ],
+   "prot": [
+    26
+   ],
+   "hgvsp": [],
+   "gnomad_af_max": 0.04992,
+   "kg_af_max": 0.0497,
+   "kg_af_allele": "T",
+   "ld_endpoint": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": 0.051066,
+    "AFR": null,
+    "AMR": null
+   },
+   "ld_endpoint_dprime": {
+    "ALL": null,
+    "EAS": null,
+    "SAS": null,
+    "EUR": 0.999979,
+    "AFR": null,
+    "AMR": null
+   }
+  }
+ ],
+ "all_common_coding_criteria": "gnomADg/gnomADe max AF >= 0.001 OR 1000G max superpop AF >= 0.001; coding/splice on ENST00000572111"
+}
