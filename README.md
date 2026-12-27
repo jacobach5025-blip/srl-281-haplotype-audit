@@ -1,6 +1,7 @@
 # SRL (sarcalumenin) long-form exon — haplotype–missense architecture, a chimera trap and an honest audit of Claude Conjecture #281
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25672295-blue.svg)](https://doi.org/10.5281/zenodo.25672295)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25672992-blue.svg)](https://doi.org/10.5281/zenodo.25672992)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25672294-blue.svg)](https://doi.org/10.5281/zenodo.25672294)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--7658--6561-A6CE39.svg)](https://orcid.org/0009-0007-7658-6561)
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![License: CC BY 4.0](https://img.shields.io/badge/data%20%26%20manuscript-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
@@ -12,11 +13,11 @@
 > <https://alphafoldserver.com/output-terms>. Full text: [`terms_of_use.md`](terms_of_use.md) · compliance notice: [`NOTICE.md`](NOTICE.md).
 > No AF3 output coordinates, PAE matrices or MSAs are redistributed.
 
-**Author:** Gilboda (@gilboda1), **Ph.D.** · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561) · **Version 1.1.0** · **업데이트: 2026-12-27 10:40 KST** · **Status:** computational preprint (not peer reviewed; no new wet-lab data) · **DOI:** [10.5281/zenodo.25672295](https://doi.org/10.5281/zenodo.25672295) (v1.0.0 Version DOI; v1.1.0 is archived under the same Concept DOI [10.5281/zenodo.25672294](https://doi.org/10.5281/zenodo.25672294); Zenodo record [https://zenodo.org/records/25672295](https://zenodo.org/records/25672295); GitHub repository [jacobach5025-blip/srl-281-haplotype-audit](https://github.com/jacobach5025-blip/srl-281-haplotype-audit))
+**Author:** Gilboda (@gilboda1), **Ph.D.** · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561) · **Version 1.1.0** · **업데이트: 2026-12-27 11:14 KST** · **Status:** computational preprint (not peer reviewed; no new wet-lab data) · **DOI:** [10.5281/zenodo.25672992](https://doi.org/10.5281/zenodo.25672992) (v1.1.0 Version DOI; v1.0.0 Version DOI [10.5281/zenodo.25672295](https://doi.org/10.5281/zenodo.25672295); Concept DOI [10.5281/zenodo.25672294](https://doi.org/10.5281/zenodo.25672294); Zenodo record [https://zenodo.org/records/25672992](https://zenodo.org/records/25672992); GitHub repository [jacobach5025-blip/srl-281-haplotype-audit](https://github.com/jacobach5025-blip/srl-281-haplotype-audit))
 
 **Question.** Conjecture #281 proposes that the common 1-bp deletion `rs58255304` restores the frame of the *SRL* (sarcalumenin, `16p13.3`) long-form exon to a 932-aa protein, that GRCh38 encodes a 486-aa NMD product, and that an upstream 5′ splice site gives an 857-aa isoform lacking residues 405–479. Six independent groups had already published audits, peptides, colocalisation, allele balance and AF3 protocols within nine days. What remains genuinely new — and what must be corrected — is the subject of this package.
 
-> **Absolute honesty about AF3 (updated 2026-12-27 10:40 KST; v1.1.0).** Six AF3 inputs were prepared; **five were submitted and completed** (25 models total):
+> **Absolute honesty about AF3 (updated 2026-12-27 11:14 KST; v1.1.0).** Six AF3 inputs were prepared; **five were submitted and completed** (25 models total):
 > (a) `af3_srl932_serca2a_complex.json` — SRL 932 = UniProt **Q86TD4-1** (natural 4-C haplotype, S294/A296) + SERCA2a P16615-2, seed 11284, 5 models:
 > ipTM **0.18–0.23** (model_0 0.23), pTM 0.46–0.47, chain pTM SRL 0.40–0.42 / SERCA2a 0.65–0.69, cross-chain PAE median **31.5 Å** (min 18.6–29.2 Å),
 > IDR(21–479) pLDDT 24.4–26.0, deleted 405–479 23.3–24.0, core(480–932) 71.8–76.0, 294/296 pLDDT 23.6–26.8, 0/5 contacts ≤4.5 Å (min distance 294 19.23–37.50 Å, 296 18.35–34.51 Å; deleted segment 2.79 Å in m2 only).
@@ -80,7 +81,7 @@ publish/srl-281-haplotype-audit/
 ├── MANUSCRIPT.md            English preprint (full text, Tables 1–22 incl. 18b–18c, Figures 1–8, References 1–29)
 ├── MANUSCRIPT_KO.pdf        Korean manuscript PDF (identical numbers; same layout as prior #292 papers)
 ├── README.md                this file
-├── CITATION.cff             citation file (DOI 10.5281/zenodo.25672295 — v1.0.0 Version DOI)
+├── CITATION.cff             citation file (DOI 10.5281/zenodo.25672992 — v1.1.0 Version DOI)
 ├── NOTICE.md                AI-collaboration, AF3 terms, prior-work respect, data attribution
 ├── LICENSE                  MIT (code)
 ├── LICENSE-DATA             CC BY 4.0 (manuscript, tables, figures, derived results)
@@ -154,7 +155,7 @@ All scripts are unchanged copies of the working scripts (`scripts/phase2/` also 
 
 ## Citation
 
-`CITATION.cff` is provided. **Version DOI (v1.0.0): [`10.5281/zenodo.25672295`](https://doi.org/10.5281/zenodo.25672295)** (v1.1.0 is archived under the same Concept DOI, which resolves to the latest version) · **Concept DOI: [`10.5281/zenodo.25672294`](https://doi.org/10.5281/zenodo.25672294)** · **Zenodo record:** [`https://zenodo.org/records/25672295`](https://zenodo.org/records/25672295) · **GitHub repository:** [`jacobach5025-blip/srl-281-haplotype-audit`](https://github.com/jacobach5025-blip/srl-281-haplotype-audit)
+`CITATION.cff` is provided. **Version DOI (v1.1.0): [`10.5281/zenodo.25672992`](https://doi.org/10.5281/zenodo.25672992)** · **Version DOI (v1.0.0): [`10.5281/zenodo.25672295`](https://doi.org/10.5281/zenodo.25672295)** · **Concept DOI: [`10.5281/zenodo.25672294`](https://doi.org/10.5281/zenodo.25672294)** (resolves to the latest version, v1.1.0) · **Zenodo record:** [`https://zenodo.org/records/25672992`](https://zenodo.org/records/25672992) (v1.1.0) · [`https://zenodo.org/records/25672295`](https://zenodo.org/records/25672295) (v1.0.0) · **GitHub repository:** [`jacobach5025-blip/srl-281-haplotype-audit`](https://github.com/jacobach5025-blip/srl-281-haplotype-audit)
 
 ```bibtex
 @misc{gilboda2026srl281,
@@ -163,10 +164,10 @@ All scripts are unchanged copies of the working scripts (`scripts/phase2/` also 
                   trap in the 932-aa sequence: an independent, honest audit of Claude Conjecture #281},
   year         = {2026},
   month        = dec,
-  note         = {Version 1.1.0, 2026-12-27 (업데이트: 2026-12-27 10:40 KST). Preprint, not peer reviewed.
-                  ORCID: 0009-0007-7658-6561. Zenodo DOI: 10.5281/zenodo.25672295 (Concept DOI: 10.5281/zenodo.25672294).},
-  howpublished = {\url{https://zenodo.org/records/25672295}},
-  doi          = {10.5281/zenodo.25672295},
+  note         = {Version 1.1.0, 2026-12-27 (업데이트: 2026-12-27 11:14 KST). Preprint, not peer reviewed.
+                  ORCID: 0009-0007-7658-6561. Zenodo DOI: 10.5281/zenodo.25672992 (v1.1.0 Version DOI; v1.0.0: 10.5281/zenodo.25672295; Concept DOI: 10.5281/zenodo.25672294).},
+  howpublished = {\url{https://zenodo.org/records/25672992}},
+  doi          = {10.5281/zenodo.25672992},
   orcid        = {0009-0007-7658-6561}
 }
 ```
@@ -190,7 +191,7 @@ All scripts are unchanged copies of the working scripts (`scripts/phase2/` also 
 ## 국문 요약
 
 **「SRL(사르칼루메닌) 장형 exon의 하플로타입–미스센스 구조와 932-aa 서열의 키메라 함정 — Claude Conjecture #281 독립 감사」** — Gilboda (@gilboda1), **Ph.D.** · ORCID 0009-0007-7658-6561 ·
-v1.1.0 · **업데이트: 2026-12-27 10:40 KST** · DOI **`10.5281/zenodo.25672295`**(v1.0.0 Version DOI, Concept `10.5281/zenodo.25672294` — v1.1.0은 같은 Concept DOI로 아카이브, Zenodo record `https://zenodo.org/records/25672295`; GitHub `jacobach5025-blip/srl-281-haplotype-audit`) · 선행 6팀(Robinson·Li·Abdel Monsef·Wilder·Sarapultsev & Hu·Thale)의 공개물을 정직하게 인용한다.
+v1.1.0 · **업데이트: 2026-12-27 11:14 KST** · DOI **`10.5281/zenodo.25672992`**(v1.1.0 Version DOI, v1.0.0 Version DOI `10.5281/zenodo.25672295`, Concept `10.5281/zenodo.25672294`, Zenodo record `https://zenodo.org/records/25672992`; GitHub `jacobach5025-blip/srl-281-haplotype-audit`) · 선행 6팀(Robinson·Li·Abdel Monsef·Wilder·Sarapultsev & Hu·Thale)의 공개물을 정직하게 인용한다.
 
 ### 핵심 결론
 
@@ -211,4 +212,4 @@ v1.1.0 · **업데이트: 2026-12-27 10:40 KST** · DOI **`10.5281/zenodo.256722
 - rs201805957의 QRS/HR/AF/HCM GWAS 요약통계 직접 추출은 하지 않았다(Robinson의 underpowered null 2건만 인용).
 - 선행팀 공개 파일은 Robinson 6문서·Thale 주요 문서·FASTA·Sarapultsev zip·Li PDF만 직접 열었다(Thale 전체 파일 정독 아님).
 - AF3는 6개 입력 중 5건 실행(932·857·473 + SERCA2a 복합체 15모델; 857 4-C·932 단독체 10모델; 총 25모델), 정적 예측(ΔΔG·친화도 없음)이며 복합체 3건은 low-confidence negative, 단독체는 접힘만 시험(결합 시험 아님)이다. 473 m4의 0.32 Å 접촉은 충돌 아티팩트(has_clash 플래그 0.0)이지 계면이 아니다. 남은 1건(857 5-C 단독체)은 미제출.
-- 본 문서는 계산 프리프린트이며 동료심사 전·습식 실험 전 단계다. 의료 조언이 아니며, 공식 v1.0.0 DOI는 10.5281/zenodo.25672295이고 v1.1.0은 Concept DOI 10.5281/zenodo.25672294(최신 버전) 아래 아카이브된다.
+- 본 문서는 계산 프리프린트이며 동료심사 전·습식 실험 전 단계다. 의료 조언이 아니며, v1.1.0 Version DOI는 10.5281/zenodo.25672992이고 v1.0.0 Version DOI는 10.5281/zenodo.25672295, Concept DOI(최신 버전)는 10.5281/zenodo.25672294다.

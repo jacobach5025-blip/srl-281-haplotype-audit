@@ -1,6 +1,6 @@
-# 업데이트: 2026-12-27 10:40 KST
+# 업데이트: 2026-12-27 11:14 KST
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this record (Concept DOI 10.5281/zenodo.25672294 — resolves to the latest version, v1.1.0; v1.0.0 Version DOI 10.5281/zenodo.25672295; Zenodo record https://zenodo.org/records/25672295) and the prior independent work it builds on and corrects."
+message: "If you use this manuscript, dataset or code, please cite this record (v1.1.0 Version DOI 10.5281/zenodo.25672992; Concept DOI 10.5281/zenodo.25672294 — resolves to the latest version, v1.1.0; v1.0.0 Version DOI 10.5281/zenodo.25672295; Zenodo record https://zenodo.org/records/25672992) and the prior independent work it builds on and corrects."
 type: software
 title: "Haplotype–missense architecture of the SRL (sarcalumenin) long-form exon and a chimera trap in the 932-aa sequence: an independent, honest audit of Claude Conjecture #281"
 abstract: >-
@@ -69,19 +69,25 @@ keywords:
   - SERCA2a
   - Claude Conjecture 281
   - 16p13.3
-# Version DOI: 10.5281/zenodo.25672295 (v1.0.0) — v1.1.0 is archived under the same Concept DOI (all versions): 10.5281/zenodo.25672294 (resolves to the latest version) — Zenodo record: https://zenodo.org/records/25672295 — GitHub: https://github.com/jacobach5025-blip/srl-281-haplotype-audit
-doi: "10.5281/zenodo.25672295"
+# v1.1.0 Version DOI: 10.5281/zenodo.25672992 — v1.0.0 Version DOI (retained): 10.5281/zenodo.25672295 — Concept DOI (all versions): 10.5281/zenodo.25672294 (resolves to the latest version, v1.1.0) — Zenodo record: https://zenodo.org/records/25672992 — GitHub: https://github.com/jacobach5025-blip/srl-281-haplotype-audit
+doi: "10.5281/zenodo.25672992"
 url: "https://github.com/jacobach5025-blip/srl-281-haplotype-audit"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25672992"
+    description: "Version DOI of v1.1.0 (this version)"
+  - type: doi
     value: "10.5281/zenodo.25672295"
-    description: "Version DOI of v1.0.0 (retained; v1.1.0 is archived under the Concept DOI 10.5281/zenodo.25672294)"
+    description: "Version DOI of v1.0.0 (previous version; retained)"
   - type: doi
     value: "10.5281/zenodo.25672294"
     description: "Concept DOI (all versions; resolves to the latest version, v1.1.0)"
   - type: url
+    value: "https://zenodo.org/records/25672992"
+    description: "Zenodo record (v1.1.0)"
+  - type: url
     value: "https://zenodo.org/records/25672295"
-    description: "Zenodo record"
+    description: "Zenodo record (v1.0.0)"
   - type: url
     value: "https://github.com/jacobach5025-blip/srl-281-haplotype-audit"
     description: "GitHub repository"
