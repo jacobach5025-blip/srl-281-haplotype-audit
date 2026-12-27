@@ -1,6 +1,6 @@
-# 업데이트: 2026-12-27 09:45 KST
+# 업데이트: 2026-12-27 10:05 KST
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this record (Zenodo DOI NOT YET ISSUED — placeholder; local-only package, no remote push) and the prior independent work it builds on and corrects."
+message: "If you use this manuscript, dataset or code, please cite this record (Version DOI 10.5281/zenodo.25672295, v1.0.0; Concept DOI 10.5281/zenodo.25672294; Zenodo record https://zenodo.org/records/25672295) and the prior independent work it builds on and corrects."
 type: software
 title: "Haplotype–missense architecture of the SRL (sarcalumenin) long-form exon and a chimera trap in the 932-aa sequence: an independent, honest audit of Claude Conjecture #281"
 abstract: >-
@@ -63,13 +63,22 @@ keywords:
   - SERCA2a
   - Claude Conjecture 281
   - 16p13.3
+# Version DOI: 10.5281/zenodo.25672295 (v1.0.0) — Concept DOI (all versions): 10.5281/zenodo.25672294 — Zenodo record: https://zenodo.org/records/25672295 — GitHub: https://github.com/jacobach5025-blip/srl-281-haplotype-audit
+doi: "10.5281/zenodo.25672295"
+url: "https://github.com/jacobach5025-blip/srl-281-haplotype-audit"
 identifiers:
-  - type: other
-    value: "DOI placeholder — Zenodo DOI not yet issued (local-only package; no GitHub repository, no remote push, no deposit)"
-    description: "Zenodo archive of this package (to be assigned at release)"
-  - type: other
-    value: "repository placeholder — https://github.com/gilboda1/srl-281-haplotype-audit (not yet created)"
-    description: "GitHub repository (placeholder; not created)"
+  - type: doi
+    value: "10.5281/zenodo.25672295"
+    description: "Version DOI of v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25672294"
+    description: "Concept DOI (all versions)"
+  - type: url
+    value: "https://zenodo.org/records/25672295"
+    description: "Zenodo record"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/srl-281-haplotype-audit"
+    description: "GitHub repository"
 references:
   - type: generic
     title: "Claude Conjectures — Conjecture #281: A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin"

@@ -2,12 +2,12 @@
 
 **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)  
 **Affiliation:** Independent researcher (open-science computational study)  
-**Version:** 1.0.0 · **업데이트: 2026-12-27 09:45 KST**  
+**Version:** 1.0.0 · **업데이트: 2026-12-27 10:05 KST**  
 **Preprint status:** Not peer reviewed; computational re-analysis of public data; no new wet-lab data. Four of the six prepared AlphaFold Server inputs were executed — SRL 932 (Q86TD4-1) + SERCA2a (seed 11284, 5 models), SRL 857 (ENSP00000660635) + SERCA2a (seed 11285, 5 models), SRL 857 (4-C haplotype, S294/A296) monomer (seed 11287, 5 models), and SRL 932 (natural 4-C, S294/A296) monomer (seed 11281, 5 models); 20 models in total. Their summary statistics are reported in §3.9 and Figures 4–7. The other two inputs (473 + SERCA2a; 857 5-C monomer) remain unsubmitted.  
 **Conjecture:** Anthropic, *Claude Conjectures — Conjecture #281*, Version 1, 17 Dec 2026, <https://conjectures.claude.com/genome-gazing/281>  
 **Licence:** manuscript, tables and figures CC BY 4.0 (`LICENSE-DATA`); code MIT (`LICENSE`).  
 **AlphaFold Server Output Terms of Use:** the four completed AlphaFold Server jobs (20 models) and the summary statistics derived from them are subject to the AlphaFold Server Output Terms of Use (<https://alphafoldserver.com/output-terms>; full text in `terms_of_use.md`). No AF3 output coordinates, PAE matrices or MSAs are redistributed; only derived summary statistics are reported.  
-**DOI:** placeholder — a Zenodo DOI has **not** been issued (local-only package: no GitHub repository, no remote push, no Zenodo deposit). Repository URL is likewise a placeholder.
+**DOI:** [10.5281/zenodo.25672295](https://doi.org/10.5281/zenodo.25672295) (v1.0.0 Version DOI; Concept DOI [10.5281/zenodo.25672294](https://doi.org/10.5281/zenodo.25672294); Zenodo record <https://zenodo.org/records/25672295>). **Repository:** <https://github.com/jacobach5025-blip/srl-281-haplotype-audit>.
 
 ---
 
@@ -45,7 +45,7 @@ Within nine days of the conjecture, at least six independent groups published au
 | P4 | **Jared Wilder**, 2026-12-19–21 | GitHub `jaredwilder/srl-rs58255304-allele-balance` | Public RNA-seq 164 runs (159 individuals): 5-C read fraction spanning rs58255304 is 8.8% (173/1,969) vs gnomAD-expected 54.3% (p = 2.2e-17); GEUVADIS LCLs SRL = 0 → NOT TESTABLE | RNA allele balance |
 | P5 | **Alexey Sarapultsev · Desheng Hu**, 2026-12-22 | Zenodo `10.5281/zenodo.25532710` | Peptide evidence for retention of residues 405–479 in human muscle proteomics; explicit caveat that detection proves neither quantity nor function of the deletion product | 75-aa deletion peptide evidence |
 | P6 | **his-slowlife ("Thale")**, 2026-12-24~26 | GitHub `his-slowlife/thale-srl-conjecture-281` v2.2.1-pre-host | Pre-host experimental protocol (Stages 0–2) + grant package; gnomAD re-counts (17,298/75,984; 46,065/152,292); 35-row claim matrix; "audited AlphaFold 3 structural run" (8 jobs, 40 models already run); AlphaGenome 2; SpliceAI/Pangolin/MMSplice; power simulation | gnomAD, structure (AF3), splice prediction, experimental design |
-| P7 | *this work* (2026-12-27) | local preprint package `publish/srl-281-haplotype-audit/` (no remote push) | Phase 1 reproduction; Phase 2: (i) full 1000G phased haplotype structure of all 53 common coding variants (757 → 53 → 7); (ii) quantitative natural-vs-chimera biophysics, tryptic mass and PTM comparison; (iii) proof that Thale's `SRL_932.fasta` is the chimera; (iv) rs201805957 NMD/ancestry/database audit; (v) four AF3 jobs (SRL 932 + SERCA2a, seed 11284; SRL 857 + SERCA2a, seed 11285; SRL 857 4-C monomer, seed 11287; SRL 932 monomer, seed 11281; 20 models): two low-confidence negative complexes and two monomer core folds (86.0–86.4 vs 86.5–86.8); 473 + SERCA2a and 857 5-C monomer unsubmitted | **New:** ancestry-resolved phased haplotype map; natural-vs-chimera delta; chimera demonstration; NMD/ancestry audit; AF3 results (932, 857 complexes; 857 4-C and 932 monomers) |
+| P7 | *this work* (2026-12-27) | Zenodo `10.5281/zenodo.25672295` (concept `10.5281/zenodo.25672294`); GitHub `jacobach5025-blip/srl-281-haplotype-audit` | Phase 1 reproduction; Phase 2: (i) full 1000G phased haplotype structure of all 53 common coding variants (757 → 53 → 7); (ii) quantitative natural-vs-chimera biophysics, tryptic mass and PTM comparison; (iii) proof that Thale's `SRL_932.fasta` is the chimera; (iv) rs201805957 NMD/ancestry/database audit; (v) four AF3 jobs (SRL 932 + SERCA2a, seed 11284; SRL 857 + SERCA2a, seed 11285; SRL 857 4-C monomer, seed 11287; SRL 932 monomer, seed 11281; 20 models): two low-confidence negative complexes and two monomer core folds (86.0–86.4 vs 86.5–86.8); 473 + SERCA2a and 857 5-C monomer unsubmitted | **New:** ancestry-resolved phased haplotype map; natural-vs-chimera delta; chimera demonstration; NMD/ancestry audit; AF3 results (932, 857 complexes; 857 4-C and 932 monomers) |
 
 *Table 1. Prior independent work on Conjecture #281 already public on 2026-12-27, and the residual novelty of this package. Sources: public Zenodo records, GitHub repositories and files read directly ([literature]/[prior], see §2.9).*
 
@@ -97,7 +97,7 @@ The public files of Robinson (6 markdown reports), Thale (README, `sequence_audi
 
 ### 2.10 Software and reproducibility
 
-Python 3.12 with NumPy, matplotlib and reportlab (for the Korean PDF); no external alignment library (Gotoh implemented in `07_ortholog_alignment.py`). All Phase-1 and Phase-2 scripts are reproduced unchanged in `scripts/phase1/` and `scripts/phase2/` (plus the two AF3 scripts); the 44 MB raw API cache `research/srl-281/data/` and `phase2/data/` is not redistributed (re-fetchable by the `*_fetch_*.py` scripts; see README). The package was prepared locally only — no GitHub repository, no remote push, no Zenodo deposit.
+Python 3.12 with NumPy, matplotlib and reportlab (for the Korean PDF); no external alignment library (Gotoh implemented in `07_ortholog_alignment.py`). All Phase-1 and Phase-2 scripts are reproduced unchanged in `scripts/phase1/` and `scripts/phase2/` (plus the two AF3 scripts); the 44 MB raw API cache `research/srl-281/data/` and `phase2/data/` is not redistributed (re-fetchable by the `*_fetch_*.py` scripts; see README). The package is publicly available on GitHub (https://github.com/jacobach5025-blip/srl-281-haplotype-audit) and archived on Zenodo (DOI 10.5281/zenodo.25672295; concept DOI 10.5281/zenodo.25672294).
 
 ---
 
@@ -492,12 +492,12 @@ Low interface confidence for both SRL 932 + SERCA2a (ipTM 0.18–0.23; cross-cha
 
 ## 6. Reproducibility and data/code availability
 
-The package `publish/srl-281-haplotype-audit/` is the complete public record of this local preprint (no remote repository, no Zenodo deposit, DOI placeholder). Heavy raw data are **not** redistributed: `research/srl-281/data/` (11 MB) and `research/srl-281/phase2/data/` (44 MB) are the API cache and can be re-created by the fetch scripts; the four AlphaFold Server output folders (262 MB + 247 MB + ~35 MB + ~41 MB) are likewise not included.
+The package `publish/srl-281-haplotype-audit/` is the complete public record of this preprint (GitHub <https://github.com/jacobach5025-blip/srl-281-haplotype-audit>; Zenodo DOI 10.5281/zenodo.25672295, v1.0.0; concept DOI 10.5281/zenodo.25672294). Heavy raw data are **not** redistributed: `research/srl-281/data/` (11 MB) and `research/srl-281/phase2/data/` (44 MB) are the API cache and can be re-created by the fetch scripts; the four AlphaFold Server output folders (262 MB + 247 MB + ~35 MB + ~41 MB) are likewise not included.
 
 | Path | Contents |
 |---|---|
 | `MANUSCRIPT.md` · `MANUSCRIPT_KO.pdf` | English preprint (this file) · Korean manuscript PDF (same numbers) |
-| `README.md` · `CITATION.cff` · `NOTICE.md` · `LICENSE` · `LICENSE-DATA` · `terms_of_use.md` · `.gitignore` | Package guide, citation (DOI placeholder), notices, MIT (code) / CC BY 4.0 (data), AF3 output terms, ignore rules |
+| `README.md` · `CITATION.cff` · `NOTICE.md` · `LICENSE` · `LICENSE-DATA` · `terms_of_use.md` · `.gitignore` | Package guide, citation (DOI 10.5281/zenodo.25672295), notices, MIT (code) / CC BY 4.0 (data), AF3 output terms, ignore rules |
 | `figures/fig1_haplotype_missense_architecture.png` | Fig. 1 — exon variant architecture, ancestry r² heat-map, haplotype classes (300 dpi) |
 | `figures/fig2_biophysics_conservation_anatomy.png` | Fig. 2 — pLDDT, sliding charge, D/E, phyloP, mouse/rabbit/chimpanzee identity (300 dpi) |
 | `figures/fig3_ancestry_allelic_series.png` | Fig. 3 — ancestry distribution, rs201805957 5-C background, allelic series (300 dpi) |
@@ -571,14 +571,15 @@ SRL_AF3_MON932_DIR=../af3_srl932_monomer python3 scripts/phase2/17_fig7_af3_srl9
 | Title | Haplotype–missense architecture of the SRL (sarcalumenin) long-form exon and a chimera trap in the 932-aa sequence: an independent, honest audit of Claude Conjecture #281 |
 | Author | Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 |
 | Version | 1.0.0 (first edition) |
-| **업데이트** | **2026-12-27 09:45 KST** |
+| **업데이트** | **2026-12-27 10:05 KST** |
 | Data cutoff | 2026-12-27 09:37 KST (four AlphaFold Server jobs: SRL 932 + SERCA2a, seed 11284, received 09:03 KST; SRL 857 + SERCA2a, seed 11285, received 09:15 KST; SRL 857 4-C monomer, seed 11287, received 09:24 KST; SRL 932 monomer, seed 11281, received 09:37 KST; 20 models); all other data 2026-12-26/27 KST |
 | Licence | Code MIT · manuscript/tables/figures CC BY 4.0 · AF3 Server output subject to AlphaFold Server Output Terms of Use (`terms_of_use.md`) |
-| DOI | not yet issued (placeholder; local-only package — no GitHub repository, no remote push, no Zenodo deposit) |
+| DOI | [10.5281/zenodo.25672295](https://doi.org/10.5281/zenodo.25672295) (v1.0.0 Version DOI) · Concept DOI [10.5281/zenodo.25672294](https://doi.org/10.5281/zenodo.25672294) · Zenodo record <https://zenodo.org/records/25672295> |
+| Repository | <https://github.com/jacobach5025-blip/srl-281-haplotype-audit> |
 | Document status | computational preprint, not peer reviewed; no wet-lab data |
 
 | Version | Date · update | Content | Author |
 |---|---|---|---|
-| **v1.0.0** | 2026-12-27 · **업데이트: 2026-12-27 09:45 KST** | First edition. Phase-1 reproduction (transcripts, gnomAD, AFDB anatomy, conservation, cardiovascular genetics summary); Phase-2 haplotype–missense architecture (757 → 53 → 7; 1000G phased 2,504 samples / 5,008 haplotypes; 4-C 99.84% 294S/296A; 5-C·296A 9.75% recombinant class); natural vs chimera biophysics/tryptic/MS/PTM; conservation self-falsification (phyloP percentile 6.7/3.1; 29-species 3/29 and 6/29); rs201805957 audit; Thale chimera demonstration; H1–H7 verdicts; Phase-1 corrigenda; **four completed AF3 jobs (20 models): SRL 932 Q86TD4-1 + SERCA2a (seed 11284, 5 models), SRL 857 ENSP00000660635 + SERCA2a (seed 11285, 5 models) — both low-confidence negatives — SRL 857 4-C monomer (seed 11287, 5 models; core 86.5–86.8, IDR 22.0–22.4) and SRL 932 natural 4-C monomer (seed 11281, 5 models; core 86.0–86.4, IDR 22.9–23.3, deleted loop 24.5–25.2)** (Tables 1–22, Figures 1–7, References 1–29). | Gilboda (@gilboda1), Ph.D. |
+| **v1.0.0** | 2026-12-27 · **업데이트: 2026-12-27 10:05 KST** | First edition. Phase-1 reproduction (transcripts, gnomAD, AFDB anatomy, conservation, cardiovascular genetics summary); Phase-2 haplotype–missense architecture (757 → 53 → 7; 1000G phased 2,504 samples / 5,008 haplotypes; 4-C 99.84% 294S/296A; 5-C·296A 9.75% recombinant class); natural vs chimera biophysics/tryptic/MS/PTM; conservation self-falsification (phyloP percentile 6.7/3.1; 29-species 3/29 and 6/29); rs201805957 audit; Thale chimera demonstration; H1–H7 verdicts; Phase-1 corrigenda; **four completed AF3 jobs (20 models): SRL 932 Q86TD4-1 + SERCA2a (seed 11284, 5 models), SRL 857 ENSP00000660635 + SERCA2a (seed 11285, 5 models) — both low-confidence negatives — SRL 857 4-C monomer (seed 11287, 5 models; core 86.5–86.8, IDR 22.0–22.4) and SRL 932 natural 4-C monomer (seed 11281, 5 models; core 86.0–86.4, IDR 22.9–23.3, deleted loop 24.5–25.2)** (Tables 1–22, Figures 1–7, References 1–29). | Gilboda (@gilboda1), Ph.D. |
 
-**Document last updated: 2026-12-27 09:45 KST.** All numbers are limited to public data responses of 2026-12-26/27 (KST) and the four AlphaFold Server jobs received 2026-12-27 09:03 KST (SRL 932 + SERCA2a), 09:15 KST (SRL 857 + SERCA2a), 09:24 KST (SRL 857 4-C monomer) and 09:37 KST (SRL 932 monomer); this is a pre-experiment computational preprint. Note the DOI is a placeholder and no remote repository exists.
+**Document last updated: 2026-12-27 10:05 KST.** All numbers are limited to public data responses of 2026-12-26/27 (KST) and the four AlphaFold Server jobs received 2026-12-27 09:03 KST (SRL 932 + SERCA2a), 09:15 KST (SRL 857 + SERCA2a), 09:24 KST (SRL 857 4-C monomer) and 09:37 KST (SRL 932 monomer); this is a pre-experiment computational preprint. The DOI is 10.5281/zenodo.25672295 (Version v1.0.0; Concept DOI 10.5281/zenodo.25672294; Zenodo record https://zenodo.org/records/25672295) and the public repository is https://github.com/jacobach5025-blip/srl-281-haplotype-audit.

@@ -1,12 +1,12 @@
 # NOTICE — attribution, AF3 terms, prior-work respect and licence scope
 
-**Version 1.0.0 · 업데이트: 2026-12-27 09:45 KST**
+**Version 1.0.0 · 업데이트: 2026-12-27 10:05 KST**
 
-> **Status note (2026-12-27 09:45 KST).** This is a **local-only** preprint package: no GitHub repository was created, no remote push was made, and no Zenodo deposit exists. All DOI and repository fields are placeholders. Four of the six prepared AlphaFold Server inputs were executed by the author — (i) `af3_srl932_serca2a_complex.json` (SRL 932 Q86TD4-1, S294/A296 + SERCA2a P16615-2; seed 11284; 5 models; received 2026-12-27 09:03 KST), (ii) `af3_srl857_serca2a_complex.json` (SRL 857 ENSP00000660635, N294/S296 + SERCA2a P16615-2; seed 11285; 5 models; received 2026-12-27 09:15 KST), (iii) `af3_srl857_4Chap_monomer.json` (SRL 857 4-C haplotype, S294/A296, monomer; seed 11287; 5 models; received 2026-12-27 09:24 KST), and (iv) `af3_srl932_monomer.json` (SRL 932 natural 4-C Q86TD4-1, S294/A296, monomer; seed 11281; 5 models; received 2026-12-27 09:37 KST) — 20 models in total. The remaining two inputs (473 + SERCA2a; 857 5-C monomer) are unsubmitted.
+> **Status note (2026-12-27 10:05 KST).** This preprint package is published on GitHub (<https://github.com/jacobach5025-blip/srl-281-haplotype-audit>) and archived on Zenodo ([Version DOI 10.5281/zenodo.25672295](https://doi.org/10.5281/zenodo.25672295), v1.0.0; Concept DOI 10.5281/zenodo.25672294; <https://zenodo.org/records/25672295>). Four of the six prepared AlphaFold Server inputs were executed by the author — (i) `af3_srl932_serca2a_complex.json` (SRL 932 Q86TD4-1, S294/A296 + SERCA2a P16615-2; seed 11284; 5 models; received 2026-12-27 09:03 KST), (ii) `af3_srl857_serca2a_complex.json` (SRL 857 ENSP00000660635, N294/S296 + SERCA2a P16615-2; seed 11285; 5 models; received 2026-12-27 09:15 KST), (iii) `af3_srl857_4Chap_monomer.json` (SRL 857 4-C haplotype, S294/A296, monomer; seed 11287; 5 models; received 2026-12-27 09:24 KST), and (iv) `af3_srl932_monomer.json` (SRL 932 natural 4-C Q86TD4-1, S294/A296, monomer; seed 11281; 5 models; received 2026-12-27 09:37 KST) — 20 models in total. The remaining two inputs (473 + SERCA2a; 857 5-C monomer) are unsubmitted.
 
 ## 1. Scope
 
-This package is the local record of a computational preprint prepared on 2026-12-27 (KST) that independently audits Claude Conjecture #281 (SRL / sarcalumenin, 16p13.3; `rs58255304`) after the first working report (Phase 1) and the deep-dissection phase (Phase 2). It contains no new wet-lab data and has not been peer reviewed.
+This package is the public record of a computational preprint prepared on 2026-12-27 (KST) that independently audits Claude Conjecture #281 (SRL / sarcalumenin, 16p13.3; `rs58255304`) after the first working report (Phase 1) and the deep-dissection phase (Phase 2). It contains no new wet-lab data and has not been peer reviewed.
 
 ## 2. AI collaboration notice
 
@@ -63,8 +63,8 @@ Prior-team files were read for comparison only; their content remains under thei
 - 1000 Genomes Phase 3: 2,504 samples; small super-populations (SAS, AMR) and the 5-C·296A class (n = 245) give uncertain r².
 - rs201805957: no coded QRS/ECG association was computed; prior public GWAS nulls are quoted from Robinson.
 - Four AF3 jobs (out of six prepared; 20 models: 932 + SERCA2a and 857 + SERCA2a complexes; 857 4-C and 932 monomers): static, no ΔΔG, no affinity; the two complexes are low-confidence negatives; the monomers test fold only (cores 86.0–86.4 and 86.5–86.8). Two inputs unsubmitted (473 + SERCA2a; 857 5-C monomer).
-- This is a computational preprint, not medical advice, and has not been peer reviewed. DOI: placeholder (not yet issued).
+- This is a computational preprint, not medical advice, and has not been peer reviewed. DOI: [10.5281/zenodo.25672295](https://doi.org/10.5281/zenodo.25672295) (v1.0.0; Concept DOI 10.5281/zenodo.25672294).
 
 ## 8. Contact / citation
 
-Use `CITATION.cff` and the BibTeX entry in `README.md`. Author ORCID: `0009-0007-7658-6561` (<https://orcid.org/0009-0007-7658-6561>). Version 1.0.0, **업데이트: 2026-12-27 09:45 KST**. DOI: **not yet issued (placeholder)** — local-only package.
+Use `CITATION.cff` and the BibTeX entry in `README.md`. Author ORCID: `0009-0007-7658-6561` (<https://orcid.org/0009-0007-7658-6561>). Version 1.0.0, **업데이트: 2026-12-27 10:05 KST**. Version DOI: **10.5281/zenodo.25672295** (v1.0.0) · Concept DOI: **10.5281/zenodo.25672294** · Zenodo record: <https://zenodo.org/records/25672295> · GitHub: <https://github.com/jacobach5025-blip/srl-281-haplotype-audit>.
