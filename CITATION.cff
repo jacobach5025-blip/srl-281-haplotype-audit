@@ -1,6 +1,6 @@
-# 업데이트: 2026-12-27 10:05 KST
+# 업데이트: 2026-12-27 10:40 KST
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this record (Version DOI 10.5281/zenodo.25672295, v1.0.0; Concept DOI 10.5281/zenodo.25672294; Zenodo record https://zenodo.org/records/25672295) and the prior independent work it builds on and corrects."
+message: "If you use this manuscript, dataset or code, please cite this record (Concept DOI 10.5281/zenodo.25672294 — resolves to the latest version, v1.1.0; v1.0.0 Version DOI 10.5281/zenodo.25672295; Zenodo record https://zenodo.org/records/25672295) and the prior independent work it builds on and corrects."
 type: software
 title: "Haplotype–missense architecture of the SRL (sarcalumenin) long-form exon and a chimera trap in the 932-aa sequence: an independent, honest audit of Claude Conjecture #281"
 abstract: >-
@@ -21,7 +21,7 @@ abstract: >-
   6/29 mammalian long-form orthologues, rejecting the functional-missense hypothesis. Thale's public
   SRL_932.fasta is the GRCh38-deletion-only chimera. rs201805957 (p.Gln176Ter; 63 homozygotes, 62 SAS)
   lies 100% on 5-C (0 on 4-C), predicts NMD (PTC to last exon junction 1,462 nt) and cannot decouple
-  294S or the deletion from 296A. Four of six prepared AlphaFold Server inputs were executed (20 models): (i) SRL 932 (Q86TD4-1, natural
+  294S or the deletion from 296A. Five of six prepared AlphaFold Server inputs were executed (25 models): (i) SRL 932 (Q86TD4-1, natural
   4-C sequence S294/A296) + SERCA2a (P16615-2), seed 11284, 5 models: ipTM 0.18-0.23, cross-chain PAE
   median 31.5 A (min 18.6-29.2 A), IDR pLDDT 24.4-26.0, deleted 405-479 23.3-24.0, core 480-932 71.8-76.0,
   294/296 0/5 contact <=4.5 A (294 19.23-37.50 A, 296 18.35-34.51 A; deleted segment 2.79 A in m2 only);
@@ -32,17 +32,23 @@ abstract: >-
   0.51-0.52, fraction_disordered 0.51-0.52, has_clash 0, core 405-857 mean CA pLDDT 86.5-86.8, IDR 21-404
   22.0-22.4, 294(S) 17.9-20.7, 296(A) 20.4-22.2; (iv) SRL 932 natural 4-C (S294/A296) monomer, seed 11281,
   5 models: pTM 0.48-0.49, fraction_disordered 0.55 (5/5), has_clash 0, core 480-932 mean CA pLDDT 86.0-86.4,
-  IDR 21-479 22.9-23.3, deleted loop 405-479 24.5-25.2, 294(S) 18.5-19.5, 296(A) 19.8-21.6. Both complexes:
-  uninformative / low-confidence negative for a static 1:1 interface, not evidence of no binding. Static
-  monomer comparison: cores practically identical (86.0-86.4 vs 86.5-86.8); the 405-479 deletion reduces
-  disordered length only (fraction_disordered 0.55 -> 0.51-0.52) and does not change core fold confidence;
-  the lower core pLDDT in the co-folding complexes (~72-76) is read as static complex-search noise. The other
-  two inputs (473 + SERCA2a; 857 5-C monomer) remain unsubmitted. No wet-lab data; not peer reviewed.
+  IDR 21-479 22.9-23.3, deleted loop 405-479 24.5-25.2, 294(S) 18.5-19.5, 296(A) 19.8-21.6; (v) SRL 473
+  canonical short isoform (ENSP00000382518 = Q86TD4-2 = 932 residues 1-20 + 480-932; no long-form IDR) +
+  SERCA2a, seed 11286, 5 models: ipTM 0.15-0.17, pTM 0.50-0.52, chain pTM SRL 0.62-0.65 / SERCA2a
+  0.62-0.66, cross-chain PAE median 30.6-31.1 A (min 27.1-28.9 A), core 21-473 pLDDT 75.8-76.3, signal
+  1-20 29.0-31.9, SERCA2a 82.6-84.4, core-SERCA2a min distance 1.90-2.59 A (m0-m3); model_4 is a steric-clash
+  artifact (0.32 A, 4 atom pairs <1.0 A, has_clash flag 0.0 in 5/5). All three complexes: uninformative /
+  low-confidence negative for a static 1:1 interface, not evidence of no binding - removing the whole
+  459-aa acidic IDR (473) does not restore a confident interface (ipTM is if anything lower, 0.15-0.17).
+  Static monomer comparison: cores practically identical (86.0-86.4 vs 86.5-86.8); the 405-479 deletion
+  reduces disordered length only (fraction_disordered 0.55 -> 0.51-0.52) and does not change core fold
+  confidence; the lower core pLDDT in the co-folding complexes (~72-76; 473 75.8-76.3) is read as static
+  complex-search noise. The remaining input (857 5-C monomer) is unsubmitted. No wet-lab data; not peer reviewed.
 authors:
   - name: "Gilboda (@gilboda1), Ph.D."
     alias: gilboda1
     orcid: "https://orcid.org/0009-0007-7658-6561"
-version: "1.0.0"
+version: "1.1.0"
 date-released: 2026-12-27
 license: CC-BY-4.0
 keywords:
@@ -63,16 +69,16 @@ keywords:
   - SERCA2a
   - Claude Conjecture 281
   - 16p13.3
-# Version DOI: 10.5281/zenodo.25672295 (v1.0.0) — Concept DOI (all versions): 10.5281/zenodo.25672294 — Zenodo record: https://zenodo.org/records/25672295 — GitHub: https://github.com/jacobach5025-blip/srl-281-haplotype-audit
+# Version DOI: 10.5281/zenodo.25672295 (v1.0.0) — v1.1.0 is archived under the same Concept DOI (all versions): 10.5281/zenodo.25672294 (resolves to the latest version) — Zenodo record: https://zenodo.org/records/25672295 — GitHub: https://github.com/jacobach5025-blip/srl-281-haplotype-audit
 doi: "10.5281/zenodo.25672295"
 url: "https://github.com/jacobach5025-blip/srl-281-haplotype-audit"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25672295"
-    description: "Version DOI of v1.0.0"
+    description: "Version DOI of v1.0.0 (retained; v1.1.0 is archived under the Concept DOI 10.5281/zenodo.25672294)"
   - type: doi
     value: "10.5281/zenodo.25672294"
-    description: "Concept DOI (all versions)"
+    description: "Concept DOI (all versions; resolves to the latest version, v1.1.0)"
   - type: url
     value: "https://zenodo.org/records/25672295"
     description: "Zenodo record"

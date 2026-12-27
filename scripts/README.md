@@ -1,6 +1,6 @@
 # scripts/ — execution notes
 
-**업데이트: 2026-12-27 09:45 KST**
+**업데이트: 2026-12-27 10:40 KST**
 
 All scripts are unchanged copies of the working scripts used for the local #281 research tree
 (`research/srl-281/`). They expect the original directory layout, where the working directory
@@ -53,9 +53,11 @@ Run in this order (all use `phase2/data/` as cache and `phase2/results/` for out
 | 15 | `15_fig6_af3_srl857_4c_monomer.py` | Fig. 6 (SRL 857 4-C monomer), 300 dpi, from the audit JSON + output folder (`SRL_AF3_MON857_4C_DIR`; overrides `SRL_AF3_RES_DIR`, `SRL_AF3_FIG_DIR`). |
 | 16 | `16_analyze_af3_monomer_932.py` | **AF3 audit** for the completed SRL 932 natural monomer job (seed 11281; 5 models). Needs the output folder (`SRL_AF3_MON932_DIR`). Writes `results/phase2/af3_srl932_monomer_audit.json` (override `SRL_AF3_OUT_DIR`). |
 | 17 | `17_fig7_af3_srl932_monomer.py` | Fig. 7 (SRL 932 monomer vs 857 4-C monomer), 300 dpi (`SRL_AF3_MON932_DIR`; overrides `SRL_AF3_RES_DIR`, `SRL_AF3_FIG_DIR`). |
+| 18 | `18_analyze_af3_srl473_serca2a.py` | **AF3 audit** for the completed SRL 473 canonical short isoform + SERCA2a job (job `SRL_473_canonical__SERCA2a`, seed 11286; 5 models; received 2026-12-27 09:49 KST). Needs the output folder (`SRL_AF3_473_DIR`). Writes `results/phase2/af3_srl473_serca2a_audit.json` and `af3_serca2a_15model_comparison.json` (932 + 857 + 473 complexes; override `SRL_AF3_OUT_DIR`). Also checks the job_request.json sequence/seed and computes a direct steric-clash check (atom pairs <1.0/1.5/2.0/2.5 Å; model_4 = 0.32 Å). |
+| 19 | `19_fig8_af3_srl473_serca2a.py` | Fig. 8 (SRL 473 canonical + SERCA2a), 300 dpi (`SRL_AF3_473_DIR`; overrides `SRL_AF3_RES_DIR`, `SRL_AF3_FIG_DIR`). |
 
-`12_…`–`17_…` are the only scripts that need the AF3 output folders. They search the env vars, then
-`<package>/../../research/srl-281/af3_srl932_serca2a` (or `…af3_srl857_serca2a`, `…af3_srl857_4c_monomer`, `…af3_srl932_monomer`), then
+`12_…`–`19_…` are the only scripts that need the AF3 output folders. They search the env vars, then
+`<package>/../../research/srl-281/af3_srl932_serca2a` (or `…af3_srl857_serca2a`, `…af3_srl857_4c_monomer`, `…af3_srl932_monomer`, `…af3_srl473_serca2a`), then
 `<package>/../research/srl-281/…`, then `<package>/af3_srl932_serca2a`. `SRL281_RESEARCH` can point at a research tree explicitly.
 
 ## Environment
@@ -63,12 +65,13 @@ Run in this order (all use `phase2/data/` as cache and `phase2/results/` for out
 Python 3.9+; `numpy>=1.24`, `matplotlib>=3.7` (`requirements.txt`). The Korean PDF is built outside the
 package by `reports/source/srl281_build_pdf.py` (reportlab, Noto Sans/Serif KR fonts).
 
-## AF3 status (2026-12-27 09:45 KST)
+## AF3 status (2026-12-27 10:40 KST)
 
-- **Completed (4/6; 20 models):**
+- **Completed (5/6; 25 models):**
   - `inputs/af3_srl932_serca2a_complex.json` → job `SRL_932_Q86TD4_1__SERCA2a`, seed 11284, 1,929 residues (SRL 932 = natural 4-C Q86TD4-1, S294/A296), 5 models, received 2026-12-27 09:03 KST. ipTM 0.18–0.23; cross-chain PAE median 31.5 Å (min 18.6–29.2 Å); IDR(21–479) pLDDT 24.4–26.0; deleted 405–479 23.3–24.0; core(480–932) 71.8–76.0; 294/296 0/5 contact ≤4.5 Å.
   - `inputs/af3_srl857_serca2a_complex.json` → job `SRL_857_ENSP00000660635__SERCA2a`, seed 11285, 1,854 residues (SRL 857 = 5-C reference ENSP00000660635, N294/S296), 5 models, received 2026-12-27 09:15 KST. ipTM 0.17–0.19; cross-chain PAE median 31.3–31.5 Å (min 24.2–26.7 Å); IDR(21–404) pLDDT 23.5–25.7; core(405–857) 74.7–76.3; 294/296 0/5 contact ≤4.5 Å (294 10.36–60.54 Å, 296 9.42–55.82 Å; IDR min 0.72 Å in m3 — disordered-tail proximity / collision-like artifact).
   - `inputs/af3_srl857_4Chap_monomer.json` → job `SRL_857_4C_haplotype`, seed 11287, 857 residues (SRL 857 4-C haplotype, S294/A296, monomer), 5 models, received 2026-12-27 09:24 KST. pTM 0.51–0.52; fraction_disordered 0.51–0.52; has_clash 0; core(405–857) mean CA pLDDT 86.5–86.8; IDR(21–404) 22.0–22.4; 294(S) 17.9–20.7; 296(A) 20.4–22.2.
   - `inputs/af3_srl932_monomer.json` → job `SRL_932_Q86TD4_1`, seed 11281, 932 residues (SRL 932 natural 4-C Q86TD4-1, S294/A296, monomer), 5 models, received 2026-12-27 09:37 KST. pTM 0.48–0.49 (m0 0.49, m1–m4 0.48); fraction_disordered 0.55 (5/5); has_clash 0; core(480–932) mean CA pLDDT 86.0–86.4; IDR(21–479) 22.9–23.3; deleted loop(405–479) 24.5–25.2; 294(S) 18.5–19.5; 296(A) 19.8–21.6.
-  - **Both complexes: uninformative / low-confidence negative for a static 1:1 interface — not evidence that SRL never binds SERCA2a.** Static monomer comparison: cores practically identical (932 86.0–86.4 vs 857 4-C 86.5–86.8) — the 405–479 deletion reduces disordered length only (fraction_disordered 0.55 → 0.51–0.52) and does not change core fold confidence; the lower core pLDDT in the co-folding complexes (~72–76) is read as static complex-search noise.
-- **Unsubmitted (2):** `af3_srl473_serca2a_complex.json`, `af3_srl857_monomer.json` (5-C reference).
+  - `inputs/af3_srl473_serca2a_complex.json` → job `SRL_473_canonical__SERCA2a`, seed 11286, 1,470 residues (SRL 473 canonical short isoform ENSP00000382518 = Q86TD4-2 = 932 residues 1–20 + 480–932, no long-form IDR + SERCA2a P16615-2), 5 models, received 2026-12-27 09:49 KST. ipTM 0.15–0.17; pTM 0.50–0.52; chain pTM SRL 0.62–0.65 / SERCA2a 0.62–0.66; cross-chain PAE median 30.6–31.1 Å (min 27.1–28.9 Å); core(21–473) mean CA pLDDT 75.8–76.3; signal(1–20) 29.0–31.9; SERCA2a 82.6–84.4; core–SERCA2a min distance 1.90–2.59 Å (m0–m3); model_4 = steric-clash artifact (0.32 Å, 4 atom pairs <1.0 Å, has_clash flag 0.0 in 5/5).
+  - **All three complexes: uninformative / low-confidence negative for a static 1:1 interface — not evidence that SRL never binds SERCA2a.** Removing the whole 459-aa acidic IDR (473) does not restore a confident interface (ipTM 0.15–0.17, if anything lower than 932 0.18–0.23 / 857 0.17–0.19). Static monomer comparison: cores practically identical (932 86.0–86.4 vs 857 4-C 86.5–86.8) — the 405–479 deletion reduces disordered length only (fraction_disordered 0.55 → 0.51–0.52) and does not change core fold confidence; the lower core pLDDT in the co-folding complexes (~72–76) is read as static complex-search noise.
+- **Unsubmitted (1):** `af3_srl857_monomer.json` (5-C reference).

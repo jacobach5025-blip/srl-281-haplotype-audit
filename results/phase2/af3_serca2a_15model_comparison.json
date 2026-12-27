@@ -1,0 +1,552 @@
+{
+ "jobs": {
+  "932": {
+   "seed": 11284,
+   "sequence": "SRL 932 aa, UniProt Q86TD4-1 (natural 4-C haplotype; S294/A296) + SERCA2a (P16615-2)",
+   "dir": "af3_srl932_serca2a"
+  },
+  "857": {
+   "seed": 11285,
+   "sequence": "SRL 857 aa, ENSP00000660635 (5-C reference bypass product; N294/S296) + SERCA2a (P16615-2)",
+   "dir": "af3_srl857_serca2a"
+  },
+  "473": {
+   "seed": 11286,
+   "sequence": "SRL 473 aa, canonical short isoform ENSP00000382518 = Q86TD4-2 (= 932 residues 1-20 + 480-932) + SERCA2a (P16615-2)",
+   "dir": "af3_srl473_serca2a"
+  }
+ },
+ "n_models_total": 15,
+ "rows": [
+  {
+   "isoform": "932",
+   "model": 0,
+   "seed": 11284,
+   "iptm": 0.23,
+   "ptm": 0.46,
+   "chain_ptm_SRL": 0.42,
+   "chain_ptm_SERCA2a": 0.65,
+   "pae_min": 18.6,
+   "pae_median": 31.5,
+   "plddt_SERCA2a_mean": 83.2,
+   "n_contact_res_le_4.5A": 23,
+   "plddt_IDR": 24.4,
+   "plddt_core": 76.0,
+   "plddt_segment_deleted": 23.3,
+   "dist_segment": 25.85,
+   "plddt_294": 23.6,
+   "plddt_296": 23.9,
+   "dist_294": 37.5,
+   "dist_296": 34.508
+  },
+  {
+   "isoform": "932",
+   "model": 1,
+   "seed": 11284,
+   "iptm": 0.2,
+   "ptm": 0.47,
+   "chain_ptm_SRL": 0.42,
+   "chain_ptm_SERCA2a": 0.69,
+   "pae_min": 25.3,
+   "pae_median": 31.5,
+   "plddt_SERCA2a_mean": 84.6,
+   "n_contact_res_le_4.5A": 30,
+   "plddt_IDR": 25.1,
+   "plddt_core": 75.5,
+   "plddt_segment_deleted": 23.7,
+   "dist_segment": 26.851,
+   "plddt_294": 25.9,
+   "plddt_296": 25.9,
+   "dist_294": 19.228,
+   "dist_296": 18.35
+  },
+  {
+   "isoform": "932",
+   "model": 2,
+   "seed": 11284,
+   "iptm": 0.19,
+   "ptm": 0.47,
+   "chain_ptm_SRL": 0.4,
+   "chain_ptm_SERCA2a": 0.69,
+   "pae_min": 28.0,
+   "pae_median": 31.5,
+   "plddt_SERCA2a_mean": 84.6,
+   "n_contact_res_le_4.5A": 16,
+   "plddt_IDR": 25.4,
+   "plddt_core": 71.8,
+   "plddt_segment_deleted": 23.5,
+   "dist_segment": 2.795,
+   "plddt_294": 25.7,
+   "plddt_296": 25.6,
+   "dist_294": 29.284,
+   "dist_296": 27.968
+  },
+  {
+   "isoform": "932",
+   "model": 3,
+   "seed": 11284,
+   "iptm": 0.18,
+   "ptm": 0.46,
+   "chain_ptm_SRL": 0.42,
+   "chain_ptm_SERCA2a": 0.66,
+   "pae_min": 25.4,
+   "pae_median": 31.5,
+   "plddt_SERCA2a_mean": 83.0,
+   "n_contact_res_le_4.5A": 27,
+   "plddt_IDR": 26.0,
+   "plddt_core": 73.9,
+   "plddt_segment_deleted": 24.0,
+   "dist_segment": 19.679,
+   "plddt_294": 26.8,
+   "plddt_296": 26.6,
+   "dist_294": 30.651,
+   "dist_296": 31.813
+  },
+  {
+   "isoform": "932",
+   "model": 4,
+   "seed": 11284,
+   "iptm": 0.18,
+   "ptm": 0.46,
+   "chain_ptm_SRL": 0.41,
+   "chain_ptm_SERCA2a": 0.66,
+   "pae_min": 29.2,
+   "pae_median": 31.5,
+   "plddt_SERCA2a_mean": 82.8,
+   "n_contact_res_le_4.5A": 33,
+   "plddt_IDR": 25.6,
+   "plddt_core": 74.3,
+   "plddt_segment_deleted": 23.8,
+   "dist_segment": 14.745,
+   "plddt_294": 26.2,
+   "plddt_296": 26.0,
+   "dist_294": 36.63,
+   "dist_296": 32.003
+  },
+  {
+   "isoform": "857",
+   "model": 0,
+   "seed": 11285,
+   "iptm": 0.18,
+   "ptm": 0.48,
+   "chain_ptm_SRL": 0.44,
+   "chain_ptm_SERCA2a": 0.69,
+   "pae_min": 24.2,
+   "pae_median": 31.3,
+   "plddt_SERCA2a_mean": 84.8,
+   "n_contact_res_le_4.5A": 22,
+   "plddt_IDR": 23.5,
+   "plddt_core": 76.1,
+   "dist_segment": 8.973,
+   "plddt_294": 23.0,
+   "plddt_296": 23.2,
+   "dist_294": 60.536,
+   "dist_296": 55.818
+  },
+  {
+   "isoform": "857",
+   "model": 1,
+   "seed": 11285,
+   "iptm": 0.19,
+   "ptm": 0.47,
+   "chain_ptm_SRL": 0.43,
+   "chain_ptm_SERCA2a": 0.66,
+   "pae_min": 26.2,
+   "pae_median": 31.3,
+   "plddt_SERCA2a_mean": 83.4,
+   "n_contact_res_le_4.5A": 27,
+   "plddt_IDR": 25.4,
+   "plddt_core": 75.0,
+   "dist_segment": 2.456,
+   "plddt_294": 24.2,
+   "plddt_296": 24.4,
+   "dist_294": 34.4,
+   "dist_296": 27.966
+  },
+  {
+   "isoform": "857",
+   "model": 2,
+   "seed": 11285,
+   "iptm": 0.19,
+   "ptm": 0.47,
+   "chain_ptm_SRL": 0.43,
+   "chain_ptm_SERCA2a": 0.65,
+   "pae_min": 26.7,
+   "pae_median": 31.4,
+   "plddt_SERCA2a_mean": 82.8,
+   "n_contact_res_le_4.5A": 14,
+   "plddt_IDR": 25.7,
+   "plddt_core": 74.7,
+   "dist_segment": 7.515,
+   "plddt_294": 25.4,
+   "plddt_296": 25.5,
+   "dist_294": 10.357,
+   "dist_296": 9.415
+  },
+  {
+   "isoform": "857",
+   "model": 3,
+   "seed": 11285,
+   "iptm": 0.17,
+   "ptm": 0.47,
+   "chain_ptm_SRL": 0.44,
+   "chain_ptm_SERCA2a": 0.66,
+   "pae_min": 25.2,
+   "pae_median": 31.5,
+   "plddt_SERCA2a_mean": 83.3,
+   "n_contact_res_le_4.5A": 55,
+   "plddt_IDR": 24.9,
+   "plddt_core": 76.3,
+   "dist_segment": 0.721,
+   "plddt_294": 25.0,
+   "plddt_296": 24.7,
+   "dist_294": 25.944,
+   "dist_296": 26.869
+  },
+  {
+   "isoform": "857",
+   "model": 4,
+   "seed": 11285,
+   "iptm": 0.17,
+   "ptm": 0.48,
+   "chain_ptm_SRL": 0.44,
+   "chain_ptm_SERCA2a": 0.69,
+   "pae_min": 24.8,
+   "pae_median": 31.4,
+   "plddt_SERCA2a_mean": 84.9,
+   "n_contact_res_le_4.5A": 49,
+   "plddt_IDR": 25.0,
+   "plddt_core": 75.9,
+   "dist_segment": 1.798,
+   "plddt_294": 24.6,
+   "plddt_296": 24.5,
+   "dist_294": 30.839,
+   "dist_296": 36.905
+  },
+  {
+   "isoform": "473",
+   "model": 0,
+   "seed": 11286,
+   "iptm": 0.17,
+   "ptm": 0.52,
+   "chain_ptm_SRL": 0.65,
+   "chain_ptm_SERCA2a": 0.66,
+   "pae_min": 27.1,
+   "pae_median": 30.7,
+   "plddt_SERCA2a_mean": 84.4,
+   "n_contact_res_le_4.5A": 22,
+   "plddt_IDR": null,
+   "plddt_core": 76.3,
+   "plddt_signal": 29.5,
+   "dist_segment": 2.593,
+   "dist_signal": 9.464,
+   "clash_artifact": false,
+   "atom_pairs_lt_1.0A": 0
+  },
+  {
+   "isoform": "473",
+   "model": 1,
+   "seed": 11286,
+   "iptm": 0.16,
+   "ptm": 0.51,
+   "chain_ptm_SRL": 0.64,
+   "chain_ptm_SERCA2a": 0.63,
+   "pae_min": 28.4,
+   "pae_median": 30.6,
+   "plddt_SERCA2a_mean": 82.9,
+   "n_contact_res_le_4.5A": 30,
+   "plddt_IDR": null,
+   "plddt_core": 75.8,
+   "plddt_signal": 29.0,
+   "dist_segment": 2.06,
+   "dist_signal": 36.647,
+   "clash_artifact": false,
+   "atom_pairs_lt_1.0A": 0
+  },
+  {
+   "isoform": "473",
+   "model": 2,
+   "seed": 11286,
+   "iptm": 0.16,
+   "ptm": 0.52,
+   "chain_ptm_SRL": 0.65,
+   "chain_ptm_SERCA2a": 0.65,
+   "pae_min": 28.7,
+   "pae_median": 30.7,
+   "plddt_SERCA2a_mean": 83.3,
+   "n_contact_res_le_4.5A": 22,
+   "plddt_IDR": null,
+   "plddt_core": 76.0,
+   "plddt_signal": 31.9,
+   "dist_segment": 2.289,
+   "dist_signal": 37.84,
+   "clash_artifact": false,
+   "atom_pairs_lt_1.0A": 0
+  },
+  {
+   "isoform": "473",
+   "model": 3,
+   "seed": 11286,
+   "iptm": 0.15,
+   "ptm": 0.51,
+   "chain_ptm_SRL": 0.62,
+   "chain_ptm_SERCA2a": 0.64,
+   "pae_min": 28.9,
+   "pae_median": 31.1,
+   "plddt_SERCA2a_mean": 83.1,
+   "n_contact_res_le_4.5A": 25,
+   "plddt_IDR": null,
+   "plddt_core": 76.0,
+   "plddt_signal": 29.4,
+   "dist_segment": 1.895,
+   "dist_signal": 40.317,
+   "clash_artifact": false,
+   "atom_pairs_lt_1.0A": 0
+  },
+  {
+   "isoform": "473",
+   "model": 4,
+   "seed": 11286,
+   "iptm": 0.15,
+   "ptm": 0.5,
+   "chain_ptm_SRL": 0.65,
+   "chain_ptm_SERCA2a": 0.62,
+   "pae_min": 28.5,
+   "pae_median": 30.9,
+   "plddt_SERCA2a_mean": 82.6,
+   "n_contact_res_le_4.5A": 32,
+   "plddt_IDR": null,
+   "plddt_core": 76.2,
+   "plddt_signal": 29.4,
+   "dist_segment": 0.323,
+   "dist_signal": 25.787,
+   "clash_artifact": true,
+   "atom_pairs_lt_1.0A": 4
+  }
+ ],
+ "summary_by_isoform": {
+  "932": {
+   "iptm": [
+    0.18,
+    0.23
+   ],
+   "ptm": [
+    0.46,
+    0.47
+   ],
+   "chain_ptm_SRL": [
+    0.4,
+    0.42
+   ],
+   "chain_ptm_SERCA2a": [
+    0.65,
+    0.69
+   ],
+   "pae_min": [
+    18.6,
+    29.2
+   ],
+   "pae_median": [
+    31.5,
+    31.5
+   ],
+   "plddt": {
+    "plddt_SRL_1_20_signal": [
+     23.75,
+     31.72
+    ],
+    "plddt_SRL_21_479_IDR": [
+     24.44,
+     25.97
+    ],
+    "plddt_SRL_405_479_deleted": [
+     23.28,
+     24.04
+    ],
+    "plddt_SRL_480_932_core": [
+     71.84,
+     76.04
+    ],
+    "plddt_SRL_294": [
+     23.59,
+     26.78
+    ],
+    "plddt_SRL_296": [
+     23.92,
+     26.6
+    ],
+    "plddt_SRL_all": [
+     48.08,
+     49.74
+    ],
+    "plddt_SERCA2a_all": [
+     82.8,
+     84.58
+    ]
+   },
+   "dist": {
+    "dist_res294": [
+     19.228,
+     37.5
+    ],
+    "dist_res296": [
+     18.35,
+     34.508
+    ],
+    "dist_deleted_405_479": [
+     2.795,
+     26.851
+    ],
+    "dist_IDR_21_479": [
+     2.354,
+     6.434
+    ],
+    "dist_core_480_932": [
+     1.823,
+     2.409
+    ],
+    "dist_SRL_all": [
+     1.823,
+     2.409
+    ]
+   }
+  },
+  "857": {
+   "iptm": [
+    0.17,
+    0.19
+   ],
+   "ptm": [
+    0.47,
+    0.48
+   ],
+   "chain_ptm_SRL": [
+    0.43,
+    0.44
+   ],
+   "chain_ptm_SERCA2a": [
+    0.65,
+    0.69
+   ],
+   "pae_min": [
+    24.2,
+    26.7
+   ],
+   "pae_median": [
+    31.3,
+    31.5
+   ],
+   "plddt": {
+    "plddt_SRL_1_20_signal": [
+     30.11,
+     33.98
+    ],
+    "plddt_SRL_21_404_IDR": [
+     23.53,
+     25.71
+    ],
+    "plddt_SRL_405_857_core": [
+     74.72,
+     76.33
+    ],
+    "plddt_SRL_294": [
+     22.99,
+     25.37
+    ],
+    "plddt_SRL_296": [
+     23.22,
+     25.51
+    ],
+    "plddt_SRL_all": [
+     51.58,
+     52.2
+    ],
+    "plddt_SERCA2a_all": [
+     82.81,
+     84.89
+    ]
+   },
+   "dist": {
+    "dist_res294": [
+     10.357,
+     60.536
+    ],
+    "dist_res296": [
+     9.415,
+     55.818
+    ],
+    "dist_IDR_21_404": [
+     0.721,
+     8.973
+    ],
+    "dist_core_405_857": [
+     2.329,
+     2.662
+    ],
+    "dist_SRL_all": [
+     0.721,
+     2.506
+    ]
+   }
+  },
+  "473": {
+   "iptm": [
+    0.15,
+    0.17
+   ],
+   "ptm": [
+    0.5,
+    0.52
+   ],
+   "chain_ptm_SRL": [
+    0.62,
+    0.65
+   ],
+   "chain_ptm_SERCA2a": [
+    0.62,
+    0.66
+   ],
+   "pae_min": [
+    27.1,
+    28.9
+   ],
+   "pae_median": [
+    30.6,
+    31.1
+   ],
+   "plddt": {
+    "plddt_SRL_1_20_signal": [
+     28.99,
+     31.9
+    ],
+    "plddt_SRL_21_473_core": [
+     75.79,
+     76.27
+    ],
+    "plddt_SRL_all": [
+     73.81,
+     74.29
+    ],
+    "plddt_SERCA2a_all": [
+     82.62,
+     84.4
+    ]
+   },
+   "dist": {
+    "dist_signal_1_20": [
+     9.464,
+     40.317
+    ],
+    "dist_core_21_473": [
+     0.323,
+     2.593
+    ],
+    "dist_SRL_all": [
+     0.323,
+     2.593
+    ]
+   }
+  }
+ },
+ "interpretation": "All three SERCA2a-complex jobs (932 natural 4-C S294/A296 seed 11284; 857 5-C N294/S296 seed 11285; 473 canonical short form seed 11286) fail to give a high-confidence static 1:1 interface: ipTM 0.18-0.23 (932), 0.17-0.19 (857), 0.15-0.17 (473); cross-chain PAE median 31.5 (932), 31.3-31.5 (857), 30.6-31.1 A (473). Removing the entire 459-aa acidic IDR (473) does not restore a confident interface - ipTM is if anything lower - so the low static AF3 confidence is not explained by the IDR alone; the C-terminal core itself does not form a fixed 1:1 SERCA2a dock in static AF3. Core pLDDT in the complexes: 932 71.8-76.0, 857 74.7-76.3, 473 75.8-76.3. model_4 of 473 is a steric-clash artifact (0.32 A; has_clash flag 0.0). Low-confidence negatives, not evidence of no binding (Ca2+-dependent/transient binding; no membrane, cofactors or full-length charge context in this static test). Residues 294/296 are absent from the 473 canonical sequence."
+}
