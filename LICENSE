@@ -23,6 +23,6 @@ SOFTWARE.
 Note: this licence applies to the code in this repository (scripts/). Derived
 data, tables, figures and the manuscript are released under CC BY 4.0
 (LICENSE-DATA). Source data remain subject to the terms of their original
-providers; see NOTICE.md. AlphaFold Server output (the three completed jobs) is
+providers; see NOTICE.md. AlphaFold Server output (the four completed jobs: 932 and 857 + SERCA2a complexes, and 857 4-C and 932 monomers) is
 not relicensed here and remains subject to the AlphaFold Server Output Terms
 of Use (terms_of_use.md).
