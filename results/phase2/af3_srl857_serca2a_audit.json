@@ -1080,6 +1080,6 @@
   },
   "n_models_res296_contact_le_4.5A": 0,
   "n_models_res294_contact_le_4.5A": 0,
-  "interpretation": "low-confidence / uninformative negative: AF3 did not predict a high-confidence static 1:1 SRL-SERCA2a interface (ipTM 0.17-0.23; cross-chain PAE median ~31 A). NOT evidence that SRL never binds SERCA2a (Ca2+-dependent/transient binding; 459-aa (932) / 384-aa (857) acidic IDR)."
+  "interpretation": "low-confidence / uninformative negative: AF3 did not predict a high-confidence static 1:1 SRL-SERCA2a interface (ipTM 0.17-0.23; cross-chain PAE median ~31 A). NOT evidence that SRL never binds SERCA2a (Ca2+-dependent/transient binding; 459-aa (932) / 384-aa (857) acidic IDR). Single seed per condition (n=1): the 5 models are not independent replicates; statistics are descriptive only."
  }
 }

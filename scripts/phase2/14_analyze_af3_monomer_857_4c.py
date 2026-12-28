@@ -66,10 +66,17 @@ out["aggregate"] = {
 for name in REGIONS:
     out["aggregate"]["plddt_" + name] = agg_region(name)
 out["aggregate"]["interpretation"] = (
-    "Monomer SRL 857 4-C (S294/A296): the C-terminal core 405-857 is confidently folded (mean CA pLDDT 86.5-86.8), "
-    "the IDR 21-404 is fully disordered (22.0-22.4), residues 294/296 are in that disordered IDR (17.9-20.7 / 20.4-22.2), "
-    "pTM 0.51-0.52, fraction_disordered 0.51-0.52, has_clash 0. The lower core pLDDT in the SERCA2a co-folding complexes "
-    "(71.8-76.0 for 932; 74.7-76.3 for 857) is interpreted as static complex-search noise, not as a fold change caused by the 75-aa deletion."
+    "Descriptive summary only (single seed, n=1 per condition; the 5 models are not independent replicates). "
+    "Monomer SRL 857 4-C (S294/A296): the C-terminal core 405-857 has mean CA pLDDT "
+    f"{out['aggregate']['plddt_SRL_405_857_core']['min']:.1f}-{out['aggregate']['plddt_SRL_405_857_core']['max']:.1f}, "
+    "the IDR 21-404 is low-pLDDT "
+    f"{out['aggregate']['plddt_SRL_21_404_IDR']['min']:.1f}-{out['aggregate']['plddt_SRL_21_404_IDR']['max']:.1f}, "
+    "residues 294/296 lie in that IDR "
+    f"({out['aggregate']['plddt_SRL_294']['min']:.1f}-{out['aggregate']['plddt_SRL_294']['max']:.1f} / "
+    f"{out['aggregate']['plddt_SRL_296']['min']:.1f}-{out['aggregate']['plddt_SRL_296']['max']:.1f}), "
+    f"pTM {out['aggregate']['ptm']['min']:.2f}-{out['aggregate']['ptm']['max']:.2f}, "
+    f"fraction_disordered {out['aggregate']['fraction_disordered']['min']:.2f}-{out['aggregate']['fraction_disordered']['max']:.2f}, has_clash 0. "
+    "No invariance or causal claim is made about the lower core pLDDT in the SERCA2a co-folding complexes."
 )
 json.dump(out, open(os.path.join(OUT_DIR, "af3_srl857_4c_monomer_audit.json"), "w"), indent=1)
 a = out["aggregate"]

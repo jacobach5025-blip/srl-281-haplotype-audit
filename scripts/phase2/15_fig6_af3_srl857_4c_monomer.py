@@ -42,9 +42,9 @@ def ca(k):
 
 fig = plt.figure(figsize=(13.5, 8.8))
 gs = GridSpec(2, 2, figure=fig, hspace=0.36, wspace=0.24, left=0.07, right=0.975, top=0.86, bottom=0.08)
-fig.suptitle("Figure 6 · AF3 SRL 857 (4-C; S294/A296) monomer · seed 11287 · 5 models — core folds confidently, IDR disorderly",
+fig.suptitle("Figure 6 · AF3 SRL 857 (4-C; S294/A296) monomer · seed 11287 · 5 models — high core pLDDT, low-pLDDT IDR",
              fontsize=12.0, fontweight="bold", y=0.955)
-fig.text(0.5, 0.917, "pTM 0.51–0.52 · fraction_disordered 0.51–0.52 · has_clash 0 · 294/296 pLDDT 17.9–22.2 — the lower core pLDDT in the SERCA2a co-folding complexes (~72–76) is static complex-search noise",
+fig.text(0.5, 0.917, "pTM 0.51–0.52 · fraction_disordered 0.51–0.52 · has_clash 0 · 294/296 pLDDT 17.9–22.2 — single seed (n=1 per condition); descriptive monomer statistics only",
          ha="center", fontsize=8.4, color=NAVY)
 
 axA = fig.add_subplot(gs[0, :])
@@ -56,10 +56,10 @@ axA.text(305, 46, "294/296", ha="left", fontsize=7.4, color=TERRA)
 axA.axhline(50, ls="--", lw=0.8, color=GREY)
 axA.text(850, 52, "pLDDT 50", ha="right", fontsize=7.4, color=GREY)
 axA.text(212, 72, "IDR 21–404: mean 22.0–22.4 (fully disordered)", ha="center", va="top", fontsize=8.2, color="#8A6A2C")
-axA.text(631, 8, "C-terminal core 405–857: mean 86.5–86.8 (confident fold)", ha="center", va="bottom", fontsize=8.2, color=TEAL)
+axA.text(631, 8, "C-terminal core 405–857: mean 86.5–86.8 (high pLDDT)", ha="center", va="bottom", fontsize=8.2, color=TEAL)
 axA.set_xlim(1, 857); axA.set_ylim(0, 100)
 axA.set_xlabel("SRL 857-aa residue (4-C haplotype, S294/A296)"); axA.set_ylabel("CA pLDDT (model_0)")
-axA.set_title("A  SRL 857 4-C monomer pLDDT (model_0) — the 75-aa deletion leaves the core fold intact", loc="left", fontweight="bold")
+axA.set_title("A  SRL 857 4-C monomer pLDDT (model_0) — high core pLDDT, low-pLDDT IDR", loc="left", fontweight="bold")
 
 axB = fig.add_subplot(gs[1, 0])
 per = AUD["per_model"]; ms = [str(k) for k in range(5)]
@@ -91,8 +91,10 @@ axC.set_ylim(0, 118); axC.set_ylabel("mean CA pLDDT")
 axC.set_title("C  Region pLDDT — core 86.5–86.8; IDR 22.0–22.4; 294/296 17.9–22.2", loc="left", fontweight="bold")
 axC.legend(fontsize=7.0, frameon=False, ncol=4, loc="upper center", bbox_to_anchor=(0.5, 1.0), columnspacing=0.9, handlelength=1.2)
 
-fig.text(0.07, 0.022, "Source: AlphaFold Server job SRL_857_4C_haplotype (seed 11287; 5 models; input af3_srl857_4Chap_monomer.json). "
-         "AF3 Server output — subject to AlphaFold Server Output Terms of Use. Monomer fold only; no binding test in this job.", fontsize=7.0, color=GREY)
+fig.text(0.07, 0.010, "Source: AlphaFold Server job SRL_857_4C_haplotype (seed 11287; 5 models; input af3_srl857_4Chap_monomer.json). "
+         "AF3 Server output — subject to AlphaFold Server Output Terms of Use. Monomer fold only; no binding test in this job.\n"
+         "Single seed (n=1 per condition); the 5 models are not independent replicates. has_clash 0 is the global AF3 clash flag, not a local-overlap test.",
+         fontsize=6.4, color=GREY, va="bottom")
 out = os.path.join(OUTDIR, "fig6_af3_srl857_4c_monomer_audit.png")
 fig.savefig(out, dpi=300); plt.close(fig)
 print("wrote", out)

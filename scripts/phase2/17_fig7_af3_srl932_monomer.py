@@ -43,7 +43,7 @@ fig = plt.figure(figsize=(13.5, 9.0))
 gs = GridSpec(2, 3, figure=fig, hspace=0.38, wspace=0.28, left=0.07, right=0.975, top=0.855, bottom=0.075)
 fig.suptitle("Figure 7 · AF3 SRL 932 (natural 4-C; S294/A296) monomer · seed 11281 · 5 models — core 86.0–86.4; 857 4-C monomer 86.5–86.8",
              fontsize=12.0, fontweight="bold", y=0.955)
-fig.text(0.5, 0.917, "pTM 0.48–0.49 · fraction_disordered 0.55 (5/5) · has_clash 0 · 405–479 loop 24.5–25.2 (disordered) — the 75-aa deletion shortens the disordered IDR only (0.55 → 0.51–0.52) and leaves the core fold unchanged",
+fig.text(0.5, 0.917, "pTM 0.48–0.49 · fraction_disordered 0.55 (5/5) · has_clash 0 · 405–479 loop 24.5–25.2 — single seed (n=1 per condition); descriptive monomer statistics only",
          ha="center", fontsize=8.4, color=NAVY)
 
 axA = fig.add_subplot(gs[0, :])
@@ -56,10 +56,10 @@ axA.axhline(50, ls="--", lw=0.8, color=GREY)
 axA.text(926, 52, "pLDDT 50", ha="right", fontsize=7.4, color=GREY)
 axA.text(212, 74, "IDR 21–479: mean 22.9–23.3 (fully disordered)", ha="center", va="top", fontsize=8.0, color="#8A6A2C")
 axA.text(442, 78, "deleted\n405–479\n24.5–25.2", ha="center", va="top", fontsize=7.4, color="#8A3B28")
-axA.text(706, 8, "C-terminal core 480–932: mean 86.0–86.4 (confident fold)", ha="center", va="bottom", fontsize=8.2, color=TEAL)
+axA.text(706, 8, "C-terminal core 480–932: mean 86.0–86.4 (high pLDDT)", ha="center", va="bottom", fontsize=8.2, color=TEAL)
 axA.set_xlim(1, 932); axA.set_ylim(0, 100)
 axA.set_xlabel("SRL 932-aa residue (natural 4-C, Q86TD4-1, S294/A296)"); axA.set_ylabel("CA pLDDT (model_0)")
-axA.set_title("A  SRL 932 natural monomer pLDDT (model_0) — core folds like the 857 4-C monomer, IDR + deleted loop disordered", loc="left", fontweight="bold")
+axA.set_title("A  SRL 932 natural monomer pLDDT (model_0) — high core pLDDT, low-pLDDT IDR + deleted loop", loc="left", fontweight="bold")
 
 ms = [str(k) for k in range(5)]; x = np.arange(5); w = 0.38
 A = A932["per_model"]; B = A857["per_model"]
@@ -99,8 +99,10 @@ axD.set_xticks(x); axD.set_xticklabels([f"model_{i}" for i in range(5)]); axD.se
 axD.set_ylabel("mean CA pLDDT"); axD.set_title("D  Core pLDDT — 86.0–86.4 vs 86.5–86.8", loc="left", fontweight="bold", fontsize=9.2)
 axD.legend(fontsize=6.8, frameon=False, loc="upper center", ncol=2, columnspacing=0.8, handlelength=1.2)
 
-fig.text(0.07, 0.022, "Source: AlphaFold Server jobs SRL_932_Q86TD4_1 (seed 11281) and SRL_857_4C_haplotype (seed 11287); 5 models each. "
-         "AF3 Server output — subject to AlphaFold Server Output Terms of Use. Static monomer fold comparison only; no binding test.", fontsize=6.6, color=GREY)
+fig.text(0.07, 0.010, "Source: AlphaFold Server jobs SRL_932_Q86TD4_1 (seed 11281) and SRL_857_4C_haplotype (seed 11287); 5 models each. "
+         "AF3 Server output — subject to AlphaFold Server Output Terms of Use. Static monomer comparison only; no binding test.\n"
+         "Single seed (n=1 per condition); the 5 models are not independent replicates; similarity of core pLDDT is descriptive, not a structural-invariance proof.",
+         fontsize=6.2, color=GREY, va="bottom")
 out = os.path.join(OUTDIR, "fig7_af3_srl932_monomer_audit.png")
 fig.savefig(out, dpi=300); plt.close(fig)
 print("wrote", out)

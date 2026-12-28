@@ -413,7 +413,10 @@
   "NMD_rule_50_55nt": "PTC >50-55 nt upstream of the last exon-exon junction -> NMD",
   "NMD_predicted": true,
   "transcript_biotype_ensembl": "nonsense_mediated_decay",
-  "note": "ENST00000990818 (857-aa bypass transcript) uses the same downstream exons; the variant lies inside its 5'-extended exon 1 (starts chr16:4,206,953), so the stop codon at position 176 is retained in the 857-aa reading frame too."
+  "note": "ENST00000990818 (857-aa bypass transcript) starts at chr16:4,206,953 (226 nt 3' of the ENST00000572111 exon start); the variant lies inside this shortened exon, so the stop codon at position 176 is retained in the 857-aa reading frame too, and the PTC-to-last-junction distance is 1,462 - 226 = 1,236 nt.",
+  "PTC_to_last_exon_junction_857_bypass_nt": 1236,
+  "bypass_5ss_trim_nt": 226,
+  "NMD_predicted_857": true
  },
  "external_lookups": {
   "gwas_catalog_v2_rs201805957": {

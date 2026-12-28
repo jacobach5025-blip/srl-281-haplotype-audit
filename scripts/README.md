@@ -1,8 +1,8 @@
 # scripts/ — execution notes
 
-**업데이트: 2026-12-27 10:40 KST**
+**업데이트: 2026-12-28 23:10 KST (v1.2.0)**
 
-All scripts are unchanged copies of the working scripts used for the local #281 research tree
+All scripts are copies of the working scripts used for the local #281 research tree (v1.2.0 updated scripts 09, 10 and 12–19 so that rebuilds carry the corrected numbers and do not reintroduce retracted interpretations)
 (`research/srl-281/`). They expect the original directory layout, where the working directory
 `research/srl-281/` has a sibling `data/` API cache and a `phase2/` subdirectory with its own
 `data/` and `results/` directories. The raw API cache is **not** part of this package; each
@@ -65,7 +65,7 @@ Run in this order (all use `phase2/data/` as cache and `phase2/results/` for out
 Python 3.9+; `numpy>=1.24`, `matplotlib>=3.7` (`requirements.txt`). The Korean PDF is built outside the
 package by `reports/source/srl281_build_pdf.py` (reportlab, Noto Sans/Serif KR fonts).
 
-## AF3 status (2026-12-27 10:40 KST)
+## AF3 status (2026-12-28 23:10 KST; v1.2.0)
 
 - **Completed (5/6; 25 models):**
   - `inputs/af3_srl932_serca2a_complex.json` → job `SRL_932_Q86TD4_1__SERCA2a`, seed 11284, 1,929 residues (SRL 932 = natural 4-C Q86TD4-1, S294/A296), 5 models, received 2026-12-27 09:03 KST. ipTM 0.18–0.23; cross-chain PAE median 31.5 Å (min 18.6–29.2 Å); IDR(21–479) pLDDT 24.4–26.0; deleted 405–479 23.3–24.0; core(480–932) 71.8–76.0; 294/296 0/5 contact ≤4.5 Å.
@@ -73,5 +73,5 @@ package by `reports/source/srl281_build_pdf.py` (reportlab, Noto Sans/Serif KR f
   - `inputs/af3_srl857_4Chap_monomer.json` → job `SRL_857_4C_haplotype`, seed 11287, 857 residues (SRL 857 4-C haplotype, S294/A296, monomer), 5 models, received 2026-12-27 09:24 KST. pTM 0.51–0.52; fraction_disordered 0.51–0.52; has_clash 0; core(405–857) mean CA pLDDT 86.5–86.8; IDR(21–404) 22.0–22.4; 294(S) 17.9–20.7; 296(A) 20.4–22.2.
   - `inputs/af3_srl932_monomer.json` → job `SRL_932_Q86TD4_1`, seed 11281, 932 residues (SRL 932 natural 4-C Q86TD4-1, S294/A296, monomer), 5 models, received 2026-12-27 09:37 KST. pTM 0.48–0.49 (m0 0.49, m1–m4 0.48); fraction_disordered 0.55 (5/5); has_clash 0; core(480–932) mean CA pLDDT 86.0–86.4; IDR(21–479) 22.9–23.3; deleted loop(405–479) 24.5–25.2; 294(S) 18.5–19.5; 296(A) 19.8–21.6.
   - `inputs/af3_srl473_serca2a_complex.json` → job `SRL_473_canonical__SERCA2a`, seed 11286, 1,470 residues (SRL 473 canonical short isoform ENSP00000382518 = Q86TD4-2 = 932 residues 1–20 + 480–932, no long-form IDR + SERCA2a P16615-2), 5 models, received 2026-12-27 09:49 KST. ipTM 0.15–0.17; pTM 0.50–0.52; chain pTM SRL 0.62–0.65 / SERCA2a 0.62–0.66; cross-chain PAE median 30.6–31.1 Å (min 27.1–28.9 Å); core(21–473) mean CA pLDDT 75.8–76.3; signal(1–20) 29.0–31.9; SERCA2a 82.6–84.4; core–SERCA2a min distance 1.90–2.59 Å (m0–m3); model_4 = steric-clash artifact (0.32 Å, 4 atom pairs <1.0 Å, has_clash flag 0.0 in 5/5).
-  - **All three complexes: uninformative / low-confidence negative for a static 1:1 interface — not evidence that SRL never binds SERCA2a.** Removing the whole 459-aa acidic IDR (473) does not restore a confident interface (ipTM 0.15–0.17, if anything lower than 932 0.18–0.23 / 857 0.17–0.19). Static monomer comparison: cores practically identical (932 86.0–86.4 vs 857 4-C 86.5–86.8) — the 405–479 deletion reduces disordered length only (fraction_disordered 0.55 → 0.51–0.52) and does not change core fold confidence; the lower core pLDDT in the co-folding complexes (~72–76) is read as static complex-search noise.
+  - **All three complexes: uninformative / low-confidence negative for a static 1:1 interface — not evidence that SRL never binds SERCA2a.** Removing the whole 459-aa acidic IDR (473) does not restore a confident interface (ipTM 0.15–0.17, if anything lower than 932 0.18–0.23 / 857 0.17–0.19). Static monomer comparison (single seed per condition, n = 1; descriptive only): core pLDDT 86.0–86.4 vs 86.5–86.8; the 405–479 deletion reduces disordered length (fraction_disordered 0.55 → 0.51–0.52); no structural-invariance claim is made. `has_clash` 0.0 is AF3's global clash flag (local overlaps: 473 m4 0.323 Å; 857 m3 0.721 Å).
 - **Unsubmitted (1):** `af3_srl857_monomer.json` (5-C reference).

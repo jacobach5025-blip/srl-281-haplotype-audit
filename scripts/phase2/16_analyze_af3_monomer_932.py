@@ -65,11 +65,17 @@ out["aggregate"] = {
 for name in REGIONS:
     out["aggregate"]["plddt_" + name] = agg(name)
 out["aggregate"]["interpretation"] = (
-    "Monomer SRL 932 natural 4-C (S294/A296): pTM 0.48-0.49, fraction_disordered 0.55 (5/5), has_clash 0; "
-    "C-terminal core 480-932 mean CA pLDDT 86.0-86.4 (vs 857 4-C monomer 86.5-86.8 - practically identical); "
-    "IDR 21-479 22.9-23.3, deleted loop 405-479 24.5-25.2 (fully disordered); 294(S) 18.5-19.5, 296(A) 19.8-21.6. "
-    "In static AF3 monomer comparison the 405-479 deletion reduces disordered length only (fraction_disordered 0.55 -> 0.51-0.52) "
-    "and does not change core fold confidence."
+    "Descriptive summary only (single seed, n=1 per condition; the 5 models are not independent replicates). "
+    "Monomer SRL 932 natural 4-C (S294/A296): pTM "
+    f"{out['aggregate']['ptm']['min']:.2f}-{out['aggregate']['ptm']['max']:.2f}, "
+    f"fraction_disordered {out['aggregate']['fraction_disordered']['min']:.2f}-{out['aggregate']['fraction_disordered']['max']:.2f} ("
+    f"{sum(1 for k in MODELS if out['per_model'][str(k)]['summary']['fraction_disordered'] == out['aggregate']['fraction_disordered']['values'][0])}/5 at the modal value), has_clash 0; "
+    f"C-terminal core 480-932 mean CA pLDDT {out['aggregate']['plddt_SRL_480_932_core']['min']:.1f}-{out['aggregate']['plddt_SRL_480_932_core']['max']:.1f}; "
+    f"IDR 21-479 {out['aggregate']['plddt_SRL_21_479_IDR']['min']:.1f}-{out['aggregate']['plddt_SRL_21_479_IDR']['max']:.1f}, "
+    f"deleted loop 405-479 {out['aggregate']['plddt_SRL_405_479_deleted']['min']:.1f}-{out['aggregate']['plddt_SRL_405_479_deleted']['max']:.1f}; "
+    f"294(S) {out['aggregate']['plddt_SRL_294']['min']:.1f}-{out['aggregate']['plddt_SRL_294']['max']:.1f}, "
+    f"296(A) {out['aggregate']['plddt_SRL_296']['min']:.1f}-{out['aggregate']['plddt_SRL_296']['max']:.1f}. "
+    "Comparison with the 857 4-C monomer is descriptive only; no invariance claim is made."
 )
 json.dump(out, open(os.path.join(OUT_DIR, "af3_srl932_monomer_audit.json"), "w"), indent=1)
 a = out["aggregate"]

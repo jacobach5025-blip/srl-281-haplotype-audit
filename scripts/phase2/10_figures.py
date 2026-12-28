@@ -155,7 +155,7 @@ def fig1():
     leg = [plt.Line2D([], [], marker="o", ls="", color=cols["missense"], label=f"missense ({n_mis})"),
            plt.Line2D([], [], marker="o", ls="", color=cols["synonymous"], label=f"synonymous ({n_syn})"),
            plt.Line2D([], [], marker="D", ls="", color=cols["frameshift"], label=f"frameshift ({n_fs})"),
-           plt.Line2D([], [], marker="*", ls="", color=cols["stop"], markersize=9, label=f"stop-gained ({n_stop})"),
+           plt.Line2D([], [], marker="*", ls="", color=cols["stop"], markersize=9, label=f"stop-gained ({n_stop}; 1 also missense)"),
            plt.Line2D([], [], marker="o", ls="", markerfacecolor="none", markeredgecolor="#333333",
                       label="ring = LD-core (r² ≥ 0.2 with rs58255304 in ≥1 ancestry)")]
     ax.legend(handles=leg, loc="upper center", bbox_to_anchor=(0.5, -0.155), ncol=5, frameon=False, fontsize=7.8,
@@ -194,7 +194,14 @@ def fig1():
                  fontsize=7.0, color="#444444")
     axb.text(-0.55, len(rows) - 0.02, "rs201805957 p.Q176* (for contrast):", ha="right", va="top", fontsize=7.0,
              color="#444444")
-    axb.text(len(POP_ORDER) - 0.5, len(rows) + 0.30, "Q176* sits on 5-C only (D′ = 1); r² is low because 5-C is 45–67%",
+    fivec_fracs = {}
+    for sp in ["AFR", "AMR", "EAS", "EUR", "SAS"]:
+        tot_sp = sum(1 for s in gi if panel[s] == sp for h in range(2))
+        n5_sp = sum(1 for s in gi if panel[s] == sp for h in range(2) if len(gi[s][h]) == 5)
+        fivec_fracs[sp] = 100.0 * n5_sp / tot_sp if tot_sp else float("nan")
+    lo5 = min(fivec_fracs.values()); hi5 = max(fivec_fracs.values())
+    axb.text(len(POP_ORDER) - 0.5, len(rows) + 0.30,
+             f"Q176* sits on 5-C only (D′ = 1); r² is low because 5-C is {lo5:.0f}–{hi5:.0f}% (AFR {fivec_fracs['AFR']:.0f}%–EAS {fivec_fracs['EAS']:.0f}%)",
              ha="right", va="top", fontsize=7.0, color="#444444", style="italic")
 
     # ---------- Panel C: haplotype class composition by superpopulation (1000G)
@@ -458,11 +465,11 @@ def fig3():
         axd.text(0.015, y - 0.09, h, transform=axd.transAxes, fontsize=8.4, va="center", fontweight="bold")
         axd.text(0.32, y - 0.02, " · ".join(pr), transform=axd.transAxes, fontsize=8.1, va="center")
         axd.text(0.32, y - 0.145, c, transform=axd.transAxes, fontsize=7.4, va="center", color="#444444")
-    axd.text(0.0, 0.02, "Q176* homozygotes lack both 857-aa and 486-aa products on a 5-C background (natural complete long-form KO);\n"
-             "the 473-aa canonical transcript skips this exon and is unaffected.",
+    axd.text(0.0, 0.02, "Q176* homozygotes are predicted (NMD) to lack 857-aa and 486-aa products on a 5-C background;\n"
+             "residual escape/product is not measured by RNA or protein data. The 473-aa canonical transcript skips this exon and is unaffected.",
              transform=axd.transAxes, fontsize=7.5, va="bottom", color="#333333")
 
-    fig.suptitle("Figure 3 · Ancestry distribution and the rs201805957 (p.Gln176Ter) natural-knockout allelic series",
+    fig.suptitle("Figure 3 · Ancestry distribution and the rs201805957 (p.Gln176Ter) natural LoF (NMD-predicted) allelic series",
                  fontsize=12.5, fontweight="bold", y=0.985)
     out = os.path.join(FIG, "fig3_ancestry_allelic_series.png")
     fig.savefig(out, dpi=300, bbox_inches="tight", facecolor="white")

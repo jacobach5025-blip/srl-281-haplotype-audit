@@ -124,6 +124,12 @@ def nmd_analysis():
     # Last junction 3' of the PTC = boundary between exon 5 and exon 6 (index 5|6 in list = last two)
     last_junc_5prime_cdna = cum[-2][1]  # cDNA coordinate of last base of penultimate exon
     dist = last_junc_5prime_cdna - var_cdna
+    # 857-aa bypass transcript ENST00000990818 starts at chr16:4,206,953 (226 nt 3' of the
+    # ENST00000572111 long-form exon start 4,206,727 on the minus strand), so the part of the
+    # variant-containing exon downstream of the PTC is shortened by 226 nt; the downstream exons
+    # are shared -> PTC-to-last-junction distance = dist - 226.
+    bypass_trim_nt = 4206953 - 4206727
+    dist_857 = dist - bypass_trim_nt
     return {
         "transcript": "ENST00000572111 (486 aa reference, 7 exons, minus strand)",
         "exons_transcript_order": [{"id": x[2], "genomic": [x[3], x[4]], "cdna": [x[0], x[1]], "len": x[1] - x[0] + 1} for x in cum],
@@ -132,10 +138,13 @@ def nmd_analysis():
         "exon_containing_variant": ex_hit[2],
         "n_downstream_exons_after_variant_exon": len(cum) - (cum.index(ex_hit) + 1),
         "PTC_to_last_exon_junction_nt": dist,
+        "PTC_to_last_exon_junction_857_bypass_nt": dist_857,
+        "bypass_5ss_trim_nt": bypass_trim_nt,
         "NMD_rule_50_55nt": "PTC >50-55 nt upstream of the last exon-exon junction -> NMD",
         "NMD_predicted": dist > 55,
+        "NMD_predicted_857": dist_857 > 55,
         "transcript_biotype_ensembl": lk.get("biotype"),
-        "note": "ENST00000990818 (857-aa bypass transcript) uses the same downstream exons; the variant lies inside its 5'-extended exon 1 (starts chr16:4,206,953), so the stop codon at position 176 is retained in the 857-aa reading frame too.",
+        "note": "ENST00000990818 (857-aa bypass transcript) starts at chr16:4,206,953 (226 nt 3' of the ENST00000572111 exon start); the variant lies inside this shortened exon, so the stop codon at position 176 is retained in the 857-aa reading frame too, and the PTC-to-last-junction distance is 1,462 - 226 = 1,236 nt.",
     }
 
 

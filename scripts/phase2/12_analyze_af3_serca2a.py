@@ -192,7 +192,8 @@ def analyze_job(key, spec):
     out["aggregate"]["interpretation"] = (
         "low-confidence / uninformative negative: AF3 did not predict a high-confidence static 1:1 SRL-SERCA2a interface "
         "(ipTM 0.17-0.23; cross-chain PAE median ~31 A). NOT evidence that SRL never binds SERCA2a "
-        "(Ca2+-dependent/transient binding; 459-aa (932) / 384-aa (857) acidic IDR).")
+        "(Ca2+-dependent/transient binding; 459-aa (932) / 384-aa (857) acidic IDR). "
+        "Single seed per condition (n=1): the 5 models are not independent replicates; statistics are descriptive only.")
     return out
 
 
@@ -265,8 +266,9 @@ def main():
     comp["interpretation"] = (
         "Both isoforms (932 natural 4-C S294/A296; 857 5-C N294/S296) fail to give a high-confidence static 1:1 SERCA2a interface "
         "(ipTM 0.18-0.23 for 932, 0.17-0.19 for 857; cross-chain PAE median 31.5 vs 31.3-31.5 A). Residues 294/296 show 0/5 contacts "
-        "to SERCA2a for both. The C-terminal core folds equally in both (pLDDT 71.8-76.0 vs 74.7-76.3), i.e. independent of the 75-aa deletion. "
-        "Low-confidence negatives, not evidence of no binding.")
+        "to SERCA2a for both. Core pLDDT was similar in these single-seed runs (932 71.8-76.0 vs 857 74.7-76.3), a descriptive "
+        "observation that does not establish that the 75-aa deletion has no structural effect. "
+        "Low-confidence negatives, not evidence of no binding. Single seed per condition (n=1); the 5 models are not independent replicates.")
     json.dump(comp, open(os.path.join(OUT_DIR, "af3_serca2a_10model_comparison.json"), "w"), indent=1)
     print("wrote comparison")
 

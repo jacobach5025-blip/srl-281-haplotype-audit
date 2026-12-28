@@ -255,7 +255,8 @@ def analyze():
         "21-473 pLDDT 75.8-76.3, SERCA2a 82.6-84.4). NOT evidence that SRL never binds SERCA2a: static prediction "
         "limit; no membrane, no cofactors/ions (ATP/Ca2+), no full-length charge context. model_4 carries a steric "
         "collision artifact (SRL loop 399-410 vs SERCA2a N-terminal tail 26-30; min heavy-atom distance 0.32 A, "
-        "4 atom pairs < 1.0 A) although the AF3 has_clash flag is 0.0 in 5/5 models; its contact is not an interface.")
+        "4 atom pairs < 1.0 A) although the AF3 has_clash flag is 0.0 in 5/5 models; its contact is not an interface. "
+        "Single seed per condition (n=1): the 5 models are not independent replicates; statistics are descriptive only.")
 
     json.dump(out, open(os.path.join(OUT_DIR, "af3_srl473_serca2a_audit.json"), "w"), indent=1)
 
@@ -322,9 +323,9 @@ def analyze():
         "473 canonical short form seed 11286) fail to give a high-confidence static 1:1 interface: ipTM 0.18-0.23 "
         "(932), 0.17-0.19 (857), 0.15-0.17 (473); cross-chain PAE median 31.5 (932), 31.3-31.5 (857), 30.6-31.1 A "
         "(473). Removing the entire 459-aa acidic IDR (473) does not restore a confident interface - ipTM is "
-        "if anything lower - so the low static AF3 confidence is not explained by the IDR alone; the C-terminal "
-        "core itself does not form a fixed 1:1 SERCA2a dock in static AF3. Core pLDDT in the complexes: 932 "
-        "71.8-76.0, 857 74.7-76.3, 473 75.8-76.3. model_4 of 473 is a steric-clash artifact (0.32 A; has_clash "
+        "if anything lower - so the low static AF3 confidence is not explained by the IDR alone; in these single-seed "
+        "static predictions the C-terminal core does not form a fixed 1:1 SERCA2a dock. Core pLDDT in the complexes: 932 "
+        "71.8-76.0, 857 74.7-76.3, 473 75.8-76.3 (descriptive only; single seed per condition, n=1). model_4 of 473 is a steric-clash artifact (0.32 A; has_clash "
         "flag 0.0). Low-confidence negatives, not evidence of no binding (Ca2+-dependent/transient binding; no "
         "membrane, cofactors or full-length charge context in this static test). Residues 294/296 are absent "
         "from the 473 canonical sequence.")

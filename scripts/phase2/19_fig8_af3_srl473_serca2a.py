@@ -126,10 +126,10 @@ axD.set_ylim(0, 46); axD.set_ylabel("min heavy-atom distance to SERCA2a (Å)")
 axD.set_title("D  Closest approach to SERCA2a — core 1.90–2.59 Å; m4 is a clash", loc="left", fontweight="bold", fontsize=9.6)
 axD.legend(fontsize=7.0, frameon=False, loc="upper right")
 
-fig.text(0.07, 0.022, "Source: AlphaFold Server job SRL_473_canonical__SERCA2a (seed 11286; 5 models; SRL 473 = Q86TD4-2 = 932 residues 1–20 + 480–932 + SERCA2a P16615-2). "
-         "AF3 Server output — subject to AlphaFold Server Output Terms of Use. Low-confidence negative for a static 1:1 interface "
-         "(no membrane/cofactors; static limit), not evidence of no binding.",
-         fontsize=6.6, color=GREY)
+fig.text(0.07, 0.010, "Source: AF3 job SRL_473_canonical__SERCA2a (seed 11286; 5 models; SRL 473 = Q86TD4-2 = 932 residues 1–20 + 480–932 + SERCA2a P16615-2). "
+         "AF3 Server output — subject to Output Terms of Use. Low-confidence negative for a static 1:1 interface.\n"
+         "Not evidence of no binding. Single seed (n=1 per condition). has_clash 0.0 = global AF3 flag; local 0.32 Å overlap in model_4 remains.",
+         fontsize=6.2, color=GREY, va="bottom")
 out = os.path.join(OUTDIR, "fig8_af3_srl473_serca2a_audit.png")
 fig.savefig(out, dpi=300); plt.close(fig)
 print("wrote", out)

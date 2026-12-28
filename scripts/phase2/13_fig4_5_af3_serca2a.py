@@ -161,10 +161,11 @@ def draw(key):
     axD.set_ylim(0, 65); axD.set_ylabel("min heavy-atom distance to SERCA2a (Å)")
     axD.set_title(sp["dtitle"], loc="left", fontweight="bold", fontsize=9.7)
 
-    fig.text(0.07, 0.022, "Source: " + sp["src"] + " AF3 Server output — subject to AlphaFold Server Output Terms of Use. "
-             "Uninformative/low-confidence negative for a static 1:1 interface, not evidence of no binding. "
-             "Note: 932 job = natural 4-C sequence (Q86TD4-1, S294/A296); 857 job = 5-C reference sequence (ENSP00000660635, N294/S296).",
-             fontsize=6.9, color=GREY)
+    fig.text(0.07, 0.010, "Source: " + sp["src"] + " AF3 Server output — subject to AlphaFold Server Output Terms of Use. "
+             "Uninformative/low-confidence negative for a static 1:1 interface, not evidence of no binding.\n"
+             "Single seed per condition (n=1); the 5 models are not independent replicates. "
+             "932 job = natural 4-C (Q86TD4-1, S294/A296); 857 job = 5-C reference (ENSP00000660635, N294/S296).",
+             fontsize=6.4, color=GREY, va="bottom")
     fig.savefig(sp["fig"], dpi=300)
     plt.close(fig)
     print("wrote", sp["fig"])

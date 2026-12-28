@@ -369,5 +369,5 @@
    "res296_contact_models": 0
   }
  },
- "interpretation": "Both isoforms (932 natural 4-C S294/A296; 857 5-C N294/S296) fail to give a high-confidence static 1:1 SERCA2a interface (ipTM 0.18-0.23 for 932, 0.17-0.19 for 857; cross-chain PAE median 31.5 vs 31.3-31.5 A). Residues 294/296 show 0/5 contacts to SERCA2a for both. The C-terminal core folds equally in both (pLDDT 71.8-76.0 vs 74.7-76.3), i.e. independent of the 75-aa deletion. Low-confidence negatives, not evidence of no binding."
+ "interpretation": "Both isoforms (932 natural 4-C S294/A296; 857 5-C N294/S296) fail to give a high-confidence static 1:1 SERCA2a interface (ipTM 0.18-0.23 for 932, 0.17-0.19 for 857; cross-chain PAE median 31.5 vs 31.3-31.5 A). Residues 294/296 show 0/5 contacts to SERCA2a for both. Core pLDDT was similar in these single-seed runs (932 71.8-76.0 vs 857 74.7-76.3), a descriptive observation that does not establish that the 75-aa deletion has no structural effect. Low-confidence negatives, not evidence of no binding. Single seed per condition (n=1); the 5 models are not independent replicates."
 }
